@@ -2,258 +2,47 @@
 <html lang="my">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Miteinander A1 Wortschatz</title>
+<meta name="theme-color" content="#16181a">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;600;800&family=Noto+Sans+Myanmar:wght@400;600&display=swap" rel="stylesheet">
-<style>
-/* VOICE: a calm, exact study tool — a well-kept Karteikasten, not a toy.
-   IDEA: the index-card box; every word is a card coloured by its article (der blue, die red, das green — Miteinander's own tip).
-   PICTURE: the live list / the flipping card itself, at the top under a modest title.
-   COLOUR and TYPE: white ground, ink, article colours as the only hues; Schibsted Grotesk + Noto Sans Myanmar.
-   LAYOUT: chapter rail, mode tabs, filters, then the working area; one column on phones. */
-:root{color-scheme:light dark;--bg:light-dark(#fbfbf9,#121416);--card:light-dark(#fff,#1b1e21);--ink:light-dark(#16181a,#eceae6);--mute:light-dark(#5d6166,#a4a8ad);--line:light-dark(#e3e2dd,#2c3034);
---der:light-dark(#1d5fd1,#7aa7ff);--die:light-dark(#d02c3a,#ff8590);--das:light-dark(#178a4c,#5fd394);--oth:light-dark(#6b5d4f,#c9b8a3);--acc:light-dark(#16181a,#eceae6);--soft:light-dark(#f1f0eb,#23272b)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Schibsted Grotesk","Noto Sans Myanmar",system-ui,sans-serif;overflow-x:clip}
-.my{font-family:"Noto Sans Myanmar","Myanmar Text","Padauk",sans-serif;line-height:1.8}
-header{padding:22px max(4vw,14px) 8px;max-width:1100px;margin:auto}
-h1{font-size:clamp(26px,5vw,40px);line-height:1.05;margin:0 0 6px;font-weight:800;text-wrap:balance}
-.sub{color:var(--mute);font-size:14px;margin:0}
-.wrap{max-width:1100px;margin:auto;padding:0 max(4vw,14px) 60px}
-.rail{display:flex;gap:6px;overflow-x:auto;padding:10px 0;scrollbar-width:thin}
-.rail button{flex:none}
-button,select,input{font:inherit;color:inherit}
-.chip{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:8px 13px;min-height:40px;cursor:pointer;font-size:14px;white-space:nowrap}
-.chip[aria-pressed=true]{background:var(--acc);color:var(--bg);border-color:var(--acc)}
-.tabs{display:flex;border-bottom:1px solid var(--line);margin:6px 0 12px}
-.tabs button{border:0;background:none;padding:12px 14px;min-height:44px;font-weight:600;cursor:pointer;border-bottom:3px solid transparent;color:var(--mute)}
-.tabs button[aria-selected=true]{color:var(--ink);border-color:var(--ink)}
-.ctrl{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px}
-.ctrl input,.ctrl select{border:1px solid var(--line);background:var(--card);border-radius:10px;padding:9px 11px;min-height:44px;font-size:16px}
-.ctrl input{flex:3 1 280px}.ctrl select{flex:1 1 150px}
-@media(max-width:600px){.ctrl{display:grid;grid-template-columns:1fr 1fr;gap:6px}.ctrl input{grid-column:1/-1}.ctrl select{font-size:14px;padding:6px 8px;min-height:40px;width:100%}h1{font-size:24px}header{padding-top:14px}.chtitle{font-size:17px}}
-.chtitle{font-size:20px;font-weight:800;margin:6px 0 2px}
-.meta{color:var(--mute);font-size:13px;margin-bottom:10px}
-.row{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--oth);border-radius:10px;margin:6px 0;overflow:hidden}
-.row.der{border-left-color:var(--der)}.row.die{border-left-color:var(--die)}.row.das{border-left-color:var(--das)}
-.rh{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 10px;padding:10px 12px;cursor:pointer;align-items:center}
-.w{font-weight:700;font-size:17px}.w .art{font-weight:600}
-.der .art,.der-t{color:var(--der)}.die .art,.die-t{color:var(--die)}.das .art,.das-t{color:var(--das)}
-.pl{color:var(--mute);font-weight:400;font-size:14px}
-.mm{grid-column:1/-1;font-size:15px}
-.tags{display:flex;gap:6px;align-items:center}
-.tag{font-size:12px;border:1px solid var(--line);border-radius:6px;padding:1px 6px;color:var(--mute);white-space:nowrap}
-.tag.s{border-style:dashed}
-.ok{color:var(--das)}
-.det{padding:4px 14px 14px;border-top:1px dashed var(--line);display:grid;gap:10px;font-size:15px}
-.det h4{margin:6px 0 2px;font-size:13px;color:var(--mute);font-weight:600}
-.ipa{font-family:"Noto Sans",system-ui,sans-serif;color:var(--mute)}
-.spk{border:1px solid var(--line);background:var(--soft);border-radius:999px;min-width:40px;min-height:40px;cursor:pointer;font-size:15px}
-.ex{background:var(--soft);border-radius:8px;padding:8px 10px;display:flex;gap:8px;align-items:center;justify-content:space-between}
-table.cj{border-collapse:collapse;font-size:15px}table.cj td{padding:3px 12px 3px 0;border-bottom:1px solid var(--line)}table.cj td:first-child{color:var(--mute)}
-ul.gr{margin:0;padding-left:18px}
-.more{display:block;margin:14px auto;padding:10px 18px}
-/* flashcards */
-.fc{display:grid;gap:12px;justify-items:center}
-.card{width:min(560px,100%);min-height:330px;perspective:1200px;cursor:pointer}
-.inner{position:relative;width:100%;min-height:330px;transition:transform .45s;transform-style:preserve-3d}
-.card.f .inner{transform:rotateY(180deg)}
-.face{position:absolute;inset:0;backface-visibility:hidden;background:var(--card);border:1px solid var(--line);border-top:10px solid var(--oth);border-radius:16px;padding:22px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:8px;box-shadow:0 12px 30px -18px rgba(0,0,0,.35);overflow:auto}
-.card.der .face{border-top-color:var(--der)}.card.die .face{border-top-color:var(--die)}.card.das .face{border-top-color:var(--das)}
-.back{transform:rotateY(180deg);justify-content:flex-start;text-align:left;align-items:stretch}
-.big{font-size:clamp(28px,7vw,42px);font-weight:800;line-height:1.1}
-.hint{color:var(--mute);font-size:13px}
-.rate{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
-.rate button{min-height:48px;padding:0 18px;border-radius:12px;border:1px solid var(--line);background:var(--card);font-weight:700;cursor:pointer}
-.rate .a{color:var(--die)}.rate .g{color:var(--der)}.rate .e{color:var(--das)}
-.bar{width:min(560px,100%);height:8px;background:var(--soft);border-radius:99px;overflow:hidden}.bar i{display:block;height:100%;background:var(--das)}
-.quiz .opts{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
-.quiz .opts button{min-width:96px;min-height:56px;font-size:20px;font-weight:800;border-radius:12px;border:2px solid var(--line);background:var(--card);cursor:pointer}
-.empty{color:var(--mute);padding:30px 0;text-align:center}
-:focus-visible{outline:3px solid var(--der);outline-offset:2px}
-@media(prefers-reduced-motion:reduce){.inner{transition:none}}
-@media(max-width:600px){.rh{padding:9px 10px}.w{font-size:16px}.face{padding:16px}}
-</style>
+<link rel="stylesheet" href="styles.css?v=2">
 </head>
 <body>
 <header>
-  <h1>Miteinander A1 · Wortschatz</h1>
-  <p class="sub" id="sub">ဝေါဟာရများ ဖွင့်နေပါသည်…</p>
+  <div>
+    <h1>Miteinander A1 · Wortschatz</h1>
+    <p class="sub" id="sub">ဝေါဟာရများ ဖွင့်နေပါသည်…</p>
+  </div>
+  <span class="pill" id="due" title="ဒီနေ့ ပြန်လေ့ကျင့်ရမယ့် ကတ်">—</span>
 </header>
 <div class="wrap">
   <nav class="rail" id="rail" aria-label="Kapitel"></nav>
-  <div class="tabs" role="tablist">
-    <button role="tab" id="t-list" aria-selected="true">Liste</button>
-    <button role="tab" id="t-fc" aria-selected="false">Karteikarten</button>
-    <button role="tab" id="t-art" aria-selected="false">der · die · das</button>
+  <nav class="tabs" role="tablist" aria-label="Hauptnavigation">
+    <button role="tab" data-tab="list" aria-selected="true"><span class="ic">☷</span>Liste</button>
+    <button role="tab" data-tab="fc" aria-selected="false"><span class="ic">▭</span>Karten</button>
+    <button role="tab" data-tab="drill" aria-selected="false"><span class="ic">✎</span>Üben</button>
+    <button role="tab" data-tab="prog" aria-selected="false"><span class="ic">▥</span>Fortschritt</button>
+    <button role="tab" data-tab="set" aria-selected="false"><span class="ic">⚙</span>Settings</button>
+  </nav>
+  <div id="filters">
+    <div class="ctrl">
+      <input id="q" type="search" placeholder="ရှာရန် — Deutsch / English / မြန်မာ" aria-label="Suche">
+      <select id="sort" aria-label="Sortierung"><option value="freq">Frequency</option><option value="book">Buch-Reihenfolge</option><option value="az">A → Z</option></select>
+      <select id="pos" aria-label="Wortart"><option value="">Wortart: အားလုံး</option><option value="n">Nomen</option><option value="v">Verb</option><option value="adj">Adjektiv</option><option value="adv">Adverb</option><option value="prep">Präposition</option><option value="phr">Ausdruck</option><option value="other">Andere</option></select>
+      <select id="art" aria-label="Artikel" hidden><option value="">der/die/das: အားလုံး</option><option value="der">der</option><option value="die">die</option><option value="das">das</option></select>
+      <select id="src" aria-label="Quelle"><option value="">Quelle: အားလုံး</option><option value="book">Miteinander စာအုပ်</option><option value="supp">Ergänzung (+)</option></select>
+      <select id="st" aria-label="Status"><option value="">Status: အားလုံး</option><option value="new">New · မလေ့လာရသေး</option><option value="learn">Learning · လေ့လာဆဲ</option><option value="known">Known · သိပြီ</option><option value="weak">Weak · အားနည်း</option><option value="star">★ Starred</option></select>
+    </div>
+    <div class="chtitle" id="cht"></div>
   </div>
-  <div class="ctrl">
-    <input id="q" type="search" placeholder="ရှာရန် — Deutsch / English / မြန်မာ" aria-label="Suche">
-    <select id="sort" aria-label="Sortierung">
-      <option value="freq">Frequency</option>
-      <option value="book">Buch-Reihenfolge</option>
-      <option value="az">A → Z</option>
-    </select>
-    <select id="pos" aria-label="Wortart">
-      <option value="">Wortart: အားလုံး</option><option value="n">Nomen</option><option value="v">Verb</option><option value="adj">Adjektiv</option><option value="adv">Adverb</option><option value="prep">Präposition</option><option value="phr">Ausdruck / phrase</option><option value="other">Andere</option>
-    </select>
-    <select id="src" aria-label="Quelle">
-      <option value="">Quelle: အားလုံး</option><option value="book">Miteinander စာအုပ်</option><option value="supp">Ergänzung (အခြားစာအုပ်)</option>
-    </select>
-    <select id="st" aria-label="Status">
-      <option value="">Status: အားလုံး</option><option value="new">မလေ့လာရသေး</option><option value="learn">လေ့လာဆဲ</option><option value="known">သိပြီ</option>
-    </select>
-  </div>
-  <div class="chtitle" id="cht"></div>
-  <div class="meta" id="meta"></div>
   <main id="view"></main>
 </div>
-<script>
-{
-const $=s=>document.querySelector(s);
-const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-let W=[],CH={},state={ch:'all',tab:'list',open:null,limit:60,fcDir:'de',fcIdx:0,fcFlip:false,fcQueue:[]};
-let P={};
-try{P=JSON.parse(localStorage.getItem('mwa1-progress')||'{}')}catch(e){P={}}
-try{const s=JSON.parse(localStorage.getItem('mwa1-ui')||'{}');Object.assign(state,{ch:s.ch||'all',tab:s.tab||'list',fcDir:s.fcDir||'de'});}catch(e){}
-const save=()=>{try{localStorage.setItem('mwa1-progress',JSON.stringify(P));localStorage.setItem('mwa1-ui',JSON.stringify({ch:state.ch,tab:state.tab,fcDir:state.fcDir}))}catch(e){}};
-const box=id=>P[id]?.b??-1; // -1 new, 0..5 Leitner
-const status=id=>box(id)<0?'new':box(id)>=3?'known':'learn';
-const POSN={n:'Nomen',v:'Verb',adj:'Adjektiv',adv:'Adverb',prep:'Präposition',phr:'Ausdruck',pron:'Pronomen',num:'Zahl',q:'Fragewort',art:'Artikelwort',conj:'Konjunktion',pre:'Präfix'};
-
-const speak=t=>{try{const u=new SpeechSynthesisUtterance(t.replace(/·/g,''));u.lang='de-DE';u.rate=.9;const v=speechSynthesis.getVoices().find(v=>/^de/i.test(v.lang));if(v)u.voice=v;speechSynthesis.cancel();speechSynthesis.speak(u)}catch(e){}};
-
-function filtered(){
-  const q=$('#q').value.trim().toLowerCase(),pos=$('#pos').value,src=$('#src').value,st=$('#st').value;
-  let a=W.filter(w=>(state.ch==='all'||w.ch==state.ch)&&(!src||w.src===src)&&(!st||status(w.id)===st)&&
-    (!pos||(pos==='other'?!['n','v','adj','adv','prep','phr'].includes(w.pos):w.pos===pos))&&
-    (!q||(w.de+' '+w.en+' '+w.my+' '+w.fam).toLowerCase().includes(q)));
-  const s=$('#sort').value;
-  if(s==='freq')a.sort((x,y)=>y.z-x.z);else if(s==='az')a.sort((x,y)=>x.lemma.localeCompare(y.lemma,'de'));else a.sort((x,y)=>x.ch-y.ch||x.id-y.id);
-  return a;
-}
-const head=w=>{const m=w.de.match(/^(der\/die|der|die|das)\s+(.*)$/);return m?`<span class="art">${esc(m[1])}</span> ${esc(m[2])}`:esc(w.de)};
-const plural=w=>w.pos==='n'?(w.forms==='Sg.'?'Sg.':w.forms==='Pl.'?'Pl.':w.forms?'die '+w.forms:''):w.pos==='v'?w.forms:w.forms;
-
-function detail(w){
-  const c=w.conj;
-  return `<div class="det">
-  <div class="ex"><span><b>${head(w)}</b> <span class="ipa">${esc(w.ipa)}</span></span><button class="spk" data-say="${esc(w.de)}" aria-label="aussprechen">🔊</button></div>
-  <div><h4>အဓိပ္ပာယ်</h4><div class="my">${esc(w.my)}</div><div>${esc(w.en)}</div></div>
-  ${w.forms?`<div><h4>${w.pos==='n'?'Plural':w.pos==='v'?'Formen (er/sie/es · Perfekt)':'Formen'}</h4>${esc(plural(w))}</div>`:''}
-  ${c?`<div><h4>Präsens${c.pret?' · Präteritum: '+esc(c.pret):''}</h4><table class="cj">${c.table.map(r=>`<tr><td>${esc(r[0])}</td><td>${esc(r[1])}</td></tr>`).join('')}<tr><td>Perfekt</td><td>${esc(c.perf)}</td></tr></table></div>`:''}
-  ${w.ex?`<div><h4>Beispiel</h4><div class="ex"><span>${esc(w.ex)}${w.exen?`<br><span class="pl">${esc(w.exen)}</span>`:''}</span><button class="spk" data-say="${esc(w.ex)}" aria-label="Beispiel vorlesen">🔊</button></div></div>`:''}
-  ${w.gr?.length?`<div><h4>Grammatik</h4><ul class="gr my">${w.gr.map(g=>`<li>${esc(g)}</li>`).join('')}</ul></div>`:''}
-  ${w.mn?`<div><h4>Mnemonic · မှတ်ဉာဏ်ချိတ်</h4><div class="my">${esc(w.mn)}</div></div>`:''}
-  ${w.fam?`<div><h4>Wortfamilie · ဆက်စပ်စကားလုံး</h4>${esc(w.fam)}</div>`:''}
-  ${w.assoc?`<div><h4>Assoziation · ↔ / collocation</h4><span class="my">${esc(w.assoc)}</span></div>`:''}
-  <div class="hint">${esc(CH[w.ch]||'')} · ${w.src==='book'?'Miteinander Lernwortschatz':'Ergänzung (Goethe-A1 / အခြား A1 စာအုပ်)'} · Frequency rank #${w.rank} · ${POSN[w.pos]||w.pos}</div>
-  <div class="rate"><button class="e" data-mark="${w.id}" data-v="5">✓ သိပြီ</button><button class="a" data-mark="${w.id}" data-v="0">ပြန်လေ့လာမယ်</button></div>
-  </div>`;
-}
-function renderList(){
-  const a=filtered();
-  $('#meta').textContent=`${a.length} words · ${a.filter(w=>status(w.id)==='known').length} known`;
-  if(!a.length){$('#view').innerHTML='<p class="empty">ဒီ filter နဲ့ စကားလုံး မတွေ့ပါ။</p>';return}
-  $('#view').innerHTML=a.slice(0,state.limit).map(w=>`<div class="row ${w.g.includes('/')?'':w.g}" id="w${w.id}">
-   <div class="rh" data-open="${w.id}" role="button" tabindex="0" aria-expanded="${state.open===w.id}">
-    <div class="w">${head(w)} <span class="pl">${esc(w.pos==='n'?plural(w):'')}</span></div>
-    <div class="tags">${status(w.id)==='known'?'<span class="tag ok">✓</span>':''}${w.src==='supp'?'<span class="tag s" title="Ergänzung — Miteinander စာအုပ်ထဲ မပါ၊ အခြား A1 resources မှ">+</span>':''}<span class="tag">#${w.rank}</span></div>
-    <div class="mm my">${esc(w.my)} <span class="pl">· ${esc(w.en)}</span></div></div>
-   ${state.open===w.id?detail(w):''}</div>`).join('')+(a.length>state.limit?`<button class="chip more" id="more">နောက်ထပ် ${Math.min(60,a.length-state.limit)} ခု ပြပါ (${a.length-state.limit} ကျန်)</button>`:'');
-}
-function buildQueue(){
-  const a=filtered();const now=Date.now();
-  const due=a.filter(w=>!P[w.id]||P[w.id].d<=now);
-  due.sort((x,y)=>box(x.id)-box(y.id)||y.z-x.z);
-  state.fcQueue=(due.length?due:a).map(w=>w.id);state.fcIdx=0;state.fcFlip=false;
-}
-function renderFC(){
-  if(!state.fcQueue.length)buildQueue();
-  const a=filtered(),known=a.filter(w=>status(w.id)==='known').length;
-  $('#meta').innerHTML=`${state.fcQueue.length} cards due · ${known}/${a.length} known · <button class="chip" id="dir">${state.fcDir==='de'?'Deutsch → မြန်မာ':'မြန်မာ → Deutsch'}</button> <button class="chip" id="reset">Shuffle / restart</button>`;
-  const w=W.find(x=>x.id===state.fcQueue[state.fcIdx]);
-  if(!w){$('#view').innerHTML='<p class="empty">ဒီအုပ်စုမှာ ကတ်တွေ အကုန်ပြီးပါပြီ 🎉 — "Shuffle / restart" နှိပ်ပြီး ထပ်လေ့ကျင့်နိုင်ပါတယ်။</p>';return}
-  const g=w.g.includes('/')?'':w.g;
-  const de=`<div class="big ${g?g+'-t':''}">${esc(w.de)}</div><div class="ipa">${esc(w.ipa)}</div>${w.pos==='n'&&w.forms?`<div class="hint">Pl.: ${esc(plural(w))}</div>`:''}${w.pos==='v'?`<div class="hint">${esc(w.forms)}</div>`:''}`;
-  const myf=`<div class="big my" style="font-size:clamp(22px,5.5vw,32px)">${esc(w.my)}</div><div class="hint">${esc(w.en)} · ${POSN[w.pos]||''}</div>`;
-  const back=`<div style="text-align:center">${state.fcDir==='de'?myf:de}</div>
-   ${w.ex?`<div class="ex"><span>${esc(w.ex)}${w.exen?`<br><span class="pl">${esc(w.exen)}</span>`:''}</span><button class="spk" data-say="${esc(w.ex)}">🔊</button></div>`:''}
-   ${w.mn?`<div class="my"><b>💡</b> ${esc(w.mn)}</div>`:''}
-   ${w.gr?.[0]?`<div class="my hint">${esc(w.gr[0])}</div>`:''}
-   ${w.fam?`<div class="hint">↳ ${esc(w.fam)}</div>`:''}`;
-  $('#view').innerHTML=`<div class="fc"><div class="bar"><i style="width:${a.length?known/a.length*100:0}%"></i></div>
-   <div class="card ${g} ${state.fcFlip?'f':''}" id="card" role="button" tabindex="0" aria-label="Karte umdrehen">
-    <div class="inner"><div class="face">${state.fcDir==='de'?de:myf}<div class="hint">နှိပ်ပြီး လှန်ပါ · Space</div></div><div class="face back">${back}</div></div></div>
-   <div class="rate"><button class="spk" data-say="${esc(w.de)}" aria-label="aussprechen">🔊</button>
-    <button class="a" data-r="0">Nochmal</button><button class="g" data-r="1">Gut</button><button class="e" data-r="2">Gewusst</button></div>
-   <div class="hint">${state.fcIdx+1} / ${state.fcQueue.length} · ${esc(CH[w.ch]||'')}</div></div>`;
-}
-function rate(r){
-  const id=state.fcQueue[state.fcIdx];const b=box(id);
-  const nb=r===0?0:r===1?Math.min(5,Math.max(1,b+1)):Math.min(5,b+2);
-  const days=[0,1,3,7,14,30][nb];
-  P[id]={b:nb,d:Date.now()+days*864e5};save();
-  if(r===0){state.fcQueue.splice(Math.min(state.fcQueue.length,state.fcIdx+5),0,id)}
-  state.fcIdx++;state.fcFlip=false;render();
-}
-let quiz=null;
-function renderArt(){
-  const a=filtered().filter(w=>/^(der|die|das)$/.test(w.g)&&w.forms!=='Pl.');
-  $('#meta').textContent=`${a.length} Nomen · article ကို ရွေးပါ (der = အပြာ, die = အနီ, das = အစိမ်း)`;
-  if(!a.length){$('#view').innerHTML='<p class="empty">Nomen မရှိပါ။</p>';return}
-  if(!quiz||!a.find(w=>w.id===quiz.id))quiz={id:a[Math.floor(Math.random()*a.length)].id,ans:null,score:quiz?.score||0,n:quiz?.n||0};
-  const w=W.find(x=>x.id===quiz.id);
-  $('#view').innerHTML=`<div class="fc quiz"><div class="card ${quiz.ans?w.g:''}"><div class="inner"><div class="face">
-   <div class="big">${quiz.ans?`<span class="${w.g}-t">${w.g}</span> `:'___ '}${esc(w.lemma)}</div><div class="my">${esc(w.my)}</div>
-   ${quiz.ans?`<div class="${quiz.ans===w.g?'das-t':'die-t'}" style="font-weight:800">${quiz.ans===w.g?'Richtig! ✓':'Falsch — '+esc(w.g)+' '+esc(w.lemma)}</div><div class="my hint">${esc((w.gr||[]).find(g=>g.startsWith('Gender'))||'')}</div>`:''}
-   </div></div></div>
-   <div class="opts">${['der','die','das'].map(x=>`<button class="${x}-t" data-a="${x}" ${quiz.ans?'disabled':''}>${x}</button>`).join('')}</div>
-   <div class="rate">${quiz.ans?'<button class="g" id="nextq">Weiter →</button>':''}</div>
-   <div class="hint">Score: ${quiz.score} / ${quiz.n}</div></div>`;
-}
-function render(){
-  for(const t of ['list','fc','art'])$('#t-'+t).setAttribute('aria-selected',state.tab===t);
-  for(const b of document.querySelectorAll('#rail button'))b.setAttribute('aria-pressed',b.dataset.ch==state.ch);
-  $('#cht').textContent=state.ch==='all'?'Alle Kapitel · အခန်းအားလုံး':CH[state.ch];
-  state.tab==='list'?renderList():state.tab==='fc'?renderFC():renderArt();
-}
-function reset(){state.limit=60;state.open=null;state.fcQueue=[];quiz=null;render()}
-
-document.addEventListener('click',e=>{
-  const t=e.target.closest('button,[data-open]');if(!t)return;
-  if(t.dataset.say){speak(t.dataset.say);return}
-  if(t.dataset.ch!==undefined){state.ch=t.dataset.ch;save();reset();return}
-  if(t.id&&t.id.startsWith('t-')){state.tab=t.id.slice(2);save();reset();return}
-  if(t.dataset.open){const id=+t.dataset.open;state.open=state.open===id?null:id;renderList();return}
-  if(t.id==='more'){state.limit+=60;renderList();return}
-  if(t.dataset.mark){const id=+t.dataset.mark,v=+t.dataset.v;P[id]={b:v,d:Date.now()+(v?30:0)*864e5};save();renderList();return}
-  if(t.dataset.r!==undefined){rate(+t.dataset.r);return}
-  if(t.id==='dir'){state.fcDir=state.fcDir==='de'?'my':'de';save();renderFC();return}
-  if(t.id==='reset'){const a=filtered().map(w=>w.id);for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}state.fcQueue=a;state.fcIdx=0;state.fcFlip=false;renderFC();return}
-  if(t.dataset.a){const w=W.find(x=>x.id===quiz.id);quiz.ans=t.dataset.a;quiz.n++;if(quiz.ans===w.g)quiz.score++;speak(w.g+' '+w.lemma);renderArt();return}
-  if(t.id==='nextq'){quiz.id=null;quiz.ans=null;quiz={...quiz,id:-1};renderArt();return}
-});
-document.addEventListener('click',e=>{const c=e.target.closest('#card');if(c&&state.tab==='fc'&&!e.target.closest('button')){state.fcFlip=!state.fcFlip;c.classList.toggle('f')}});
-document.addEventListener('keydown',e=>{
-  if(e.target.matches('input,select'))return;
-  if(state.tab==='fc'){if(e.key===' '){e.preventDefault();state.fcFlip=!state.fcFlip;$('#card')?.classList.toggle('f')}else if(['1','2','3'].includes(e.key))rate(+e.key-1)}
-  if(e.key==='Enter'&&e.target.dataset?.open){e.target.click()}
-});
-for(const id of ['#q','#sort','#pos','#src','#st'])$(id).addEventListener(id==='#q'?'input':'change',reset);
-
-fetch('words.json').then(r=>r.json()).then(d=>{
-  W=d.words;CH=d.chapters;
-  const short=k=>k==0?'Start':'L'+k;
-  $('#rail').innerHTML=`<button class="chip" data-ch="all">Alle</button>`+Object.keys(CH).map(k=>`<button class="chip" data-ch="${esc(k)}" title="${esc(CH[k])}">${short(k)}</button>`).join('');
-  const nb=W.filter(w=>w.src==='book').length;
-  $('#sub').textContent=`${W.length} words · Miteinander Lernwortschatz ${nb} + Ergänzung ${W.length-nb} · frequency order · IPA · 🔊 · Burmese`;
-  try{speechSynthesis.getVoices()}catch(e){}
-  render();
-}).catch(()=>{$('#sub').textContent='words.json ဖွင့်လို့ မရပါ။'});
-}
-</script>
+<div id="sheet"></div>
+<script src="app.js?v=2"></script>
 </body>
 </html>
