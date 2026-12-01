@@ -1,0 +1,83 @@
+# Lektion 13 · Luna – Gesundheit!
+n|der Fußgänger|Fußgänger|pedestrian|လမ်းလျှောက်သူ|Der Fußgänger hat einen Unfall.|Fuß + gehen + -er|die Fußgängerin, zu Fuß|
+n|die Fußgängerin|Fußgängerinnen|pedestrian (f)|လမ်းလျှောက်သူ (မ)|Die Fußgängerin wartet.|-in|der Fußgänger|
+n|der Unfall|Unfälle|accident|မတော်တဆမှု|Der Fußgänger hat einen Unfall.|un- + Fall (ကျ) → မမျှော်လင့်ဘဲ ကျ|fallen|
+n|der Radfahrer|Radfahrer|cyclist|စက်ဘီးစီးသူ|Der Radfahrer muss ins Krankenhaus.|Rad + fahren + -er|die Radfahrerin|
+n|die Radfahrerin|Radfahrerinnen|cyclist (f)|စက်ဘီးစီးသူ (မ)|Die Radfahrerin fährt schnell.|-in|der Radfahrer|
+n|der Schmerz|Schmerzen|pain|နာကျင်မှု|Er hat Schmerzen im Fuß.|"smart" (နာ) ≈ Schmerz|die Kopfschmerzen, schmerzhaft|weh·tun
+n|der Fuß|Füße|foot|ခြေထောက်|Mein Fuß tut weh.|foot ≈ Fuß|der Fußball, zu Fuß|das Bein
+n|der Arm|Arme|arm|လက်မောင်း|Nimm meinen Arm!|arm|der Ellbogen|die Hand
+n|das Bein|Beine|leg|ခြေထောက်|Mein Bein tut weh.|"bone" ≈ Bein|der Fuß|
+adj|vorsichtig||careful|သတိထား|Sei vorsichtig!|Vorsicht (ရှေ့ကြည့်)|die Vorsicht|
+n|der Alkohol|Sg.|alcohol|အရက်|Trink keinen Alkohol!|English||
+n|die Angst|Ängste|fear|ကြောက်ရွံ့မှု|Hab keine Angst!|"angst" (anxiety)|ängstlich|Angst haben vor + Dat
+adj|langsam||slow|နှေး|Fahr langsam!|lang (ကြာ) + -sam|die Langsamkeit|↔ schnell
+v|bewegen|bewegt, hat bewegt|to move|လှုပ်ရှားတယ်|Bewegen Sie jetzt bitte den Fuß.|be- + Weg (လမ်း)|die Bewegung|
+n|der Patient|Patienten|patient|လူနာ|Alex ist der Patient.|English|die Patientin|n-Deklination
+n|die Patientin|Patientinnen|patient (f)|လူနာ (မ)|Die Patientin wartet.|-in|der Patient|
+v|zeigen|zeigt, hat gezeigt|to show|ပြတယ်|Zeigen Sie doch mal!|"zeigen" — sign ပြ|die Anzeige|+ Dat + Akk
+v|an·machen|macht an, hat angemacht|to switch on|ဖွင့်တယ် (မီး)|Mach bitte das Licht an!|an = on|machen|↔ aus·machen
+v|aus·machen|macht aus, hat ausgemacht|to switch off|ပိတ်တယ် (မီး)|Mach bitte das Licht aus!|aus = off|machen|↔ an·machen
+n|das Licht|Lichter|light|အလင်း၊ မီး|Mach bitte das Licht aus!|light ≈ Licht|leicht (≠)|
+v|auf·machen|macht auf, hat aufgemacht|to open|ဖွင့်တယ်|Machen Sie bitte die Tür auf!|auf = open|öffnen|↔ zu·machen
+v|zu·machen|macht zu, hat zugemacht|to close|ပိတ်တယ်|Machen Sie bitte das Fenster zu!|zu = closed|schließen|↔ auf·machen
+v|holen|holt, hat geholt|to fetch|သွားယူတယ်|einen Stift holen|"haul" ≈ holen|ab·holen|bringen
+n|das Lied|Lieder|song|သီချင်း|ein Lied singen|"lied" (Schubert Lieder)|singen|
+v|öffnen|öffnet, hat geöffnet|to open|ဖွင့်တယ်|Öffnen Sie das Fenster.|offen (ဖွင့်) → öffnen|offen, die Öffnungszeit|= auf·machen
+n|das Wort|Wörter|word|စကားလုံး|das Wort „Bein" buchstabieren|word ≈ Wort|das Wörterbuch, die Antwort|
+phr|Gute Besserung!||get well soon|မြန်မြန်နေကောင်းပါစေ|Gute Besserung, Alex!|besser → Besserung|besser|
+adj|schlimm||bad / serious|ဆိုးဝါး|Es ist nicht so schlimm.|"slim" chance → ဆိုး|schlimmer|
+adj|gebrochen||broken (bone)|ကျိုး|Der Fuß ist nicht gebrochen.|brechen → gebrochen (broken)|brechen, der Bruch|
+n|das Auge|Augen|eye|မျက်လုံး|Meine Augen tun weh.|"eye" ≈ Auge|der Augenarzt|
+n|der Bauch|Bäuche|belly|ဗိုက်|Ich habe Bauchschmerzen.|"bauch" — ဗိုက်ပူ|die Bauchschmerzen|
+n|der Hals|Hälse|neck / throat|လည်ပင်း|Mein Hals tut weh.|"hals" — hold head|die Halsschmerzen|
+n|die Hand|Hände|hand|လက်|Gib mir die Hand!|hand|das Handy, der Handschuh|
+n|der Kopf|Köpfe|head|ခေါင်း|Ich habe Kopfschmerzen.|"cop" (top) ≈ Kopf|die Kopfschmerzen|
+n|der Mund|Münder|mouth|ပါးစပ်|Mach den Mund auf!|"mouth" ≈ Mund|mündlich|
+n|die Nase|Nasen|nose|နှာခေါင်း|Meine Nase tut weh.|nose ≈ Nase||
+n|das Ohr|Ohren|ear|နား|Meine Ohren tun weh.|"ear" ≈ Ohr|der Ohrring|
+n|der Rücken|Rücken|back|ကျော|Ich habe Rückenschmerzen.|ridge ≈ Rücken|der Rucksack|
+v|weh·tun|tut weh, hat wehgetan|to hurt|နာတယ်|Mein Fuß tut weh.|"weh" — ဝေး၊ အိုး!|der Schmerz|Mir tut … weh (Dat)
+n|der Zahn|Zähne|tooth|သွား|Ich habe Zahnschmerzen.|"tooth" ≈ Zahn|der Zahnarzt, die Zahnbürste|
+adj|lieb||kind / dear|ကြင်နာ|Das ist lieb.|"love" ≈ lieb|lieben, Lieblings-|
+phr|los sein|ist los, ist los gewesen|to be going on|ဖြစ်နေတယ်|Was ist los?|"loose" → ဘာဖြစ်နေတာလဲ|los|
+n|die Ordnung|Sg.|order|စနစ်တကျ|Ist alles in Ordnung?|order ≈ Ordnung|ordnen|in Ordnung = OK
+prep|gegen|+ Akkusativ|against|… ကို ဆန့်ကျင်|Die Salbe hilft gegen Schmerzen.|"against" ≈ gegen|gegenüber|
+v|wünschen|wünscht, hat gewünscht|to wish|ဆုတောင်းတယ်|Luna wünscht Alex „Gesundheit!".|wish ≈ wünschen|der Wunsch|
+n|die Gesundheit|Sg.|health|ကျန်းမာရေး|Gesundheit! (after sneezing)|gesund + -heit|gesund|
+n|das Rezept|Rezepte|prescription|ဆေးညွှန်း|Alex bekommt ein Rezept für Salbe und Tabletten.|ဆေးညွှန်း (recipe နဲ့ အတူ စကားလုံး)|verschreiben|die Apotheke
+n|die Salbe|Salben|ointment|လိမ်းဆေး|Die Salbe hilft gegen Schmerzen.|salve ≈ Salbe||die Tablette
+n|die Tablette|Tabletten|tablet / pill|ဆေးပြား|Nehmen Sie eine Tablette.|tablet|das Medikament|
+adj|täglich||daily|နေ့စဉ်|zweimal täglich|Tag + -lich|der Tag|
+adj|ruhig||calm / quiet|ငြိမ်|Er muss den Fuß ruhig halten.|"ruhig" — rest|die Ruhe|
+v|halten|hält, hat gehalten|to hold / stop|ကိုင်ထားတယ်၊ ရပ်တယ်|Er muss den Fuß ruhig halten.|hold ≈ halten; a→ä|die Haltestelle|
+v|sollen|soll, hat gesollt|should / supposed to|… သင့်တယ်|Sie sollen dreimal täglich die Salbe auftragen.|"shall" ≈ soll|der Soll|Modalverb
+v|kühlen|kühlt, hat gekühlt|to cool|အေးအောင်လုပ်တယ်|Er muss den Fuß kühlen.|cool ≈ kühl|kühl, der Kühlschrank|
+adj|heiß||hot|ပူ|Ich soll heiß duschen.|heat|die Hitze|↔ kalt
+n|das Mineralwasser|Sg.|mineral water|ဓာတ်ဆားရေ|Ich soll Mineralwasser trinken.|mineral + Wasser|das Wasser|
+v|sitzen|sitzt, hat gesessen|to sit|ထိုင်တယ်|Ich soll ruhig sitzen.|sit ≈ sitzen|der Sitz|
+v|drücken|drückt, hat gedrückt|to press|ဖိတယ်|Drückt fest auf den Bauch.|"drück" — press|der Druck|drucken (≠ print)
+n|die Erkältung|Erkältungen|cold (illness)|အအေးမိခြင်း|Wir haben schon wieder eine Erkältung.|kalt → Erkältung|kalt, sich erkälten|
+n|das Fieber|Sg.|fever|အဖျား|Luna hat Fieber.|fever ≈ Fieber|das Thermometer|
+n|der Husten|Sg.|cough|ချောင်းဆိုး|Sie hat Husten und Schnupfen.|"hust" — cough sound|husten|
+n|der Schnupfen|Schnupfen|runny nose / cold|နှာစေး|Ich habe Schnupfen.|"sniff" ≈ Schnupfen||
+adj|krank|kränker, am kränksten|ill / sick|ဖျား၊ နေမကောင်း|Luna ist krank.|"cranky" — နာ|die Krankheit, das Krankenhaus|↔ gesund
+v|liegen|liegt, hat gelegen|to lie|လှဲနေတယ်|Ich liege im Bett und trinke Tee.|lie ≈ liegen|legen|
+adv|später||later|နောက်မှ|Ich rufe später noch mal an.|spät → später|spät|
+v|stören|stört, hat gestört|to disturb|အနှောင့်အယှက်ပေးတယ်|Störe ich gerade?|"stir" — နှောင့်|die Störung|
+v|krank·schreiben|schreibt krank, hat krankgeschrieben|to give a sick note|ဆေးခွင့်လက်မှတ်ပေးတယ်|Der Arzt hat mich bis Freitag krankgeschrieben.|krank + schreiben|die Krankmeldung|
+n|die Arbeitsunfähigkeitsbescheinigung|Arbeitsunfähigkeitsbescheinigungen|sick note (AU)|အလုပ်မလုပ်နိုင်ကြောင်း ဆေးလက်မှတ်|Die AU bekommen Sie mit der Post.|Arbeit + unfähig + Bescheinigung = AU|die Krankmeldung|
+n|die Personalabteilung|Personalabteilungen|HR department|ဝန်ထမ်းရေးရာဌာန|Schicken Sie die AU an die Personalabteilung.|Personal + Abteilung|das Personal|
+n|die Krankmeldung|Krankmeldungen|sick notification|ဆေးခွင့်အကြောင်းကြားစာ|Ich schicke meine Krankmeldung.|krank + melden|krank·schreiben|
+n|der Arzttermin|Arzttermine|doctor's appointment|ဆရာဝန်နဲ့ ချိန်းဆိုချက်|Luna hat um 11 Uhr einen Arzttermin.|Arzt + Termin|der Termin|
+v|informieren|informiert, hat informiert|to inform|အသိပေးတယ်|Sie informieren Ihren Kollegen Paul.|inform|die Information|
+n|die Bewegung|Bewegungen|movement / exercise|လှုပ်ရှားမှု|Die Bewegungen sind langsam.|bewegen → Bewegung|bewegen|-ung → die
+n|der Körper|Körper|body|ခန္ဓာကိုယ်|Sport ist gut für den Körper.|"corpse/corpus" ≈ Körper|körperlich|
+adj|gesund|gesünder, am gesündesten|healthy|ကျန်းမာ|Tai-Chi ist sehr gesund.|"ge-sund" — sound (ကျန်း)|die Gesundheit|↔ krank
+n|das Land|Länder|country|နိုင်ငံ|Menschen in vielen Ländern machen Tai-Chi.|land|das Ausland|
++n|die Apotheke|Apotheken|pharmacy|ဆေးဆိုင်|Das Medikament gibt es in der Apotheke.|apothecary|der Apotheker|
++n|das Medikament|Medikamente|medicine|ဆေး|Nehmen Sie das Medikament dreimal täglich.|medicament|die Tablette|
++n|die Praxis|Praxen|(doctor's) practice|ဆေးခန်း|Die Praxis ist am Mittwoch geschlossen.|practice|die Arztpraxis|
++n|das Herz|Herzen|heart|နှလုံး|Mein Herz schlägt schnell.|heart ≈ Herz|herzlich|n-Deklination (irreg.)
++n|der Finger|Finger|finger|လက်ချောင်း|Mein Finger tut weh.|English|die Hand|
++n|das Gesicht|Gesichter|face|မျက်နှာ|Wasch dein Gesicht!|sehen → Gesicht|sehen|

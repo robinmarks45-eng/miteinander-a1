@@ -1,0 +1,12 @@
++n|die Papiere|Pl.|documents|စာရွက်စာတမ်း|Haben Sie Ihre Papiere dabei?|papers|das Papier|
++n|der Absender|Absender|sender|ပို့သူ|Der Absender steht oben links.|ab + senden|senden|↔ der Empfänger
++n|der Empfänger|Empfänger|recipient|လက်ခံသူ|Schreiben Sie den Empfänger auf den Brief.|empfangen (လက်ခံ)|empfangen|
++n|der Anruf|Anrufe|phone call|ဖုန်းခေါ်ဆိုမှု|Danke für Ihren Anruf.|an·rufen|an·rufen|
++n|das Fax|Faxe|fax|ဖက်စ်|Schicken Sie ein Fax.|English||
++v|ab·geben|gibt ab, hat abgegeben|to hand in|ပေးအပ်တယ်|Geben Sie das Formular hier ab.|ab + geben|geben|trennbar; e→i
++v|(sich) kümmern|kümmert sich, hat sich gekümmert|to take care of|ဂရုစိုက်တယ်|Ich kümmere mich um die Kinder.|"Kummer" (စိုးရိမ်)|der Kummer|um + Akk
++adj|böse||angry / bad|စိတ်ဆိုး|Bist du böse?|"bossy"||
++v|(sich) waschen|wäscht, hat gewaschen|to wash|ဆေးကြောတယ်|Ich wasche mich.|wash ≈ waschen; a→ä|die Waschmaschine|
++n|der Blick|Blicke|view / glance|အမြင်|Das Zimmer hat einen schönen Blick.|"blink"|blicken|
++n|das Gewicht|Gewichte|weight|အလေးချိန်|Gewicht: 62 Kilo|wiegen → Gewicht|wiegen|
++adj|automatisch||automatic|အလိုအလျောက်|Die Tür geht automatisch auf.|automatic|der Automat|

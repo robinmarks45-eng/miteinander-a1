@@ -1,0 +1,43 @@
+# Lektion 16 · Pekka – Glückwunsch!
+n|das Buffet|Buffets|buffet|ဘူဖေး|Es gibt ein Buffet und eine Bar.|French||
+n|die Bar|Bars|bar|ဘား|Es gibt eine Bar.|English||
+n|das Geschenk|Geschenke|present|လက်ဆောင်|Da brauche ich wohl ein Geschenk.|schenken → Geschenk|schenken|
+n|die Nuss|Nüsse|nut|အခွံမာသီး|Ich bringe lieber Nüsse mit.|nut ≈ Nuss||
+n|der Wein|Weine|wine|ဝိုင်|Bei uns bringt man gern Wein mit.|wine ≈ Wein|der Rotwein, der Weißwein|
+n|die Zigarette|Zigaretten|cigarette|စီးကရက်|Bei uns bringt man Zigaretten mit.|English|rauchen|
+conj|denn||because|ဘာလို့လဲဆိုတော့|Ich kann nur am Nachmittag, denn ich muss arbeiten.|denn (Pos. 0) ≠ weil (verb နောက်ဆုံး)|weil|Position 0
+n|der Dienst|Dienste|duty / service|တာဝန်|Ich habe ab 19 Uhr Nachtdienst.|"dienst" — duty|der Nachtdienst, dienen|
+n|der Glückwunsch|Glückwünsche|congratulation|ဂုဏ်ပြုစကား|Herzlichen Glückwunsch!|Glück + Wunsch|gratulieren|
+adv|natürlich||of course / natural|သဘာဝကျ၊ ဒါပေါ့|Ich komme natürlich sehr gern.|natural ≈ natürlich|die Natur|klar
+adj|neugierig||curious|သိချင်စိတ်ရှိ|Ich bin schon neugierig.|neu (သစ်) + gierig (လောဘ) → သစ်တာကို လောဘ|die Neugier|
+v|um·ziehen|zieht um, ist umgezogen|to move house|အိမ်ပြောင်းတယ်|Ich ziehe am Wochenende um.|um + ziehen|der Umzug|trennbar; sein
+n|die Sonnenbrille|Sonnenbrillen|sunglasses|နေကာမျက်မှန်|Zofia trägt eine Sonnenbrille.|Sonne + Brille|die Brille|
+n|der Appetit|Sg.|appetite|အစားစားချင်စိတ်|Guten Appetit!|appetite||
+n|das Glas|Gläser|glass|ဖန်ခွက်|Möchtest du ein Glas Orangensaft?|glass||die Tasse
+n|die Orange|Orangen|orange|လိမ္မော်သီး|Ich esse eine Orange.|orange|der Orangensaft|
+v|schmecken|schmeckt, hat geschmeckt|to taste|အရသာရှိတယ်|Wie schmeckt der Brotsalat?|"smack" lips|der Geschmack|Es schmeckt mir. (+ Dat)
+n|die Limonade|Limonaden|lemonade / soft drink|ဖျော်ရည်|Ich nehme eine Limonade.|lemonade|die Limo|
+n|das Öl|Öle|oil|ဆီ|Möchtest du auch etwas Öl?|oil ≈ Öl||
+n|die Pommes frites|Pl.|chips / fries|အာလူးကြော်|Möchtest du noch Pommes frites?|French "pommes" = potatoes|die Kartoffel|Pl. only
+n|das Salz|Salze|salt|ဆား|Möchtest du auch etwas Salz?|salt ≈ Salz|salzig|der Pfeffer
+adv|noch||still / yet / more|သေး၊ ထပ်|Bleib doch noch!|"noch" — not yet|noch nicht, noch einmal|
+adj|pünktlich||punctual|အချိန်မှန်|Pekka muss pünktlich bei der Arbeit sein.|Punkt (အစက်) → အချိန်အတိ|die Pünktlichkeit|↔ zu spät
+v|reden|redet, hat geredet|to talk|ပြောတယ်|Dann reden wir schon zwei Stunden.|"read" aloud|die Rede, die Anrede|sprechen
+adj|verschieden||different|ကွဲပြား|Er arbeitet an verschiedenen Orten.|"various"|der Unterschied|
+adj|ander-||other|အခြား|Für andere Menschen ist das nicht so wichtig.|"another" ≈ ander|anders, ändern|
+n|der Automat|Automaten|machine (vending)|အလိုအလျောက်စက်|Menschen sind keine Automaten.|automat|automatisch|n-Deklination
+v|bedeuten|bedeutet, hat bedeutet|to mean|အဓိပ္ပာယ်ရတယ်|Das bedeutet: Wir treffen uns um zehn Uhr.|be- + deuten (ညွှန်)|die Bedeutung|
+adj|fair||fair|တရားမျှတ|Das ist einfach fair.|English||
+adj|höflich||polite|ယဉ်ကျေး|Das ist einfach höflich!|Hof (နန်းတော်) → courtly|die Höflichkeit|↔ unhöflich
+n|der Kommentar|Kommentare|comment|မှတ်ချက်|Das ist ein Kommentar von Sascha Maroun.|comment|kommentieren|
+adj|schwierig||difficult|ခက်ခဲ|Pünktlichkeit ist für mich schwierig.|schwer → schwierig|schwer|↔ einfach
+n|die Meinung|Meinungen|opinion|အမြင်|Wie finden Sie seine Meinung?|meinen → Meinung|meinen|meiner Meinung nach
+adj|persönlich||personal(ly)|ကိုယ်တိုင်|Ich persönlich denke: Pünktlichkeit ist wichtig.|Person + -lich|die Person|
++v|gratulieren|gratuliert, hat gratuliert|to congratulate|ဂုဏ်ပြုတယ်|Ich gratuliere dir zum Geburtstag!|congratulate|der Glückwunsch|+ Dativ
++v|schenken|schenkt, hat geschenkt|to give (as a gift)|လက်ဆောင်ပေးတယ်|Ich schenke dir ein Buch.|Geschenk|das Geschenk|+ Dat + Akk
++phr|Alles Gute!||all the best!|အကောင်းဆုံးဖြစ်ပါစေ|Alles Gute zum Geburtstag!|all good|gut|Herzlichen Glückwunsch!
++v|(sich) freuen|freut sich, hat sich gefreut|to be happy / look forward|ဝမ်းသာတယ်|Ich freue mich auf die Party.|"Freude" (ပျော်)|die Freude|auf + Akk (future) / über + Akk
++v|bringen|bringt, hat gebracht|to bring|ယူလာတယ်|Ich bringe Wein mit.|bring|mit·bringen|
++n|die Hochzeit|Hochzeiten|wedding|မင်္ဂလာဆောင်|Die Hochzeit ist im Mai.|high time|heiraten|
++conj|weil||because (verb at end)|ဘာကြောင့်လဲဆိုတော့ (verb နောက်ဆုံး)|Ich komme nicht, weil ich arbeiten muss.|"while"? — weil + verb ending|warum|Nebensatz: verb ⟶ end
++conj|dass||that (conj.)|… ဆိုတာ|Ich hoffe, dass du kommst.|that ≈ dass|das (≠)|Nebensatz

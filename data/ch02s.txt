@@ -1,0 +1,10 @@
++n|das Ausland|Sg.|abroad|နိုင်ငံခြား|Er arbeitet im Ausland.|aus (အပြင်) + Land|der Ausländer, ausländisch|↔ das Inland
++n|der Ausländer|Ausländer|foreigner|နိုင်ငံခြားသား|Viele Ausländer leben in Berlin.|Ausland + -er|die Ausländerin, ausländisch|
++adj|ausländisch||foreign|နိုင်ငံခြား|ausländische Studenten|Ausland + -isch|das Ausland|
++adj|fremd||foreign / strange|စိမ်း၊ မသိ|Ich bin hier fremd.|"fremd" — far-mind|die Fremdsprache|bekannt
++n|die Heimat|Sg.|homeland|မွေးရပ်မြေ|Meine Heimat ist Myanmar.|Heim (အိမ်) + -at|das Heim|
++adj|international||international|နိုင်ငံတကာ|eine internationale Schule|English||
++n|das Geburtsjahr|Geburtsjahre|year of birth|မွေးနှစ်|Geburtsjahr: 1995|Geburt + Jahr|der Geburtstag|
++v|(sich) vor·stellen|stellt vor, hat vorgestellt|to introduce (oneself)|မိတ်ဆက်တယ်|Darf ich mich vorstellen?|vor (ရှေ့) + stellen (ထား)|die Vorstellung|reflexiv + trennbar
++n|die Vorwahl|Vorwahlen|dialling code|ဖုန်းကုဒ်|Die Vorwahl von Berlin ist 030.|vor + wählen|wählen|
++v|entschuldigen|entschuldigt, hat entschuldigt|to excuse|တောင်းပန်တယ်|Entschuldigen Sie, bitte!|ent- + Schuld|die Entschuldigung|

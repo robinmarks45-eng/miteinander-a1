@@ -1,0 +1,14 @@
++n|der Arbeitsplatz|Arbeitsplätze|workplace|အလုပ်နေရာ|Mein Arbeitsplatz ist im Krankenhaus.|Arbeit + Platz|der Platz|
++n|der/die Beamte|Beamten|civil servant|အစိုးရဝန်ထမ်း|Er ist Beamter.|"Beamte" — အစိုးရ|das Amt|Adjektiv-Nomen
++n|die Maschine|Maschinen|machine|စက်|Die Maschine ist kaputt.|machine||
++n|der Doktor|Doktoren|doctor (title)|ဒေါက်တာ|Guten Tag, Herr Doktor!|English|der Arzt|
++n|die Aufgabe|Aufgaben|task / exercise|တာဝန်၊ လေ့ကျင့်ခန်း|Machen Sie Aufgabe 3.|auf + geben|die Hausaufgabe|
++n|die Klasse|Klassen|class|အတန်း|Unsere Klasse ist klein.|class||
++n|der Unterricht|Sg.|lessons / teaching|သင်ခန်းစာ|Der Unterricht beginnt um 9 Uhr.|unter + richten|unterrichten|der Kurs
++n|das Thema|Themen|topic|ခေါင်းစဉ်|Das Thema ist „Familie".|theme||
++v|an·kreuzen|kreuzt an, hat angekreuzt|to tick (a box)|ကြက်ခြေခတ်တယ်|Kreuzen Sie an: richtig oder falsch.|an + Kreuz (ကြက်ခြေ)|das Kreuz|
++v|an·klicken|klickt an, hat angeklickt|to click on|နှိပ်တယ်|Klicken Sie hier an.|click||
++n|die Lösung|Lösungen|solution|အဖြေ|Die Lösung ist richtig.|lösen (ဖြေ) + -ung|lösen|
++n|das Ergebnis|Ergebnisse|result|ရလဒ်|Das Ergebnis ist gut.|er- + geben|ergeben|
++n|die Aussage|Aussagen|statement|ပြောချက်|Welche Aussage ist richtig?|aus + sagen|sagen|
++n|der Bogen|Bögen|sheet / form|စာရွက်|Füllen Sie den Bogen aus.|"bow" ≈ Bogen|der Fragebogen|

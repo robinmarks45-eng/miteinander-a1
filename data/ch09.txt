@@ -1,0 +1,69 @@
+# Lektion 9 · Ahmet – Wie war dein Tag?
+n|die Leute|Pl.|people|လူတွေ|Viele Leute wohnen in Neuberg.|"lay-te" — လူအုပ်|der Mensch|Pl. only
+n|die Firma|Firmen|company|ကုမ္ပဏီ|Ich habe einen Job bei einer Security-Firma.|firm|der Betrieb|
+n|der Gast|Gäste|guest|ဧည့်သည်|Der Fahrgast möchte zum Flughafen.|guest ≈ Gast|der Fahrgast, das Gasthaus|
+n|der Flughafen|Flughäfen|airport|လေဆိပ်|Der Fahrgast möchte zum Flughafen.|Flug (ပျံ) + Hafen (ဆိပ်) = airport|fliegen, der Flug, das Flugzeug|
+adj|neu||new|သစ်|Ahmets Handy ist neu.|new ≈ neu|neulich, Neujahr|↔ alt
+adj|teuer|teurer, am teuersten|expensive|ဈေးကြီး|Das Handy ist teuer.|"toy-er" — toy ဈေးကြီး|die Teuerung|↔ billig, günstig
+adv|gestern||yesterday|မနေ့က|Wo warst du gestern?|yesterday ≈ gestern|vorgestern|heute, morgen
+adj|müde||tired|ပင်ပန်း၊ အိပ်ချင်|Ich bin oft müde.|"mood" ကျ → ပင်ပန်း|die Müdigkeit|↔ wach, fit
+adj|zufrieden||satisfied|ကျေနပ်|Bist du zufrieden?|zu + Frieden (ငြိမ်း) → စိတ်ငြိမ်|der Frieden|↔ unzufrieden
+n|die Stadt|Städte|city / town|မြို့|Das ist eine Stadt in Kroatien.|"state" ≈ Stadt|städtisch, das Stadtzentrum|↔ das Dorf
+n|der Verkehr|Sg.|traffic|ယာဉ်အသွားအလာ|Ich spreche nie über den Verkehr.|ver- + kehren (လှည့်) → သွားလာ|das Verkehrsmittel|der Stau
+adv|wirklich||really|တကယ်|Wirklich? Das ist toll!|wirken (အကျိုးသက်) → တကယ်ဖြစ်|die Wirklichkeit|echt
+adj|beruflich||professional / for work|အလုပ်ကိစ္စ|Waren Sie beruflich hier?|Beruf + -lich|der Beruf|↔ privat
+v|fliegen|fliegt, ist geflogen|to fly|ပျံတယ်၊ လေယာဉ်စီးတယ်|Fliegen Sie wieder nach Hause?|fly ≈ fliegen|der Flug, das Flugzeug, der Flughafen|Perfekt mit sein
+adv|früher||earlier / in the past|အရင်က|Wir haben an früher gedacht.|früh → früher|früh|↔ heute, jetzt
+adj|privat||private|ကိုယ်ရေးကိုယ်တာ|Ich war privat hier.|private|die Privatsphäre|↔ beruflich
+v|sehen|sieht, hat gesehen|to see|မြင်တယ်|Ich habe meine Mutter lange nicht gesehen.|see ≈ sehen; e→ie|fern·sehen, aus·sehen, an·sehen|
+n|das Geld|Sg.|money|ငွေ|Wir haben das Geld gespart.|"gold" ≈ Geld|der Geldbeutel, Geld ausgeben|
+v|sparen|spart, hat gespart|to save (money)|ငွေစုတယ်|Wir sparen für den Urlaub.|"spare" ≈ sparen|die Sparkasse, sparsam|↔ aus·geben
+n|der Club|Clubs|club|ကလပ်|Am Samstag war ich in einem Club.|English|der Verein|
+adv|draußen||outside|အပြင်မှာ|Wir waren nicht draußen.|"draus" — out|raus|↔ drinnen
+adv|fast||almost|နီးပါး|Es hat fast nur geregnet.|"fast" ≠ quick — almost!|beinahe|
+adj|ganz||whole / quite|တစ်ခုလုံး၊ တော်တော်|Wir haben das ganze Wochenende geputzt.|"ganz" — gans (တစ်ကောင်လုံး)|ganz gut, insgesamt|
+adj|langweilig||boring|ပျင်းစရာ|Bei uns war es ziemlich langweilig.|lang (ရှည်) + Weile (ကာလ) → ကြာ → ပျင်း|die Langeweile|↔ interessant
+adj|nötig||necessary|လိုအပ်|Das war dringend nötig.|"need" ≈ nötig (Not)|die Not, notwendig|
+n|der Spaziergang|Spaziergänge|walk|လမ်းလျှောက်ခြင်း|Wir haben einen Spaziergang im Park gemacht.|spazieren + Gang (လမ်းလျှောက်)|spazieren gehen|
+n|das Bild|Bilder|picture|ပုံ|Ich habe ein Bild gemalt.|"build" — ပုံဆောက်|bilden, die Bildung|das Foto
+v|schreiben|schreibt, hat geschrieben|to write|ရေးတယ်|E-Mails schreiben|"scribe" ≈ schreiben|die Schrift, unterschreiben, beschreiben|
+n|das Zentrum|Zentren|centre|ဗဟို|Ahmet ist ins Zentrum gefahren.|centre|zentral, das Stadtzentrum|die Mitte
+n|der Kilometer|Kilometer|kilometre (km)|ကီလိုမီတာ|Bist du schon mal 100 km Rad gefahren?|English|der Meter|
+v|laufen|läuft, ist gelaufen|to run / walk|ပြေးတယ်၊ လမ်းလျှောက်တယ်|Ich bin 1000 m gelaufen.|"leap" ≈ laufen; a→ä|der Lauf, der Lebenslauf|Perfekt mit sein
+n|der Meter|Meter|metre (m)|မီတာ|Der Park ist 500 Meter weit.|English|der Zentimeter|
+adv|so||so / like this|ဒီလို|Das war so: …|so|also|
+n|der Ausflug|Ausflüge|excursion / trip|အပျော်ခရီး|Wir haben am Sonntag einen Ausflug gemacht.|aus + Flug (ပျံ) → ထွက်ပျံ|fliegen|einen Ausflug machen
+n|das Glück|Sg.|luck / happiness|ကံ၊ ပျော်ရွှင်မှု|Ich hatte am Montag so ein Glück.|"glück" — lucky click|glücklich, zum Glück|↔ das Pech
+n|das Haar|Haare|hair|ဆံပင်|Meine Haare sind grau.|hair ≈ Haar|der Friseur|
+n|das Konzert|Konzerte|concert|ဖျော်ဖြေပွဲ|Wir gehen am Samstag zum Konzert.|concert|die Musik|
+n|die Nachricht|Nachrichten|message / news|သတင်း၊ စာ|Sie hat mir eine Nachricht geschrieben.|nach + richten (ညွှန်) → ပို့လာတာ|die Nachrichten (TV)|die SMS
+n|der Park|Parks|park|ပန်းခြံ|Wir machen ein Picknick im Park.|English|parken (≠)|
+n|die Party|Partys|party|ပါတီ|Sie macht morgen eine Geburtstagsparty.|English|die Feier|
+n|das Pech|Sg.|bad luck|ကံဆိုး|So ein Pech!|"pech" = pitch (ကတ္တရာ) → မည်း|Pech haben|↔ das Glück
+n|der See|Seen|lake|ရေကန်|Ich schwimme gern im See.|der See (ကန်) ≠ die See (ပင်လယ်)|die See|das Meer
+v|wissen|weiß, hat gewusst|to know (a fact)|သိတယ်|Also, du weißt ja, …|"wise" ≈ wissen|das Wissen, die Wissenschaft|kennen (လူ/နေရာ) vs wissen (အချက်)
+n|das Abitur|Sg.|A-levels (school-leaving exam)|အထက်တန်းအောင်လက်မှတ်|Das Abitur ist ein Schulabschluss.|"Abi" — ကျောင်းပြီး|der Abiturient|der Abschluss
+n|der Abschluss|Abschlüsse|degree / qualification|ဘွဲ့၊ ပြီးဆုံးမှု|Er hat einen Schulabschluss.|ab + schließen (ပိတ်) → အဆုံး|ab·schließen|
+adj|echt||real / really|တကယ်|Das ist echt toll.|"echt" — exact|echt gut|wirklich
+adj|geboren||born|မွေး|Ahmet ist in der Türkei geboren.|"born" ≈ geboren|die Geburt, der Geburtstag|Ich bin … geboren.
+adj|gestorben||died|ဆုံး၊ သေ|Ahmets Mutter ist gestorben.|sterben → gestorben (starve)|sterben, tot|
+v|joggen|joggt, ist gejoggt|to jog|ပြေးလေ့ကျင့်တယ်|Ich bin letzte Woche 20 km gejoggt.|English|das Jogging|
+adj|komisch||strange / funny|ထူးဆန်း|Das ist ja komisch.|comic|seltsam|
+adj|letzt-||last|နောက်ဆုံး၊ ပြီးခဲ့တဲ့|Letzte Woche hatte Stefan frei.|"last" ≈ letzt|zuletzt|↔ nächst-
+adj|nächst-||next|နောက်|Ich habe nächste Woche wenig Arbeit.|"next" ≈ nächst|nah|↔ letzt-
+adj|schade||a pity|နှမြောစရာ|Das finde ich aber schade.|"shade" — ဝမ်းနည်းရိပ်|Schade!|
+adj|toll||great|အရမ်းကောင်း|Das ist ja toll!|"toll" — top|super, prima|
+adj|traurig||sad|ဝမ်းနည်း|Das finde ich aber traurig.|"trau-rig" — trouble|die Trauer|↔ fröhlich, glücklich
+n|die Universität|Universitäten|university|တက္ကသိုလ်|Er geht jetzt zur Universität.|English|die Uni|studieren
+n|der Arbeiter|Arbeiter|worker|အလုပ်သမား|Er hat als Bauhilfsarbeiter gearbeitet.|arbeiten + -er|die Arbeiterin|
+n|die Arbeiterin|Arbeiterinnen|worker (f)|အလုပ်သမ|Sie ist Arbeiterin.|-in|der Arbeiter|
+n|die Prüfung|Prüfungen|exam|စာမေးပွဲ|1992 hat er die Taxiprüfung gemacht.|prüfen (စစ်) → Prüfung (proof)|prüfen|der Test
+n|die Schule|Schulen|school|ကျောင်း|1972 ist er in die Schule gekommen.|school|der Schüler, der Schulabschluss|
+n|das Problem|Probleme|problem|ပြဿနာ|Kein Problem.|English|problematisch|
+n|die Stelle|Stellen|job position / place|ရာထူး၊ နေရာ|Er hat eine Stelle als Verkäufer gefunden.|stellen (ထား) → Stelle|die Arbeitsstelle|der Job
++v|war (sein)|ich war, du warst, er war|was (past of sein)|ဖြစ်ခဲ့တယ်|Wie war dein Tag?|was ≈ war|sein|Präteritum
++v|hatte (haben)|ich hatte, du hattest, er hatte|had (past of haben)|ရှိခဲ့တယ်|Ich hatte keine Zeit.|had ≈ hatte|haben|Präteritum
++v|erzählen|erzählt, hat erzählt|to tell / narrate|ပြောပြတယ်|Erzähl mal von deinem Wochenende!|zählen (ရေ) → ပုံပြင်တစ်ခုချင်းရေ|die Erzählung|
++adj|glücklich||happy|ပျော်ရွှင်|Ich bin sehr glücklich.|Glück + -lich|das Glück|↔ traurig
++n|der Schüler|Schüler|pupil|ကျောင်းသား|Die Schüler lernen Deutsch.|Schule → Schüler|die Schülerin, die Schule|der Student
++n|das Studium|Studien|university studies|ဘွဲ့သင်တန်း|Mein Studium dauert sechs Jahre.|studieren|der Student|die Ausbildung

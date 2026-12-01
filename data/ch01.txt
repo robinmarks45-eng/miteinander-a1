@@ -1,0 +1,50 @@
+# Lektion 1 · Maria – Wie geht's?
+phr|sehr gut||very good|အရမ်းကောင်းတယ်|Wie geht's? – Sehr gut, danke!|sehr = very (s…r)|sehr, gut|gut → es geht → nicht so gut
+adj|gut|besser, am besten|good / well|ကောင်းတယ်|Mir geht es gut.|"gut" ≈ good|besser, am besten, das Gute|↔ schlecht
+phr|es geht||so-so / it's okay|သိပ်မဆိုးပါဘူး / သာမန်ပါ|Wie geht's dir? – Es geht.|"it goes" → ဖြစ်သလိုပဲ|gehen|gut ↔ nicht so gut
+phr|nicht so gut||not so good|သိပ်မကောင်းဘူး|Mir geht es nicht so gut.|nicht = not|nicht, gut|↔ sehr gut
+phr|Ich heiße …||my name is …|ကျွန်တော့်နာမည် … ပါ|Ich heiße Alma.|heißen = ခေါ်တယ်|heißen, der Name|Mein Name ist …
+phr|Wie geht's?||how are you?|နေကောင်းလား|Hallo Maria! Wie geht's?|"how goes it?" — ဘယ်လိုသွားနေလဲ|gehen|Wie geht's dir? / Wie geht es Ihnen?
+phr|Und dir?||and you? (informal)|မင်းကော|Gut, danke. Und dir?|dir = မင်းကို (Dativ du)|du, dich, dir|Und Ihnen? (formal)
+adv|auch||also / too|လည်း|Auch sehr gut.|"ouch, me too!"|auch nicht|nur ↔ auch
+q|woher||where from|ဘယ်ကလဲ|Woher kommen Sie, Frau Gómez?|wo + her (ဒီဘက်ကို) → ဘယ်က|wo, wohin, her|kommen aus + Land
+v|kommen|kommt, ist gekommen|to come|လာတယ်|Ich komme aus Spanien.|"come" နဲ့ တူ|an·kommen, mit·kommen, die Ankunft, bekommen|kommen aus (Dativ)
+pron|Sie||you (formal)|ခင်ဗျား (ယဉ်ကျေးပုံစံ)|Woher kommen Sie?|အကြီး S = လေးစားမှု|Ihnen, Ihr|↔ du
+n|der Herr|Herren|Mr. / gentleman|ဦး၊ မစ္စတာ၊ လူကြီးမင်း|Guten Tag, Herr Yavuz.|"Herr" — hair ရှိတဲ့ လူကြီး|die Herren (WC), Sehr geehrte Damen und Herren|↔ die Frau; n-Deklination: dem Herrn
+n|die Frau|Frauen|Mrs. / Ms. / woman / wife|ဒေါ်၊ အမျိုးသမီး၊ ဇနီး|Woher kommen Sie, Frau Gómez?|"frow" — Frau Merkel|die Ehefrau, die Hausfrau, frauenfreundlich|↔ der Herr / der Mann
+prep|aus|+ Dativ|from / out of|… မှ (ဇာတိ)၊ … ထဲက|Ich komme aus Spanien.|aus = out (ထွက်လာ)|aus·gehen, aus·steigen, der Ausgang|aus + Dativ: aus der Türkei
+pron|ich||I|ကျွန်တော် / ကျွန်မ|Ich wohne jetzt auch hier.|ich ≈ I (ick)|mich, mir, mein|du, er, sie
+v|wohnen|wohnt, hat gewohnt|to live (reside)|နေထိုင်တယ်|Ich wohne in Neuberg.|"wohn" ≈ home → အိမ်မှာနေ|die Wohnung, der Wohnort, das Wohnzimmer, der Mitbewohner|wohnen in + Stadt
+adv|jetzt||now|အခု|Ich wohne jetzt hier.|"yetzt" — yes, now!|bis jetzt, jetzig|↔ früher, später
+adv|hier||here|ဒီမှာ|Ich bin hier!|"here" နဲ့ တူ|hierher|↔ da, dort
+phr|Na klar.||of course / sure|ဒါပေါ့|Na klar, du wohnst jetzt auch hier.|klar = clear → ရှင်းပြီးသား|klar, Alles klar!|natürlich
+pron|du||you (informal)|မင်း၊ နင် (ရင်းနှီး)|Du bist ja auch hier.|"du" ≈ thou|dich, dir, dein|↔ Sie
+v|sein|ist, ist gewesen (war)|to be|ဖြစ်တယ်၊ ရှိတယ်|Du bist ja auch hier.|bin-bist-ist-sind-seid-sind — သီချင်းလို ဆို|das Sein; war, gewesen|Perfekt: ist gewesen; Präteritum: war
+adv|ja||indeed (particle) / yes|… ပဲလေ (အလေးပေး)|Du bist ja auch hier.|ja = သိပြီးသားကို "ဟုတ်တယ်လေ"|ja (yes)|Modalpartikel: ja, doch, mal
+v|heißen|heißt, hat geheißen|to be called|… လို့ ခေါ်တယ်|Ich heiße Alma.|"heiß" (ပူ) မဟုတ်ဘူး — နာမည်ခေါ်|Wie heißt das auf Deutsch?|du heißt (s ထပ်မထည့်)
+prep|in|+ Dat (wo?) / + Akk (wohin?)|in|… မှာ၊ … ထဲ|Ich wohne in Neuberg.|in = in|im (= in dem), ins (= in das)|Wechselpräposition
+q|wie||how|ဘယ်လို|Wie heißen Sie?|"we" — ဘယ်လိုလဲ|wie viel, wie alt, wie lange|was, wer, wo
+q|wer||who|ဘယ်သူ|Wer bist du?|wer ≈ who (where မဟုတ်!)|wen, wem|wo ≠ wer!
+q|wo||where|ဘယ်မှာ|Wo wohnen Sie?|wo ≈ where (who မဟုတ်!)|woher, wohin|wer ≠ wo!
+phr|Wie geht's dir?||how are you? (informal)|မင်း နေကောင်းလား|Hallo Heba, wie geht's dir?|dir = du (Dativ)|Wie geht's?|Wie geht es Ihnen?
+phr|Wie geht es Ihnen?||how are you? (formal)|ခင်ဗျား နေကောင်းပါသလား|Guten Tag, Herr Bergmann. Wie geht es Ihnen?|Ihnen = Sie (Dativ)|Sie, Ihr|Wie geht's dir?
+n|Deutschland|Sg. (das)|Germany|ဂျာမနီနိုင်ငံ|Alfred kommt aus Deutschland.|Deutsch + Land = ဂျာမန်တို့ မြေ|deutsch, der/die Deutsche, das Deutsch|Österreich, die Schweiz
+phr|Das ist …||this is …|ဒါက … ပါ|Das ist Alma.|das = that/this|Wer ist das?|Das sind … (pl.)
+pron|sie (Sg.)||she|သူမ|Sie kommt aus Spanien.|sie ≈ she|ihr, ihre|er, es
+pron|er||he|သူ (ကျား)|Er kommt aus Italien.|er ≈ he (her မဟုတ်)|ihn, ihm, sein|sie, es
+adv|genau||exactly|အတိအကျ၊ ဟုတ်တယ်|Ja, genau!|"genau" — ge-NOW → အခုပဲ ဟုတ်တယ်|die Genauigkeit|richtig, stimmt
+conj|aber||but|ဒါပေမဲ့|Sie kommen aus Spanien. Aber sie wohnen jetzt hier.|"aber" — အဘ ဒါပေမဲ့…|sondern|Position 0 (verb ရွှေ့မသွား)
+pron|sie (Pl.)||they|သူတို့|Sie wohnen in Neuberg.|sie + verb -en = they|ihnen, ihr|Sie (formal) ≠ sie (they)
+v|buchstabieren|buchstabiert, hat buchstabiert|to spell|စာလုံးပေါင်းတယ်|Ich buchstabiere: E – R – I – T – R – E – A.|Buchstabe (စာလုံး) + -ieren|der Buchstabe, das Alphabet|Wie schreibt man das?
+conj|und||and|နှင့်၊ ပြီးတော့|Felipe und Olga|"und" ≈ and|Und dir?|Position 0
+pre|Lieblings-||favourite …|အကြိုက်ဆုံး …|die Lieblingsfarbe, die Lieblingszahl|lieb = ချစ် → အချစ်ဆုံး|lieb, lieben, lieber, am liebsten|Lieblingsessen, Lieblingsfilm
+n|die Farbe|Farben|colour|အရောင်|Meine Lieblingsfarbe ist Blau.|"far-be" → အဝေးက မြင်ရတဲ့ အရောင်|farbig, bunt|rot, blau, grün
+n|die Zahl|Zahlen|number|ဂဏန်း|Meine Lieblingszahl ist sieben.|"tally" (ရေတွက်) ≈ Zahl|zählen, bezahlen, die Postleitzahl|die Nummer
+adj|richtig||correct / right|မှန်တယ်|Richtig? – Ja, richtig!|"right-ig"|die Richtung (≠)|↔ falsch
+v|denken|denkt, hat gedacht|to think|ထင်တယ်၊ စဉ်းစားတယ်|Ich denke, es geht.|"think" ↔ denken (th→d)|der Gedanke, nachdenken|Ich denke, … / Ich glaube, …
+adj|super||super / great|အရမ်းကောင်း|Wie geht's dir, Heba? – Super!|English နဲ့ တူ|toll, prima|↔ schlecht
+n|Europa|Sg. (das)|Europe|ဥရောပ|Er kommt aus Europa.|English Europe|der Europäer, europäisch, die EU|Asien, Afrika
++n|der Name|Namen|name|နာမည်|Mein Name ist Ahmet Yavuz.|"name" နဲ့ တူ|der Vorname, der Familienname, nennen|n-Deklination: den Namen
++n|das Land|Länder|country / land|နိုင်ငံ၊ ကျေးလက်|Aus welchem Land kommen Sie?|"land" နဲ့ တူ|Deutschland, das Herkunftsland, das Ausland|↔ die Stadt
++n|Österreich|Sg. (das)|Austria|ဩစတြီးယား|Wien ist in Österreich.|Öster = east + Reich = နိုင်ငံ → အရှေ့နိုင်ငံ|der Österreicher, österreichisch|Deutschland, die Schweiz
++n|die Schweiz|Sg.|Switzerland|ဆွစ်ဇာလန်|Ich komme aus der Schweiz.|"Swiss" — die ပါတဲ့ နိုင်ငံ|der Schweizer, schweizerisch|aus der Schweiz (article ပါ!)

@@ -1,0 +1,77 @@
+# Lektion 12 · Maria – Danke für die Hilfe!
+n|das Büro|Büros|office|ရုံးခန်း|Ich arbeite im Büro.|bureau|der Bürger|
+n|das Bürgerbüro|Bürgerbüros|citizens' office|ပြည်သူ့ဝန်ဆောင်မှုရုံး|Du kannst beim Bürgerbüro anrufen.|Bürger + Büro|der Bürger, das Amt|die Anmeldung
+n|das Kindergeld|Sg.|child benefit|ကလေးထောက်ပံ့ကြေး|Du bekommst in Deutschland Kindergeld für Alma.|Kind + Geld|das Kind, das Geld|
+n|der Umzug|Umzüge|move (house)|အိမ်ပြောင်းခြင်း|Der Umzug war teuer.|um (ပြောင်း) + ziehen|um·ziehen|
+v|zahlen|zahlt, hat gezahlt|to pay|ပေးချေတယ်|In Deutschland zahlt die Familienkasse das Kindergeld.|Zahl (ဂဏန်း) → zahlen|bezahlen, die Zahl|
+n|der Bürger|Bürger|citizen|နိုင်ငံသား|Sie ist EU-Bürgerin.|"burgher" ≈ Bürger|die Bürgerin, das Bürgerbüro|
+n|die Bürgerin|Bürgerinnen|citizen (f)|နိုင်ငံသူ|Sie ist EU-Bürgerin.|-in|der Bürger|
+n|der/die Deutsche|Deutschen|German (person)|ဂျာမန်လူမျိုး|Sie möchte Deutsche werden.|deutsch → der/die Deutsche|Deutschland|Adjektiv-Nomen: ein Deutscher
+n|die Europäische Union (EU)|Sg.|European Union|ဥရောပသမဂ္ဂ|Polen ist in der EU.|English EU|Europa|
+v|aus·drucken|druckt aus, hat ausgedruckt|to print out|ပရင့်ထုတ်တယ်|Sie können das Formular selbst ausdrucken.|aus + drucken|der Drucker|trennbar
+v|aus·füllen|füllt aus, hat ausgefüllt|to fill in|ဖြည့်တယ် (ဖောင်)|Sie müssen nur zwei Formulare ausfüllen.|aus + füllen (fill)|füllen, voll|das Formular
+n|das Formular|Formulare|form|ဖောင်|Füllen Sie das Formular aus.|form|der Antrag|
+v|müssen|muss, hat gemusst|must / have to|… ရမယ်|Sie müssen die Formulare unterschreiben.|"must" ≈ muss|das Muss|Modalverb; ich/er muss
+v|schicken|schickt, hat geschickt|to send|ပို့တယ်|Dann schicken Sie die Formulare an die Familienkasse.|"ship" ≈ schicken|senden|
+v|unterschreiben|unterschreibt, hat unterschrieben|to sign|လက်မှတ်ထိုးတယ်|Sie müssen die Formulare unterschreiben.|unter + schreiben|die Unterschrift|nicht trennbar
+n|die Liste|Listen|list|စာရင်း|Schreiben Sie eine To-do-Liste.|list|die Einkaufsliste|
+n|die Auskunft|Auskünfte|information|သတင်းအချက်အလက်|Ich brauche eine Auskunft.|aus + kommen → ထွက်လာတဲ့သတင်း|die Information|
+v|verstehen|versteht, hat verstanden|to understand|နားလည်တယ်|Habe ich das richtig verstanden?|ver- + stehen → understand (under-stand)|das Verständnis|
+phr|Auf Wiederhören.||goodbye (phone)|(ဖုန်း) နောက်မှပြောမယ်|Vielen Dank. Auf Wiederhören.|wieder + hören|Auf Wiedersehen|
+v|dürfen|darf, hat gedurft|may / be allowed to|… ခွင့်ရှိတယ်|Darf ich ein Stück Schokolade essen?|"dare" ≈ darf|erlaubt|Modalverb
+v|rauchen|raucht, hat geraucht|to smoke|ဆေးလိပ်သောက်တယ်|Ja, Sie dürfen hier rauchen.|Rauch (မီးခိုး) → smoke|der Rauch, der Raucher|
+v|erlauben|erlaubt, hat erlaubt|to allow|ခွင့်ပြုတယ်|Das ist erlaubt.|er- + lauben (allow)|die Erlaubnis|↔ verbieten
+adj|verboten||forbidden|တားမြစ်|Hier ist Rauchen verboten.|ver- + bieten → forbidden|verbieten, das Verbot|↔ erlaubt
+v|auf·passen|passt auf, hat aufgepasst|to pay attention / watch out|သတိထားတယ်|Hier muss man aufpassen.|auf + passen|Pass auf!|Vorsicht!
+v|grillen|grillt, hat gegrillt|to barbecue|အကင်ကင်တယ်|Hier darf man nicht grillen.|grill|der Grill|
+v|lachen|lacht, hat gelacht|to laugh|ရယ်တယ်|Wir lachen viel.|laugh ≈ lachen|das Lachen|↔ weinen
+adj|leise||quiet|တိတ်တိတ်|Hier muss man leise sein.|"lazy" voice|leiser|↔ laut
+n|das Schild|Schilder|sign|ဆိုင်းဘုတ်|Wählen Sie ein Schild.|"shield" ≈ Schild||
+v|schließen|schließt, hat geschlossen|to close|ပိတ်တယ်|Man muss die Tür schließen.|"shut" ≈ schließen|geschlossen, der Schlüssel|↔ öffnen
+v|tragen|trägt, hat getragen|to carry / wear|သယ်တယ်၊ ဝတ်တယ်|Hier muss man einen Helm tragen.|"drag" ≈ tragen; a→ä|der Träger|an·ziehen
+prep|ab||from (time)|… မှစ၍|Ich bin ab sechs zu Hause.|ab = from|ab sofort, ab morgen|
+prep|bis||until|… အထိ|Ich arbeite noch bis halb sechs.|"bis" — by this time|bis bald|von … bis
+n|der Brief|Briefe|letter|စာ|Ich muss einen Brief ausdrucken.|"brief" (စာတို)|die Briefmarke, der Briefkasten|
+adv|erst||only / not until|… မှ|Er hat erst ab 18 Uhr Zeit.|erst = first → မှ|zuerst, erste|nur vs erst
+n|das Gespräch|Gespräche|conversation|စကားဝိုင်း|Das Gespräch war gut.|ge- + sprechen|sprechen|
+q|warum||why|ဘာကြောင့်|Warum schreibt Maria?|wa- + rum (around) → why|darum|weil (because)
+adj|klar||clear|ရှင်း|Ja, klar.|clear ≈ klar|erklären|Alles klar!
+n|der Test|Tests|test|စာမေးပွဲ|Ich lerne immer nur kurz vor dem Test.|English|testen|die Prüfung
+n|der Hunger|Sg.|hunger|ဗိုက်ဆာခြင်း|Nach dem Training habe ich Hunger.|hunger|hungrig|der Durst
+n|die Angabe|Angaben|detail / information|ဖော်ပြချက်|Angaben zur Person|an + geben|an·geben|
+n|die Person|Personen|person|လူ|Wie viele Personen?|English|persönlich|
+n|der Geburtsort|Geburtsorte|place of birth|မွေးရပ်မြို့|Geburtsort: Yangon|Geburt + Ort|geboren|
+n|das Geschlecht|Geschlechter|sex / gender|လိင်|Geschlecht: männlich|"ge-schlecht" — kind|männlich, weiblich|
+adj|männlich||male|ကျား|Geschlecht: männlich|Mann + -lich|der Mann|↔ weiblich
+adj|weiblich||female|မ|Geschlecht: weiblich|Weib (မိန်းမ) + -lich|die Frau|↔ männlich
+adj|divers||diverse (third gender)|အခြား (တတိယလိင်)|Geschlecht: divers|diverse||
+n|die Nationalität|Nationalitäten|nationality|နိုင်ငံသား|Nationalität: myanmarisch|nationality|die Nation|die Staatsangehörigkeit
+n|der Staat|Staaten|state / country|နိုင်ငံ|Deutschland ist ein Staat in Europa.|state ≈ Staat|die Staatsangehörigkeit|das Land
+n|der Stift|Stifte|pen / pencil|ဘောပင်၊ ခဲတံ|Hier sind Stifte und Papier.|"stift" — stick|der Bleistift|
+n|das Fenster|Fenster|window|ပြတင်းပေါက်|Alma kann aus dem Fenster schauen.|fenestra|die Tür|
+n|der Spielplatz|Spielplätze|playground|ကစားကွင်း|Alma will zum Spielplatz gehen.|Spiel + Platz|spielen|
+v|baden|badet, hat gebadet|to bathe / swim|ရေချိုးတယ်|Im Sommer baden wir im See.|bath|das Bad|
+v|besuchen|besucht, hat besucht|to visit|လည်ပတ်တယ်၊ သွားတွေ့တယ်|Ich besuche meine Oma.|be- + suchen|der Besuch|
+v|ein·laden|lädt ein, hat eingeladen|to invite|ဖိတ်တယ်|Du kannst Freunde einladen.|ein + laden (load)|die Einladung|trennbar; a→ä
+n|die Idee|Ideen|idea|အကြံ|Gute Idee!|idea|ideal|
+v|wandern|wandert, ist gewandert|to hike|တောင်တက်လမ်းလျှောက်တယ်|Du kannst wandern.|wander|die Wanderung|Perfekt mit sein
+n|die Anlage|Anlagen|enclosure / attachment|ပူးတွဲပါ|Die genauen Angaben finden Sie in der Anlage.|an + legen|an·legen|
+n|die Anrede|Anreden|form of address|နှုတ်ခွန်းဆက်|Anrede: Sehr geehrte Damen und Herren|an + reden|reden|
+n|der Antrag|Anträge|application (form)|လျှောက်လွှာ|Antrag auf Kindergeld|an + tragen|beantragen|
+v|beantragen|beantragt, hat beantragt|to apply for|လျှောက်ထားတယ်|Hiermit beantrage ich Kindergeld.|be- + Antrag|der Antrag|
+n|der Betreff|Betreffe|subject (letter/email)|အကြောင်းအရာ|Betreff: Antrag auf Kindergeld|betreffen (သက်ဆိုင်)|betreffen|
+n|die Dame|Damen|lady|အမျိုးသမီး|Sehr geehrte Damen und Herren, …|dame|die Damen (WC)|der Herr
+adj|geehrt||honoured / dear (letter)|လေးစားအပ်သော|Sehr geehrte Frau Müller, …|Ehre (ဂုဏ်) → geehrt|die Ehre|
+n|das Datum|Daten|date|ရက်စွဲ|Datum: 2. Dezember 2026|date|die Daten (data)|
+adj|freundlich||friendly|ဖော်ရွေ|Mit freundlichen Grüßen|Freund + -lich|der Freund|↔ unfreundlich
+n|der Gruß|Grüße|greeting|နှုတ်ဆက်စကား|Mit freundlichen Grüßen|grüßen → greet|grüßen|Viele Grüße
+n|der Ort|Orte|place|နေရာ|Ort und Datum|"ort" — spot|der Wohnort, der Geburtsort|
++n|das Amt|Ämter|office / authority|ရုံး (အစိုးရ)|Ich muss zum Amt.|"amt" — administration|das Bürgerbüro|die Behörde
++v|(sich) an·melden|meldet an, hat angemeldet|to register|မှတ်ပုံတင်တယ်|Ich muss mich anmelden.|an + melden (သတင်းပို့)|die Anmeldung|
++n|der Ausweis|Ausweise|ID card|သက်သေခံကတ်|Haben Sie einen Ausweis?|aus + weisen (ပြ)|der Personalausweis|der Pass
++n|der Pass|Pässe|passport|နိုင်ငံကူးလက်မှတ်|Mein Pass ist noch gültig.|passport|der Reisepass|der Ausweis
++adj|gültig||valid|သက်တမ်းရှိ|Der Pass ist bis 2030 gültig.|"guilt"? no — valid|ungültig|
++n|die Bank|Banken|bank|ဘဏ်|Ich gehe zur Bank.|bank|das Konto|die Bank (Pl. Bänke) = ခုံ
++n|das Konto|Konten|bank account|ဘဏ်စာရင်း|Ich habe ein Konto bei der Bank.|account|die Bank|
++v|überweisen|überweist, hat überwiesen|to transfer (money)|ငွေလွှဲတယ်|Ich überweise die Miete.|über (ကျော်) + weisen|die Überweisung|
++n|der Name|Namen|name|နာမည်|Bitte schreiben Sie Ihren Namen.|name|der Vorname|n-Deklination

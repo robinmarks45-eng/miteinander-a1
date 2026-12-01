@@ -1,0 +1,69 @@
+# Lektion 14 · Amadou – Das kriegen wir hin!
+v|an·ziehen|zieht an, hat angezogen|to put on (clothes)|ဝတ်တယ်|Was soll man anziehen?|an + ziehen (ဆွဲ)|aus·ziehen, um·ziehen|trennbar
+n|der Anzug|Anzüge|suit|ဝတ်စုံ|Er hat keinen Anzug.|an·ziehen → Anzug|an·ziehen|
+v|beginnen|beginnt, hat begonnen|to begin|စတယ်|Wann beginnt die Feier?|begin|der Beginn|an·fangen
+n|die Feier|Feiern|celebration|ပွဲ|Die Feier beginnt um 19 Uhr.|"fire" party|feiern|die Party
+v|bitten|bittet, hat gebeten|to ask (request)|တောင်းဆိုတယ်|Wir bitten um festliche Kleidung.|bitte → bitten|bitte, die Bitte|bitten um + Akk
+n|die Kleidung|Sg.|clothing|အဝတ်အစား|Wir bitten um festliche Kleidung.|Kleid → Kleidung (cloth)|das Kleid|
+n|die Einladung|Einladungen|invitation|ဖိတ်စာ|Einladung zur Abiturfeier|ein·laden → Einladung|ein·laden|
+n|die Bluse|Blusen|blouse|ဘလောက်စ်|Sie trägt eine Bluse.|blouse||
+n|das Hemd|Hemden|shirt|ရှပ်အင်္ကျီ|Er trägt ein weißes Hemd.|"hemd" — chemise||
+n|die Hose|Hosen|trousers|ဘောင်းဘီ|Die Person trägt eine Hose.|"hose" — ပိုက်လို ရှည်ရှည်|die Jeans|
+n|die Jacke|Jacken|jacket|ဂျာကင်|Nimm eine Jacke mit!|jacket||der Mantel
+n|die Jeans|Jeans|jeans|ဂျင်းဘောင်းဘီ|Ich trage gern Jeans.|English||
+n|das Kleid|Kleider|dress|ဂါဝန်|Die Frau trägt ein Kleid.|"clad" ≈ Kleid|die Kleidung|
+n|die Krawatte|Krawatten|tie|နက်ကတိုင်|Er trägt eine Krawatte.|Croat (Croatian tie)||
+n|der Mantel|Mäntel|coat|ကုတ်အင်္ကျီ|Der Mantel sieht cool aus.|mantle ≈ Mantel||die Jacke
+n|der Pullover|Pullover|pullover|ဆွယ်တာ|Der Pullover ist warm.|pull over|der Pulli|
+n|der Rock|Röcke|skirt|စကတ်|Der Rock gefällt mir gut.|"rock" ≠ music — skirt!||
+n|der Schuh|Schuhe|shoe|ဖိနပ်|Diese Schuhe sind toll.|shoe ≈ Schuh|der Handschuh|
+n|der Stiefel|Stiefel|boot|ဘွတ်ဖိနပ်|Im Winter trage ich Stiefel.|"stiff" boot||
+pre|hell-||light (colour)|အရောင်နု|hellgrün, hellblau|hell = bright|hell|↔ dunkel-
+v|mit·kommen|kommt mit, ist mitgekommen|to come along|လိုက်လာတယ်|Amadou möchte gern mitkommen.|mit + kommen|kommen|trennbar; sein
+v|aus·sehen|sieht aus, hat ausgesehen|to look (appear)|ပုံပေါက်တယ်|Der Mantel sieht cool aus.|aus + sehen|das Aussehen|trennbar; e→ie
+art|welch-||which|ဘယ်|Welchen Mantel findest du schön?|"which" ≈ welch|welcher, welche, welches|der-Endung
+art|dies-||this|ဒီ|Diesen oder diesen?|"these" ≈ dies|dieser, diese, dieses|der-Endung
+adv|zu||too|လွန်း|Die Hose ist zu eng.|"too" ≈ zu|zu viel|
+adj|eng||tight / narrow|ကျပ်|Die Hose ist zu eng.|"eng" — ကျဉ်း|die Enge|↔ weit
+adj|weit||wide / loose|ချောင်|Die Hose ist zu weit.|wide|die Weite|↔ eng
+n|der Hund|Hunde|dog|ခွေး|Der Hund ist zu dick.|"hound" ≈ Hund|die Katze|
+adj|dick||fat / thick|ဝ၊ ထူ|Der Hund ist zu dick.|"thick" ≈ dick|die Dicke|↔ dünn
+adj|dünn||thin|ပိန်၊ ပါး|Der Hund ist nicht dünn.|"thin" ≈ dünn||↔ dick
+adj|leicht||light / easy|ပေါ့၊ လွယ်|Das Kind ist zu leicht.|light ≈ leicht|vielleicht|↔ schwer
+adj|schwer||heavy / difficult|လေး၊ ခက်|Das Kind ist nicht schwer.|"swear" — လေးလို့ ဆဲ|schwierig|↔ leicht
+adj|besser||better|ပိုကောင်း|Das Kleid gefällt mir besser.|better ≈ besser|gut → besser → am besten|Komparativ
+phr|am besten||best|အကောင်းဆုံး|Am besten gefällt mir der Anzug.|best|gut, besser|Superlativ
+pron|mehr||more|ပို|Diese Schuhe kosten mehr.|more ≈ mehr|viel → mehr → am meisten|
+phr|am meisten||most|အများဆုံး|Diese Schuhe kosten am meisten.|most|viel, mehr|
+adv|lieber||rather / prefer|ပိုကြိုက်|Lieber schaue ich Fußball.|lieb → lieber|gern → lieber → am liebsten|
+phr|am liebsten||most of all (prefer)|အကြိုက်ဆုံး|Am liebsten spiele ich selbst Fußball.|lieb|gern, lieber|
+v|aus·geben|gibt aus, hat ausgegeben|to spend (money)|သုံးစွဲတယ်|Für Kinokarten gebe ich viel Geld aus.|aus + geben (ပေး)|geben, die Ausgabe|↔ sparen
+n|die Bahn|Bahnen|railway / train|ရထား|Für Bus & Bahn gebe ich mehr Geld aus.|"bahn" (Autobahn)|der Bahnhof, die U-Bahn|
+n|der Burger|Burger|burger|ဘာဂါ|Ich esse gern Burger.|English||
+prep|für|+ Akkusativ|for|… အတွက်|Für Kinokarten gebe ich viel Geld aus.|"for" ≈ für|dafür|für + Akk
+n|das Kino|Kinos|cinema|ရုပ်ရှင်ရုံ|Wir gehen ins Kino.|kinema|der Film|
+n|die Karte|Karten|card / ticket / map|ကတ်၊ လက်မှတ်၊ မြေပုံ|Ich kaufe zwei Karten.|card ≈ Karte|die Fahrkarte, die Speisekarte, die Kreditkarte|
+n|das Theater|Theater|theatre|ပြဇာတ်ရုံ|Ich gebe am meisten Geld für Theaterkarten aus.|English||
+adj|fertig||finished / ready|ပြီးပြီ၊ အသင့်|Frau Jovanovic macht den Anzug in zwei Tagen fertig.|"fertig" — fair-tick ✓|fertig machen|
+n|die Sache|Sachen|thing|ပစ္စည်း|Die Sachen sind erst in einer Woche fertig.|"sake" — thing|sachlich|das Ding
+v|warten|wartet, hat gewartet|to wait|စောင့်တယ်|Wir können warten.|"wait" ≈ warten|das Wartezimmer|warten auf + Akk
+v|bestellen|bestellt, hat bestellt|to order|မှာတယ်|Dann bestell ihn doch mal.|be- + stellen|die Bestellung|
+v|meinen|meint, hat gemeint|to mean / think|ဆိုလိုတယ်၊ ထင်တယ်|Meinst du?|"mean" ≈ meinen|die Meinung|
+n|das T-Shirt|T-Shirts|T-shirt|တီရှပ်|Das T-Shirt hier ist schön.|English||
+n|das Geschäft|Geschäfte|shop / business|ဆိုင်၊ လုပ်ငန်း|In welchem Geschäft möchten Sie arbeiten?|schaffen (လုပ်) → Geschäft|der Geschäftsmann|der Laden
+n|der Mitarbeiter|Mitarbeiter|employee|ဝန်ထမ်း|Wir suchen Mitarbeiter.|mit + arbeiten|die Mitarbeiterin|der Kollege
+n|die Mitarbeiterin|Mitarbeiterinnen|employee (f)|ဝန်ထမ်း (မ)|Die Mitarbeiterin ist nett.|-in|der Mitarbeiter|
+phr|Achtung!||attention!|သတိ!|Achtung: Das Spiel ist nicht am Sonntag!|achten (သတိထား)|achten|Vorsicht!
+n|die Änderung|Änderungen|change|ပြောင်းလဲမှု|Es gibt zwei Änderungen im Terminplan.|ändern + -ung|ändern, anders|
+v|aus·fallen|fällt aus, ist ausgefallen|to be cancelled|ဖျက်သိမ်းခံရတယ်|Das Training am 11.6. fällt aus.|aus + fallen|der Ausfall|trennbar; sein
+n|die Bewerbung|Bewerbungen|application (job)|အလုပ်လျှောက်လွှာ|Vielen Dank für Ihre Bewerbung.|sich bewerben|der Bewerber|
+adj|dritt-||third|တတိယ|der dritte Tag|drei → dritt|drei|
+adj|gleich||same|တူ|Treffpunkt und Uhrzeit bleiben gleich.|"like" ≈ gleich|vergleichen|
+v|hoffen|hofft, hat gehofft|to hope|မျှော်လင့်တယ်|Ich hoffe, du kannst kommen.|hope ≈ hoffen|die Hoffnung, hoffentlich|
+adj|zweit-||second|ဒုတိယ|der zweite Termin|zwei → zweit|zwei|
++v|kriegen|kriegt, hat gekriegt|to get (colloquial)|ရတယ် (အပြော)|Das kriegen wir hin!|= bekommen (ပေါ့ပေါ့)|bekommen|
++v|(sich) aus·ziehen|zieht aus, hat ausgezogen|to take off (clothes) / move out|ချွတ်တယ်၊ ပြောင်းထွက်တယ်|Zieh die Schuhe aus!|aus + ziehen|an·ziehen|↔ an·ziehen
++n|die Größe|Größen|size|အရွယ်အစား|Welche Größe haben Sie?|groß → Größe|groß|
++v|verkaufen|verkauft, hat verkauft|to sell|ရောင်းတယ်|Er verkauft Kleidung.|ver- + kaufen|der Verkäufer|↔ kaufen
++n|die Kreditkarte|Kreditkarten|credit card|အကြွေးကတ်|Kann ich mit Kreditkarte zahlen?|credit card|die Karte|bar zahlen
++v|an·probieren|probiert an, hat anprobiert|to try on|ဝတ်ကြည့်တယ်|Kann ich die Hose anprobieren?|an + probieren (try)|probieren|

@@ -1,0 +1,69 @@
+# Lektion 5 · Luna – Wann hast du Zeit?
+n|der Montag|Montage|Monday|တနင်္လာနေ့|Am Montag habe ich frei.|Mond (လ) + Tag → Moon-day|montags|am + Wochentag
+n|der Dienstag|Dienstage|Tuesday|အင်္ဂါနေ့|Am Dienstag habe ich Deutschkurs.|Dienst (အလုပ်) + Tag|dienstags|
+n|der Mittwoch|Mittwoche|Wednesday|ဗုဒ္ဓဟူးနေ့|Am Mittwoch gehe ich zum Arzt.|Mitte (အလယ်) + Woche → အပတ်လယ်|mittwochs, die Mitte|
+n|der Donnerstag|Donnerstage|Thursday|ကြာသပတေးနေ့|Das Training ist am Donnerstag.|Donner (မိုးကြိုး) = Thor's day|donnerstags, der Donner|
+n|der Freitag|Freitage|Friday|သောကြာနေ့|Am Freitag gehe ich ins Kino.|frei? (မဟုတ်: Freya's day) — free day လို မှတ်|freitags|
+n|der Samstag|Samstage|Saturday|စနေနေ့|Am Samstag kaufe ich ein.|"Sams" ≈ Saturn|samstags, der Sonnabend|
+n|der Sonntag|Sonntage|Sunday|တနင်္ဂနွေနေ့|Am Sonntag schlafe ich lange.|Sonne + Tag → Sun-day|sonntags|
+q|wann||when|ဘယ်တော့|Wann hat Luna Deutschkurs?|wann ≈ when|wann (≠ wenn)|wo, wie
+n|der Deutschkurs|Deutschkurse|German course|ဂျာမန်စာသင်တန်း|Luna hat am Dienstag Deutschkurs.|Deutsch + Kurs|der Kurs|
+n|die Zeit|Zeiten|time|အချိန်|Wann hat Luna Zeit?|"tide" ≈ Zeit|die Freizeit, die Uhrzeit, die Öffnungszeit, zeitig|Zeit haben
+prep|am||on (day) / in the (time of day)|… နေ့မှာ၊ … အချိန်မှာ|am Mittag, am Montag|am = an + dem|an|am + Tag/Tageszeit; in der Nacht!
+n|der Mittag|Mittage|noon|မွန်းတည့်|Am Mittag esse ich.|Mitte (အလယ်) + Tag → နေ့လယ်|das Mittagessen, mittags, der Nachmittag|
+n|der Morgen|Morgen|morning|မနက်|Am Morgen trinke ich Kaffee.|morning|morgens, Guten Morgen; morgen (မနက်ဖြန်)!|der Abend
+n|der Nachmittag|Nachmittage|afternoon|နေ့လည်ခင်း|Am Nachmittag habe ich Zeit.|nach (နောက်) + Mittag|nachmittags|der Vormittag
+n|der Vormittag|Vormittage|late morning|မွန်းမတည့်မီ|Am Vormittag arbeite ich.|vor (ရှေ့) + Mittag|vormittags|der Nachmittag
+n|die Nacht|Nächte|night|ည|In der Nacht schlafe ich.|night ≈ Nacht|nachts, Gute Nacht, der Nachtdienst|in der Nacht (am မဟုတ်!)
+n|der Abend|Abende|evening|ညနေ|Am Abend sehe ich fern.|"a-bend" နေကွေ့|abends, das Abendessen|der Morgen
+n|die Uhr|Uhren|clock / watch / o'clock|နာရီ|Wie viel Uhr ist es?|"hour" ≈ Uhr|die Uhrzeit|die Stunde (ကြာချိန်) ≠ die Uhr (အချိန်)
+pron|es||it (impersonal)|(ဘာမှမဆိုင်) es|Es ist 16:20 Uhr.|weather/time "it"|es regnet, es gibt|
+phr|von … bis …||from … to …|… မှ … အထိ|Von wann bis wann arbeitet sie?|von = from, bis = until|von, bis|von 8 bis 17 Uhr
+prep|um||at (clock time)|… နာရီမှာ|Wann hat sie Zeit? Um 20 Uhr.|um + Uhrzeit|um … herum|am Montag um 8 Uhr
+n|die Hausaufgabe|Hausaufgaben|homework|အိမ်စာ|Ich mache um 17 Uhr Hausaufgaben.|Haus + Aufgabe (တာဝန်)|die Aufgabe|machen
+adj|frei||free (not busy / no cost)|အားတယ်၊ အလကား|Am Montag habe ich frei.|free|die Freizeit, frei haben, der Freitag|↔ besetzt
+phr|frei haben||to have time off|အားလပ်ရက်ရှိ|Am Montag habe ich frei.|free + have|frei|Urlaub haben
+n|das Wochenende|Wochenenden|weekend|စနေ/တနင်္ဂနွေ|Am Wochenende mache ich Picknick.|Woche + Ende|die Woche, das Ende|am Wochenende
+v|trinken|trinkt, hat getrunken|to drink|သောက်တယ်|Er trinkt Kaffee.|"drink" ≈ trinken|das Getränk, der Trinker|essen
+n|der Kaffee|Kaffees|coffee|ကော်ဖီ|Er trinkt Kaffee.|coffee|das Café (ဆိုင်)|der Tee
+v|telefonieren|telefoniert, hat telefoniert|to phone|ဖုန်းပြောတယ်|Er telefoniert.|Telefon + -ieren|das Telefon|mit jemandem telefonieren
+n|die Pause|Pausen|break|အနားယူချိန်|Er macht Pause.|pause|die Mittagspause|Pause machen
+v|kochen|kocht, hat gekocht|to cook|ချက်ပြုတ်တယ်|Er kocht.|cook ≈ kochen|der Koch, die Küche, das Kochbuch|backen
+v|suchen|sucht, hat gesucht|to look for|ရှာတယ်|Was sucht Luna?|"seek" ≈ suchen|besuchen, die Suche|finden
+n|der Termin|Termine|appointment|ချိန်းဆိုချက်|Hast du noch einen Termin?|"term" (သတ်မှတ်ရက်)|der Arzttermin, der Terminkalender|das Datum
+v|brauchen|braucht, hat gebraucht|to need|လိုအပ်တယ်|Ich brauche einen Schlüssel.|"brauch" — ဘရောက်ချ်လေး လိုတယ်|gebrauchen|+ Akkusativ
+n|die Briefmarke|Briefmarken|stamp|တံဆိပ်ခေါင်း|Hast du eine Briefmarke?|Brief (စာ) + Marke|der Brief|die Post
+n|der Schirm|Schirme|umbrella|ထီး|Es regnet. Hast du einen Schirm?|"shirm" — shield (ကာ)|der Regenschirm, der Bildschirm|der Regen
+n|die Brille|Brillen|glasses|မျက်မှန်|Wo ist meine Brille?|"brilliant" — ကြည်ကြည်လင်လင်|die Sonnenbrille|das Auge
+n|das Feuerzeug|Feuerzeuge|lighter|မီးခြစ်|Hast du ein Feuerzeug?|Feuer (မီး) + Zeug (ပစ္စည်း)|das Feuer|die Zigarette
+n|die Tasse|Tassen|cup|ခွက်|Eine Tasse Kaffee, bitte.|"tass" (French tasse)|die Kaffeetasse|das Glas
+n|der Koffer|Koffer|suitcase|ခရီးဆောင်သေတ္တာ|Der Koffer ist schwer.|"coffer" (သေတ္တာ)|das Gepäck|die Reise
+n|das Lineal|Lineale|ruler|ပေတံ|Ich brauche ein Lineal.|line (မျဉ်း)|die Linie|der Bleistift
+n|die Zeitung|Zeitungen|newspaper|သတင်းစာ|Opa liest die Zeitung.|Zeit (အချိန်) → သတင်း|die Zeitschrift|lesen
+phr|Tut mir leid.||I'm sorry|စိတ်မကောင်းပါဘူး|Hast du eine Brille? – Nein, tut mir leid.|leid = ဝမ်းနည်း|leidtun, leider|Entschuldigung
+prep|vor||before / to (time)|… မတိုင်ခင်|Es ist Viertel vor neun.|"fore" ≈ vor|vorher, der Vormittag|↔ nach
+n|das Viertel|Viertel|quarter|လေးပုံတစ်ပုံ၊ ၁၅ မိနစ်|Es ist Viertel nach neun.|vier → Viertel (1/4)|vier|halb
+prep|nach||after / past (time) / to (place)|… ပြီးနောက်၊ … သို့|Es ist Viertel nach neun.|"nach" ≈ next/after|nachher, der Nachmittag|↔ vor; nach Hause
+adj|halb||half|တစ်ဝက်|Es ist halb neun. (= 8:30!)|half ≈ halb; halb neun = ၉ ဖို့ တစ်ဝက်|die Hälfte|8:30 = halb neun
+phr|Wie spät ist es?||what time is it?|ဘယ်နှနာရီရှိပြီလဲ|Wie spät ist es? – Es ist drei Uhr.|spät = late → ဘယ်လောက် နောက်ကျပြီလဲ|spät, später|Wie viel Uhr ist es?
+phr|Wie viel Uhr ist es?||what time is it?|ဘယ်နှနာရီလဲ|Wie viel Uhr ist es? – Halb zehn.|how much clock|wie viel|Wie spät ist es?
+n|das Krankenhaus|Krankenhäuser|hospital|ဆေးရုံ|Ich arbeite im Krankenhaus.|krank (နာ) + Haus|krank, der Krankenpfleger|die Klinik, die Praxis
+n|der Laden|Läden|shop|ဆိုင်|Im Blumenladen kauft sie Blumen.|"lading" (ကုန်တင်)|der Blumenladen|das Geschäft
+n|das Restaurant|Restaurants|restaurant|စားသောက်ဆိုင်|Gehen wir ins Restaurant?|English|das Café|der Kellner
+n|der Zahnarzt|Zahnärzte|dentist|သွားဆရာဝန်|Ich habe einen Zahnarzttermin.|Zahn (သွား) + Arzt|der Zahn, die Zahnärztin|
+n|die Zahnärztin|Zahnärztinnen|dentist (f)|သွားဆရာဝန် (မ)|Die Zahnärztin ist nett.|-in|der Zahnarzt|
+n|die Öffnungszeit|Öffnungszeiten|opening hours|ဖွင့်ချိန်|Wie sind die Öffnungszeiten?|öffnen (ဖွင့်) + Zeit|öffnen, offen|geöffnet ↔ geschlossen
+adj|geöffnet||open|ဖွင့်ထားတယ်|Ist das Restaurant am Montag geöffnet?|öffnen → geöffnet|öffnen, offen|↔ geschlossen
+adj|geschlossen||closed|ပိတ်ထားတယ်|Am Sonntag ist der Laden geschlossen.|schließen → geschlossen|schließen, der Schlüssel|↔ geöffnet
+v|gehen|geht, ist gegangen|to go / walk|သွားတယ်|Ich gehe nach Hause.|"go" ≈ gehen|der Gang, aus·gehen, spazieren gehen|fahren (ယာဉ်) vs gehen (ခြေ)
+adj|kurz|kürzer, am kürzesten|short|တို|Sie duscht kurz.|"curt" ≈ kurz|die Kürze, kürzlich|↔ lang
+phr|zu Hause||at home|အိမ်မှာ|Um wie viel Uhr ist Luna zu Hause?|zu Hause (နေ) vs nach Hause (သွား)|das Haus|wo? zu Hause / wohin? nach Hause
+adv|leider||unfortunately|ကံမကောင်းစွာ|Am Montag habe ich leider keine Zeit.|leid (ဝမ်းနည်း) → leider|leidtun|↔ zum Glück
+n|die Frage|Fragen|question|မေးခွန်း|Ich habe eine Frage.|fragen → Frage|fragen, der Fragebogen|↔ die Antwort
+n|die Antwort|Antworten|answer|အဖြေ|Die Antwort ist: Ja.|ant- + Wort (စကား) → answer word|antworten, beantworten|↔ die Frage
++n|die Stunde|Stunden|hour (duration) / lesson|နာရီ (ကြာချိန်)|Der Kurs dauert zwei Stunden.|"stunned" တစ်နာရီလုံး|stündlich, die Deutschstunde|die Uhr
++n|die Minute|Minuten|minute|မိနစ်|Ich komme in fünf Minuten.|English|die Sekunde|die Stunde
++v|dauern|dauert, hat gedauert|to last / take (time)|ကြာတယ်|Wie lange dauert der Kurs?|"duration" ≈ dauern|die Dauer|Wie lange?
++adj|spät|später, am spätesten|late|နောက်ကျ|Es ist schon spät.|"spät" — spade နဲ့ ညဘက်ထိ တူး|später, verspätet, die Verspätung|↔ früh
++adv|heute||today|ဒီနေ့|Heute habe ich Zeit.|hoy-te → today|heutig|gestern, morgen
++adv|morgen||tomorrow|မနက်ဖြန်|Bis morgen!|der Morgen (မနက်) → နောက်မနက် = မနက်ဖြန်|übermorgen|heute, gestern

@@ -1,0 +1,77 @@
+# Lektion 3 · Zofia – Was sind Sie von Beruf?
+n|die Kamera|Kameras|camera|ကင်မရာ|Zofia hat eine Kamera.|English|fotografieren, das Foto|das Handy
+n|das Papier|Papiere|paper|စက္ကူ|Wo ist denn das Papier? Hier ist es.|English paper|die Papiere (documents)|der Stift
+n|der Bleistift|Bleistifte|pencil|ခဲတံ|Ich schreibe mit dem Bleistift.|Blei (ခဲ) + Stift (တံ) — တိုက်ရိုက်ဘာသာပြန်!|der Stift, der Kugelschreiber|der Radiergummi
+n|die Tasche|Taschen|bag|အိတ်|Was fehlt? Die Tasche.|"tash" — ပစ္စည်းထည့်အိတ်|die Handtasche, die Hosentasche|der Rucksack
+n|der Kleber|Kleber|glue|ကော်|Hast du einen Kleber?|kleben (ကပ်) → Kleber|kleben, klebrig|die Schere
+n|die Schere|Scheren|scissors|ကတ်ကြေး|Die Schere ist in der Tasche.|"shear" ≈ Schere|schneiden|der Kleber
+n|das Handy|Handys|mobile phone|မိုဘိုင်းဖုန်း|Mein Handy ist neu.|"handy" = လက်ထဲ အဆင်ပြေ|die Handynummer|das Telefon, das Smartphone
+n|der Rucksack|Rucksäcke|backpack|ကျောပိုးအိတ်|Der Rucksack ist schwer.|Rücken (ကျော) + Sack (အိတ်)|der Rücken, der Sack|die Tasche
+pron|es||it|၎င်း (neuter)|Wo ist das Papier? Hier ist es.|das → es|das|er (der), sie (die), es (das)
+n|das Buch|Bücher|book|စာအုပ်|Das Buch ist interessant.|"book" ≈ Buch|die Buchhandlung, buchen, der Buchstabe|das Heft
+n|der Drucker|Drucker|printer|ပရင်တာ|Der Drucker ist kaputt.|drucken (ပုံနှိပ်) → Drucker|drucken, aus·drucken|der Computer
+n|der Geldbeutel|Geldbeutel|wallet / purse|ပိုက်ဆံအိတ်|Mein Geldbeutel ist leer.|Geld (ငွေ) + Beutel (အိတ်ငယ်)|das Geld|das Portemonnaie
+n|das Heft|Hefte|exercise book|ဗလာစာအုပ်|Was kostet das Heft?|"heft" — ပါးပါးလေး ရေးစာအုပ်|das Arbeitsheft|das Buch
+n|der Kalender|Kalender|calendar|ပြက္ခဒိန်|Der Termin steht im Kalender.|English calendar|der Termin|das Datum
+n|der Kugelschreiber|Kugelschreiber|ballpoint pen (Kuli)|ဘောပင်|Hast du einen Kugelschreiber?|Kugel (ဘောလုံး) + schreiben → ball-pen|der Kuli, der Stift|der Bleistift
+n|der Laptop|Laptops|laptop|လက်ပ်တော့|Ich arbeite mit dem Laptop.|English|der Computer|das Handy
+n|der Schlüssel|Schlüssel|key|သော့|Ich brauche einen Schlüssel.|"shlü-ssel" — သော့ ချွင်ချွင်|schließen, auf·schließen|die Tür
+v|fehlen|fehlt, hat gefehlt|to be missing|ပျောက်နေတယ်၊ မပါဘူး|Was fehlt? Die Tasche.|"fail" → မရှိ|der Fehler|Wer fehlt heute?
+v|machen|macht, hat gemacht|to do / to make|လုပ်တယ်|Ich mache eine Ausbildung.|"make" ≈ machen|auf·machen, zu·machen, mit·machen|Sport machen, Pause machen
+n|die Ausbildung|Ausbildungen|vocational training|အသက်မွေးပညာ သင်တန်း|Ich mache eine Ausbildung als Fotografin.|aus + bilden (ပုံသွင်း) → ပညာသင်|bilden, der Azubi|das Studium
+n|der Fotograf|Fotografen|photographer|ဓာတ်ပုံဆရာ|Ich arbeite als Fotograf.|English|fotografieren, das Foto|n-Deklination: den Fotografen
+n|die Fotografin|Fotografinnen|photographer (f)|ဓာတ်ပုံဆရာမ|Ich mache eine Ausbildung als Fotografin.|-in|der Fotograf|
+n|die Arbeit|Arbeiten|work / job|အလုပ်|Und die Arbeit macht so Spaß!|"arbeit" — robot (robota = work)|arbeiten, der Arbeiter, arbeitslos, der Arbeitsplatz|die Stelle, der Job
+n|der Spaß|Späße|fun|ပျော်စရာ|Die Arbeit macht Spaß!|"shpass" — spa သွားသလို ပျော်|Viel Spaß!|Das macht Spaß!
+n|das Foto|Fotos|photo|ဓာတ်ပုံ|Oh, das Foto ist ja super!|English|fotografieren, der Fotograf|das Bild
+n|das Herkunftsland|Herkunftsländer|country of origin|မူလနိုင်ငံ|Herkunftsland: Polen|Herkunft (မူလ) + Land; her·kommen|woher, kommen aus|das Land
+n|der Arzt|Ärzte|doctor|ဆရာဝန်|Ich bin Arzt.|"artz" — art of healing|die Ärztin, der Zahnarzt, die Arztpraxis|der Doktor
+n|die Ärztin|Ärztinnen|doctor (f)|ဆရာဝန် (မ)|Ich bin Ärztin.|Arzt + in + Umlaut|der Arzt|
+n|der Hausmann|Hausmänner|househusband|အိမ်ထိန်းအမျိုးသား|Er ist Hausmann.|Haus + Mann|die Hausfrau|
+n|die Hausfrau|Hausfrauen|housewife|အိမ်ရှင်မ|Ich bin Hausfrau.|Haus + Frau|der Hausmann|
+n|der Ingenieur|Ingenieure|engineer|အင်ဂျင်နီယာ|Mein Bruder ist Ingenieur.|engineer (French spelling)|die Ingenieurin|
+n|die Ingenieurin|Ingenieurinnen|engineer (f)|အင်ဂျင်နီယာ (မ)|Ich bin Ingenieurin.|-in|der Ingenieur|
+n|der Koch|Köche|cook|စားဖိုမှူး|Ich arbeite als Koch.|"cook" ≈ Koch|kochen, die Köchin, die Küche|das Restaurant
+n|die Köchin|Köchinnen|cook (f)|စားဖိုမှူး (မ)|Sie ist Köchin.|Koch + in + Umlaut|der Koch|
+n|der Krankenpfleger|Krankenpfleger|nurse (m)|သူနာပြုဆရာ|Ich bin Krankenpfleger.|krank (နာ) + pflegen (ပြုစု)|die Krankenpflegerin, das Krankenhaus, krank|der Arzt
+n|die Krankenpflegerin|Krankenpflegerinnen|nurse (f)|သူနာပြုဆရာမ|Sie arbeitet als Krankenpflegerin.|-in|der Krankenpfleger, die Pflege|
+n|der Lehrer|Lehrer|teacher|ဆရာ|Ich arbeite als Lehrer.|lehren (သင်) → Lehrer|lehren, die Lehrerin, die Lehre|der Schüler
+n|die Lehrerin|Lehrerinnen|teacher (f)|ဆရာမ|Ich arbeite als Lehrerin.|-in|der Lehrer|
+n|der Taxifahrer|Taxifahrer|taxi driver|တက္ကစီမောင်းသူ|Ahmet ist Taxifahrer.|Taxi + fahren + -er|fahren, der Fahrer|
+n|die Taxifahrerin|Taxifahrerinnen|taxi driver (f)|တက္ကစီမောင်းသူ (မ)|Ich arbeite als Taxifahrerin.|-in|der Taxifahrer|
+n|der Verkäufer|Verkäufer|salesperson|အရောင်းဝန်ထမ်း|Ich arbeite als Verkäufer.|verkaufen (ရောင်း) + -er|verkaufen, kaufen, die Verkäuferin|der Kunde
+n|die Verkäuferin|Verkäuferinnen|salesperson (f)|အရောင်းဝန်ထမ်း (မ)|Die Verkäuferin ist nett.|-in|der Verkäufer|
+v|arbeiten|arbeitet, hat gearbeitet|to work|အလုပ်လုပ်တယ်|Ich arbeite als Lehrer.|die Arbeit → arbeiten|die Arbeit, der Arbeiter, arbeitslos|du arbeitest (-t stem → -est)
+prep|als||as (a job role)|… အဖြစ်|Ich arbeite als Koch.|als = as|als (than: größer als)|Artikel မပါ: als Lehrer
+n|der Friseur|Friseure|hairdresser|ဆံပင်ညှပ်သူ|Ich bin Friseur von Beruf.|French "friser" (ကောက်)|die Friseurin, frisieren, die Frisur|
+n|die Friseurin|Friseurinnen|hairdresser (f)|ဆံပင်ညှပ်သူ (မ)|Ich bin Friseurin von Beruf.|-in|der Friseur|
+n|der Kellner|Kellner|waiter|စားပွဲထိုး|Ich arbeite als Kellner.|Keller (မြေအောက်ခန်း) က ဝိုင်ယူလာသူ|die Kellnerin|das Restaurant
+n|die Kellnerin|Kellnerinnen|waitress|စားပွဲထိုး (မ)|Die Kellnerin bringt den Kaffee.|-in|der Kellner|
+n|der Beruf|Berufe|profession / job|အလုပ်အကိုင်|Was sind Sie von Beruf?|be + rufen (ခေါ်) → ခေါ်ဆိုခံရတဲ့ အလုပ်|beruflich, die Berufsschule|Was sind Sie von Beruf?
+n|der Student|Studenten|student (university)|ကျောင်းသား (တက္ကသိုလ်)|Ich bin Student.|English|die Studentin, studieren|n-Deklination: den Studenten
+n|die Studentin|Studentinnen|student (f)|ကျောင်းသူ (တက္ကသိုလ်)|Sie ist Studentin.|-in|der Student|
+phr|im Moment||at the moment|လောလောဆယ်|Ich arbeite im Moment nicht.|moment|der Moment, momentan|jetzt, gerade
+prep|bei|+ Dativ|at (a company/person)|… မှာ (ကုမ္ပဏီ/လူ)|Ich arbeite bei Monis Haarsalon.|"by" ≈ bei|beim (= bei dem)|bei + Dativ
+n|der Polizist|Polizisten|police officer|ရဲ|Emine ist Polizistin von Beruf.|police + -ist|die Polizei, die Polizistin|n-Deklination
+n|die Polizistin|Polizistinnen|police officer (f)|ရဲ (မ)|Sie ist Polizistin.|-in|der Polizist|
+n|die Eltern|Pl.|parents|မိဘ|Emines Eltern kommen nicht aus Deutschland.|alt → Eltern (older ones)|die Mutter, der Vater, die Großeltern|Pl. only
+adv|nicht||not|မ… ဘူး|Ich arbeite im Moment nicht.|"nicht" ≈ not|nichts|kein (noun) vs nicht (verb/adj)
+n|der Sport|Sg.|sport|အားကစား|Sie macht viel Sport.|English|sportlich|Sport machen
+adv|gern|lieber, am liebsten|gladly / like to|သဘောကျစွာ၊ ကြိုက်|Ich bin sehr gern Single.|verb + gern = like doing|lieber, am liebsten|Ich spiele gern Fußball.
+n|der Single|Singles|single person|လူလွတ်|Ich bin Single.|English|ledig|
+adj|lustig||funny|ရယ်စရာကောင်း|Sie ist sehr nett und lustig.|"lust" — ပျော်ချင်စိတ်|die Lust|↔ langweilig, ernst
+n|der Satz|Sätze|sentence|ဝါကျ|Satz 3 stimmt nicht.|"sats" — ဝါကျ set|der Nebensatz|das Wort
+v|stimmen|stimmt, hat gestimmt|to be correct|မှန်တယ်|Das stimmt!|Stimme (အသံ) → မဲ → မှန်|die Stimme|Stimmt so! (tip ပေးရာ)
+adj|arbeitslos||unemployed|အလုပ်လက်မဲ့|Sie ist im Moment arbeitslos.|Arbeit + -los (မဲ့)|die Arbeit, -los|
+n|der Schauspieler|Schauspieler|actor|သရုပ်ဆောင်|Er ist Schauspieler.|schauen (ကြည့်) + Spieler → ကြည့်ဖို့ ကပြသူ|die Schauspielerin, spielen|der Film
+n|die Schauspielerin|Schauspielerinnen|actress|သရုပ်ဆောင်မင်းသမီး|Sie ist Schauspielerin.|-in|der Schauspieler|
+n|der Sänger|Sänger|singer|အဆိုတော်|Mein Lieblingssänger …|singen → Sänger|singen, das Lied|
+n|die Sängerin|Sängerinnen|singer (f)|အဆိုတော် (မ)|Sie ist Sängerin.|-in|der Sänger|
+n|der Elektroniker|Elektroniker|electronics technician|လျှပ်စစ်ပညာရှင်|Er ist Elektroniker.|electronics|die Elektronikerin, elektrisch|
+n|die Elektronikerin|Elektronikerinnen|electronics technician (f)|လျှပ်စစ်ပညာရှင် (မ)|Sie ist Elektronikerin.|-in|der Elektroniker|
++n|der Job|Jobs|job|အလုပ်|Ich suche einen Job.|English|jobben|die Arbeit, die Stelle
++n|der Chef|Chefs|boss|သူဌေး၊ အကြီးအကဲ|Mein Chef ist nett.|"chef" — မီးဖိုချောင်ခေါင်းဆောင်|die Chefin|der Kollege
++v|verdienen|verdient, hat verdient|to earn|ငွေရှာတယ်|Er verdient gut.|ver- + dienen (အမှုထမ်း)|der Verdienst, dienen, der Dienst|das Geld
++n|die Firma|Firmen|company / firm|ကုမ္ပဏီ|Ich arbeite bei einer Firma.|firm နဲ့ တူ|der Betrieb|der Chef
++adj|selbstständig||self-employed|ကိုယ်ပိုင်လုပ်ငန်း|Er ist selbstständig.|selbst (ကိုယ်တိုင်) + ständig (ရပ်)|selbst|angestellt
++n|das Praktikum|Praktika|internship|အလုပ်သင်|Ich mache ein Praktikum.|practical|der Praktikant|die Ausbildung

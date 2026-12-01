@@ -1,0 +1,8 @@
++adj|tot||dead|သေ|Die Blume ist tot.|"dead" ≈ tot|der Tod, sterben|↔ lebendig
++adj|bekannt||known / famous|လူသိများ|Der Dom ist sehr bekannt.|kennen → bekannt|kennen, der/die Bekannte|
++adj|möglich||possible|ဖြစ်နိုင်|Ist das möglich?|mögen → möglich|die Möglichkeit, vielleicht|↔ unmöglich
++n|der Teil|Teile|part|အပိုင်း|Der erste Teil ist leicht.|"tail/deal" — part|teilen, teilnehmen|
++n|die Welt|Welten|world|ကမ္ဘာ|Ich möchte die Welt sehen.|world ≈ Welt|die Umwelt|
++adj|kulturell||cultural|ယဉ်ကျေးမှုဆိုင်ရာ|kulturelle Angebote|culture|die Kultur|
++adj|best-||best|အကောင်းဆုံး|Das ist mein bester Freund.|best|gut, besser|
++adj|meist-||most|အများဆုံး|Die meisten Leute arbeiten.|most|meistens, viel|

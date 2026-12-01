@@ -1,0 +1,93 @@
+# Lektion 11 · Samir – Gefällt dir das Zimmer?
+n|die Anzeige|Anzeigen|advert|ကြော်ငြာ|Sehen Sie die Anzeige an.|an + zeigen (ပြ)|zeigen|die Werbung
+n|das Bad|Bäder|bathroom / bath|ရေချိုးခန်း|Es gibt ein Bad.|bath ≈ Bad|baden, die Badewanne|die Toilette
+n|das Haus|Häuser|house|အိမ်|Das Haus hat keinen Aufzug.|house ≈ Haus|zu Hause, nach Hause, die Hausfrau|die Wohnung
+n|der Aufzug|Aufzüge|lift / elevator|ဓာတ်လှေကား|Das Haus hat keinen Aufzug.|auf (အပေါ်) + ziehen (ဆွဲ)|der Lift|die Treppe
+n|die Küche|Küchen|kitchen|မီးဖိုချောင်|Die Wohnung hat eine Küche.|kochen → Küche (kitchen)|kochen, der Koch|
+n|die Miete|Mieten|rent|အိမ်ငှားခ|Die Miete ist 435 Euro.|"meet" rent လစဉ်|mieten, der Mieter, vermieten|die Nebenkosten
+adv|sofort||immediately|ချက်ချင်း|Wir suchen ab sofort einen Mitbewohner.|so + fort (ထွက်) → ချက်ချင်း|ab sofort|gleich
+n|der Mitbewohner|Mitbewohner|flatmate|အခန်းဖော်|Wir suchen einen Mitbewohner.|mit + bewohnen|die Mitbewohnerin, wohnen|die WG
+n|die Mitbewohnerin|Mitbewohnerinnen|flatmate (f)|အခန်းဖော် (မ)|Meine Mitbewohnerin kocht gern.|-in|der Mitbewohner|
+n|die Möbel|Pl.|furniture|ပရိဘောဂ|Im Zimmer sind Möbel.|"mobile" (ရွှေ့နိုင်)|möbliert|Pl. only
+adj|möbliert||furnished|ပရိဘောဂပါ|Das Zimmer ist möbliert.|Möbel → möbliert|die Möbel|
+n|die Nebenkosten|Pl.|additional costs (utilities)|အပိုကုန်ကျစရိတ် (ရေ/မီး)|Die Nebenkosten sind 90 Euro.|neben (ဘေး) + Kosten|kosten|NK
+n|das Beispiel|Beispiele|example|ဥပမာ|Hier ist ein Beispiel.|bei + Spiel → ဘေးက ပြကွက်|zum Beispiel (z. B.)|
+phr|zum Beispiel||for example (z. B.)|ဥပမာ|Ich mag Obst, zum Beispiel Äpfel.|z. B. = e.g.|das Beispiel|
+n|die Heizung|Heizungen|heating|အပူပေးစနစ်|Die Heizung ist kaputt.|heizen → heat|heizen|
+n|der Strom|Sg.|electricity|လျှပ်စစ်|Strom kostet viel.|"stream" ≈ Strom|die Steckdose|
+n|der Stock|Stockwerke|floor (storey)|အထပ်|Die Wohnung ist im 3. Stock.|"stack" ≈ Stock|das Stockwerk|im ersten Stock
+n|die Wohngemeinschaft (WG)|Wohngemeinschaften|shared flat|အခန်းဖော်များ အိမ်|Ein Zimmer in einer 3er-WG ist frei.|wohnen + Gemeinschaft (အသိုက်)|der Mitbewohner|WG
+n|das Zimmer|Zimmer|room|အခန်း|Das Zimmer ist möbliert.|"chamber" ≈ Zimmer|das Wohnzimmer, das Schlafzimmer|der Raum
+n|der Balkon|Balkone|balcony|ဝရန်တာ|Die Wohnung hat einen Balkon.|balcony|die Terrasse|
+n|der Garten|Gärten|garden|ဥယျာဉ်|Das Haus hat einen Garten.|garden ≈ Garten|der Kindergarten|
+n|der Keller|Keller|cellar|မြေအောက်ခန်း|Der Keller ist dunkel.|cellar ≈ Keller|der Kellner|
+adj|kaputt||broken|ပျက်|Was ist kaputt?|"kaput" — English ထဲလည်း ပါ|reparieren|↔ ganz, in Ordnung
+n|der Herd|Herde|stove|မီးဖို|Die Wohnung hat einen Herd.|"hearth" ≈ Herd|kochen|
+n|der Kühlschrank|Kühlschränke|fridge|ရေခဲသေတ္တာ|Die Milch ist im Kühlschrank.|kühl (အေး) + Schrank (ဗီရို)|kühlen, der Schrank|
+n|die Spülmaschine|Spülmaschinen|dishwasher|ပန်းကန်ဆေးစက်|Samir kann die Spülmaschine reparieren.|spülen (ဆေး) + Maschine|spülen|
+n|die Waschmaschine|Waschmaschinen|washing machine|အဝတ်လျှော်စက်|Die Waschmaschine ist neu.|waschen + Maschine|waschen|
+n|das Wohnzimmer|Wohnzimmer|living room|ဧည့်ခန်း|Die Wohnung hat ein Wohnzimmer.|wohnen + Zimmer|das Zimmer|
+n|die Lampe|Lampen|lamp|မီးအိမ်|Die Lampe ist kaputt.|lamp|das Licht|
+v|reparieren|repariert, hat repariert|to repair|ပြင်တယ်|Samir kann die Spülmaschine reparieren.|repair|die Reparatur|
+n|die Steckdose|Steckdosen|socket|ပလပ်ပေါက်|Die Steckdose ist kaputt.|stecken (ထိုး) + Dose|der Stecker|
+n|die Badewanne|Badewannen|bathtub|ရေချိုးကန်|Gibt es in deinem Bad eine Badewanne?|Bad + Wanne (ဇလုံ)|das Bad|die Dusche
+n|der Computer|Computer|computer|ကွန်ပျူတာ|Hast du einen Computer?|English|der Laptop|
+n|die Dusche|Duschen|shower|ရေပန်း|Gibt es in deiner Wohnung eine Dusche?|douche|duschen|
+n|das Schlafzimmer|Schlafzimmer|bedroom|အိပ်ခန်း|Hast du einen Fernseher im Schlafzimmer?|schlafen + Zimmer|schlafen|
+n|der Fernseher|Fernseher|TV set|တီဗီ|Der Fernseher ist neu.|fern·sehen + -er|fern·sehen|
+n|die Toilette|Toiletten|toilet|အိမ်သာ|Gibt es in deinem Bad eine Toilette?|toilet|das WC|
+prep|an|+ Dat (wo?) / + Akk (wohin?)|at / on (vertical)|… မှာ (ကပ်လျက်)|Ein Foto ist an der Lampe.|an = on (wall)|am, ans|Wechselpräposition
+prep|auf|+ Dat / + Akk|on (top of)|… ပေါ်မှာ|Der Topf ist auf dem Herd.|auf = up/on|auf·stehen|Wechselpräposition
+prep|hinter|+ Dat / + Akk|behind|… နောက်မှာ|Die Lampe ist hinter dem Buch.|"hinter" ≈ hind|hinten|↔ vor
+prep|neben|+ Dat / + Akk|next to|… ဘေးမှာ|Der Laptop ist neben einer Lampe.|"neben" ≈ near-by|die Nebenkosten|
+prep|über|+ Dat / + Akk|above / over / about|… အပေါ်မှာ (မထိ)၊ … အကြောင်း|Die Uhr ist über einem Kalender.|"über" ≈ over|überall|↔ unter
+prep|unter|+ Dat / + Akk|under|… အောက်မှာ|Ein Kalender ist unter der Uhr.|under ≈ unter|unten|↔ über
+prep|vor|+ Dat / + Akk|in front of|… ရှေ့မှာ|Das Buch ist vor der Lampe.|"fore" ≈ vor|vorne|↔ hinter
+prep|zwischen|+ Dat / + Akk|between|… ကြားမှာ|Der Herd ist zwischen der Spülmaschine und dem Kühlschrank.|"zwischen" — zwei (၂) ခုကြား|zwei|Wechselpräposition
+n|das Bett|Betten|bed|အိပ်ရာ|Das Bett ist schmutzig.|bed ≈ Bett|ins Bett gehen|
+adj|schmutzig||dirty|ညစ်ပတ်|Das Bett ist schmutzig.|"smut" ≈ schmutzig|der Schmutz|↔ sauber
+adj|klein||small|သေး|Ich finde das Zimmer klein.|"klein" — Calvin Klein (small?)|kleiner|↔ groß
+adj|dunkel||dark|မှောင်|Das Zimmer ist dunkel.|"dunk" — ရေထဲနှစ် မှောင်|die Dunkelheit, dunkelblau|↔ hell
+adj|groß|größer, am größten|big / tall|ကြီး၊ အရပ်ရှည်|Die Küche ist groß und hell.|"gross" ≈ big|die Größe, die Großeltern|↔ klein
+adj|hell||bright / light|လင်း|Die Küche ist hell.|"hell" ≠ hell! = bright|hellblau|↔ dunkel
+adj|hässlich||ugly|ရုပ်ဆိုး|Der Tisch ist total hässlich.|hassen (မုန်း) → hässlich|hassen|↔ schön
+n|der Tisch|Tische|table|စားပွဲ|Der Tisch ist braun.|"dish" (ပန်းကန်) ထားတာ|der Schreibtisch, der Nachtisch|
+n|das Regal|Regale|shelf|စင်|Wie findest du die Regale?|"regal" — စာအုပ်စင်ကို royal လုပ်|das Bücherregal|
+adj|sauber||clean|သန့်ရှင်း|Die Wohnung ist sauber.|"sober" — ကြည်လင်|säubern|↔ schmutzig
+n|der Schrank|Schränke|cupboard / wardrobe|ဗီရို|Der Schrank ist sehr günstig.|"shrank" — အဝတ်ချုံ့ထည့်|der Kühlschrank, der Kleiderschrank|
+n|das Sofa|Sofas|sofa|ဆိုဖာ|Wie findest du das Sofa?|English|die Couch|
+n|der Stuhl|Stühle|chair|ကုလားထိုင်|Der Stuhl ist schön.|"stool" ≈ Stuhl|der Rollstuhl|
+v|gefallen|gefällt, hat gefallen|to please (to like)|သဘောကျတယ်|Das Zimmer gefällt ihm nicht.|"fall" for it|der Gefallen|+ Dativ: Es gefällt mir.
+v|danken|dankt, hat gedankt|to thank|ကျေးဇူးတင်တယ်|Wir danken Ihnen.|thank|danke, der Dank|+ Dativ
+v|gehören|gehört, hat gehört|to belong to|… ပိုင်တယ်|Das Haus gehört mir.|ge- + hören → နားထောင်(နာခံ)|hören|+ Dativ
+v|helfen|hilft, hat geholfen|to help|ကူညီတယ်|Ich helfe dir.|help ≈ helfen; e→i|die Hilfe|+ Dativ
+adv|plus||plus|အပေါင်း|300 Euro plus 80 Euro Nebenkosten|math|minus|
+n|der Quadratmeter|Quadratmeter|square metre (qm/m²)|စတုရန်းမီတာ|Das Zimmer hat 22 Quadratmeter.|quadrat (square) + meter|der Meter|
+n|der Schreibtisch|Schreibtische|desk|စာရေးစားပွဲ|Samir braucht einen Schreibtisch.|schreiben + Tisch|der Tisch|
+v|vermieten|vermietet, hat vermietet|to rent out|ငှားတယ် (ပိုင်ရှင်)|Rainer vermietet das Zimmer an Samir.|ver- + mieten|mieten, der Vermieter|mieten ↔ vermieten
+adj|breit||wide|ကျယ်|Wie breit ist der Schrank?|broad ≈ breit|die Breite|↔ schmal
+n|die Breite|Breiten|width|အကျယ်|Breite: 120 cm|breit → Breite|breit|
+adj|günstig||good value / cheap|ဈေးသက်သာ|Der Schrank ist sehr günstig.|"gün-stig" — good deal|billig|↔ teuer
+adj|hoch|höher, am höchsten|high / tall|မြင့်|Wie hoch ist der Schrank?|high ≈ hoch|die Höhe, das Hochhaus|↔ niedrig; hoh- + Endung
+n|die Höhe|Höhen|height|အမြင့်|Höhe: 2 Meter|hoch → Höhe|hoch|
+n|das Holz|Hölzer|wood|သစ်သား|Der Schreibtisch ist aus Holz.|"holt" — forest (wood)|hölzern|
+adj|lang|länger, am längsten|long|ရှည်|Wie lang ist das Bett?|long ≈ lang|die Länge, lange, langweilig|↔ kurz
+n|die Länge|Längen|length|အလျား|Länge: 2 Meter|lang → Länge|lang|
+n|der Preis|Preise|price|ဈေးနှုန်း|Der Preis ist 120 Euro.|price ≈ Preis|preiswert|kosten
+adj|schmal||narrow|ကျဉ်း|Der Schreibtisch ist schmal.|"small" ≈ schmal|eng|↔ breit
+adj|tief||deep|နက်|Wie tief ist der Schrank?|"deep" ≈ tief|die Tiefe|↔ flach
+n|die Tiefe|Tiefen|depth|အနက်|Tiefe: 65 cm|tief → Tiefe|tief|
+n|die Tür|Türen|door|တံခါး|Der Schrank hat zwei Türen.|door ≈ Tür|die Haustür|das Fenster
+n|der Zentimeter|Zentimeter|centimetre (cm)|စင်တီမီတာ|Der Schrank ist 65 cm tief.|English|der Meter|
+n|der Flohmarkt|Flohmärkte|flea market|ပစ္စည်းဟောင်းဈေး|Sind die Sachen auf dem Flohmarkt teuer?|Floh (ခွေးလှေး) + Markt = flea market|der Markt|
++v|mieten|mietet, hat gemietet|to rent|ငှားတယ် (ငှားသူ)|Ich miete eine Wohnung.|Miete → mieten|die Miete, vermieten|
++n|der Vermieter|Vermieter|landlord|အိမ်ပိုင်ရှင်|Der Vermieter ist freundlich.|vermieten + -er|die Vermieterin|der Mieter
++n|die Treppe|Treppen|stairs|လှေကား|Ich nehme die Treppe.|"trap" — အဆင့်|das Treppenhaus|der Aufzug
++n|das Fenster|Fenster|window|ပြတင်းပေါက်|Mach bitte das Fenster auf!|"fenestra" (Latin)||die Tür
++v|legen|legt, hat gelegt|to lay / put (flat)|ချထားတယ် (လှဲ)|Ich lege das Buch auf den Tisch.|lay ≈ legen|liegen|wohin? + Akk
++v|liegen|liegt, hat gelegen|to lie (be lying)|လှဲနေတယ်|Das Buch liegt auf dem Tisch.|lie ≈ liegen|legen|wo? + Dat
++v|stellen|stellt, hat gestellt|to put (upright)|ထောင်ထားတယ်|Ich stelle die Flasche auf den Tisch.|stall ≈ stellen|stehen|wohin? + Akk
++v|stehen|steht, hat gestanden|to stand|ရပ်နေတယ်|Die Flasche steht auf dem Tisch.|stand ≈ stehen|stellen, auf·stehen|wo? + Dat
++adv|oben||up / upstairs|အပေါ်မှာ|Das Bad ist oben.|"above" ≈ oben||↔ unten
++adv|unten||down / downstairs|အောက်မှာ|Die Küche ist unten.|unter → unten||↔ oben
++n|der Raum|Räume|room / space|အခန်း၊ နေရာ|Der Raum ist groß.|"room" ≈ Raum|auf·räumen|das Zimmer

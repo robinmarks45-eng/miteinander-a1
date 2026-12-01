@@ -1,0 +1,76 @@
+# Lektion 7 · Hoa – Heute regnet es.
+adv|heute||today|ဒီနေ့|Was machen Hoa und Hubert heute?|hoy-te → today|heutig|gestern, morgen
+v|raus·gehen|geht raus, ist rausgegangen|to go out|အပြင်ထွက်တယ်|Sie gehen raus.|raus (အပြင်) + gehen|heraus, aus·gehen|↔ zu Hause bleiben
+v|bleiben|bleibt, ist geblieben|to stay|နေတယ်၊ ကျန်တယ်|Sie bleiben zu Hause.|"blei-ben" — ခဲ (Blei) လို လေးလေးနဲ့ မရွှေ့|übrig bleiben|Perfekt mit sein!
+v|scheinen|scheint, hat geschienen|to shine / seem|ထွန်းလင်းတယ်၊ ပုံရတယ်|Die Sonne scheint.|shine ≈ scheinen|der Schein, wahrscheinlich|
+adj|bewölkt||cloudy|တိမ်ထူ|Es ist bewölkt.|Wolke (တိမ်) → be-wölk-t|die Wolke|sonnig
+v|regnen|regnet, hat geregnet|to rain|မိုးရွာတယ်|Es regnet vielleicht.|"rain" ≈ regnen|der Regen, der Regenschirm|es regnet (es only)
+adv|vielleicht||maybe|ဖြစ်နိုင်တယ်|Vielleicht regnet es morgen.|viel (အများ) + leicht (လွယ်) → ဖြစ်လွယ်|leicht|wahrscheinlich
+adj|warm|wärmer, am wärmsten|warm|နွေး|Es ist warm.|warm|die Wärme, wärmen|↔ kalt
+adv|morgen||tomorrow|မနက်ဖြန်|Morgen scheint die Sonne.|der Morgen → မနက်ဖြန်|übermorgen|heute, gestern
+n|das Wetter|Sg.|weather|ရာသီဥတု|Wie ist das Wetter heute in Moskau?|weather ≈ Wetter|der Wetterbericht|die Temperatur
+v|schneien|schneit, hat geschneit|to snow|နှင်းကျတယ်|Es schneit und es ist kalt.|snow ≈ Schnee|der Schnee|es schneit
+adj|kalt|kälter, am kältesten|cold|အေး|Es ist kalt.|cold ≈ kalt|die Kälte, die Erkältung|↔ warm, heiß
+v|ab·holen|holt ab, hat abgeholt|to pick up|သွားကြိုတယ်|Sie holen Thien im Kindergarten ab.|ab (ထဲက) + holen (ယူ)|holen|trennbar: Ich hole dich ab.
+n|der Kindergarten|Kindergärten|kindergarten|မူကြိုကျောင်း|Thien ist im Kindergarten.|Kinder + Garten (ဥယျာဉ်)|das Kind, der Garten|die Schule
+v|ein·kaufen|kauft ein, hat eingekauft|to shop (groceries)|ဈေးဝယ်တယ်|Sie kaufen Kartoffeln ein.|ein (ထဲ) + kaufen (ဝယ်)|der Einkauf, kaufen|trennbar
+v|spazieren gehen|geht spazieren, ist spazieren gegangen|to go for a walk|လမ်းလျှောက်တယ်|Sie gehen eine Stunde spazieren.|"spa" လို အေးအေးဆေးဆေး လမ်းလျှောက်|der Spaziergang|
+n|die Stunde|Stunden|hour|နာရီ (ကြာချိန်)|Sie gehen eine Stunde spazieren.|"stunned" တစ်နာရီ|stündlich|die Uhr
+v|auf·stehen|steht auf, ist aufgestanden|to get up|အိပ်ရာထတယ်|Hoa steht um 6 Uhr auf.|auf (အပေါ်) + stehen (ရပ်) → stand up|stehen|trennbar; Perfekt mit sein
+v|duschen|duscht, hat geduscht|to shower|ရေချိုးတယ် (shower)|Sie duscht kurz.|douche ≈ shower|die Dusche|baden
+v|frühstücken|frühstückt, hat gefrühstückt|to have breakfast|မနက်စာစားတယ်|Sie frühstückt mit Thien.|Frühstück → frühstücken|das Frühstück|nicht trennbar!
+v|an·rufen|ruft an, hat angerufen|to call (phone)|ဖုန်းဆက်တယ်|Sie ruft Hubert an.|an (ဆီ) + rufen (ခေါ်)|der Anruf, rufen, der Anrufbeantworter|+ Akkusativ: Ich rufe dich an.
+n|die Wohnung|Wohnungen|flat / apartment|တိုက်ခန်း|Sie räumt die Wohnung auf.|wohnen → Wohnung|wohnen, das Haus|das Zimmer
+v|auf·räumen|räumt auf, hat aufgeräumt|to tidy up|သန့်ရှင်းအောင် သိမ်းဆည်းတယ်|Ich räume die Wohnung auf.|Raum (အခန်း) → auf·räumen|der Raum|putzen
+n|der Tag|Tage|day|နေ့|Wie ist mein Tag?|day ≈ Tag|täglich, der Geburtstag|die Nacht
+v|schlafen|schläft, hat geschlafen|to sleep|အိပ်တယ်|Ich schlafe bis acht.|sleep ≈ schlafen; a→ä|das Schlafzimmer, der Schlaf|müde
+adv|dann||then|ပြီးရင်|Dann stehe ich auf.|then ≈ dann|danach|zuerst → dann → danach
+adv|danach||afterwards|ပြီးနောက်|Danach frühstücke ich.|da + nach (ပြီး)|nach|dann
+n|die Hilfe|Hilfen|help|အကူအညီ|Er braucht manchmal Hilfe.|help ≈ Hilfe|helfen, hilfsbereit|Hilfe!
+v|treffen|trifft, hat getroffen|to meet|တွေ့ဆုံတယ်|Am Abend treffe ich oft Freunde.|"treff" — trip ပြီး တွေ့|der Treffpunkt, sich treffen|e→i: du triffst
+adv|allein||alone|တစ်ယောက်တည်း|Manchmal bin ich allein.|all + ein → တစ်ယောက်တည်း|alleinerziehend|↔ zusammen
+n|das Internet|Sg.|internet|အင်တာနက်|Dann surfe ich im Internet.|English|online|im Internet
+phr|im Internet surfen||to surf the internet|အင်တာနက်သုံးတယ်|Ich surfe oft im Internet.|surf|surfen|
+v|lesen|liest, hat gelesen|to read|ဖတ်တယ်|Ich lese gern Bücher.|"lesen" — lesson ဖတ်|der Leser, vor·lesen|e→ie: du liest
+v|fern·sehen|sieht fern, hat ferngesehen|to watch TV|တီဗီကြည့်တယ်|Am Abend sehe ich fern.|fern (ဝေး) + sehen (မြင်) = tele-vision!|der Fernseher, sehen|trennbar; e→ie
+adv|zuerst||first (of all)|ပထမဆုံး|Zuerst arbeitet er.|zu + erst (ပထမ)|erst, der/die erste|zuerst → dann → danach
+adj|schön||beautiful / nice|လှပ၊ ကောင်း|Das Wetter ist schön.|"shine" ≈ schön|die Schönheit|↔ hässlich, schlecht
+adj|schlecht||bad|ဆိုး|Das Wetter ist schlecht.|"schlecht" — slight (မကောင်း)|schlechter|↔ gut
+n|der Frühling|Frühlinge|spring|နွေဦး|Im Frühling blühen die Blumen.|früh (စော) → နှစ်စ|früh|im + Jahreszeit
+n|der Sommer|Sommer|summer|နွေ|Ich denke, es ist Sommer.|summer|sommerlich|der Winter
+n|der Herbst|Herbste|autumn|ဆောင်းဦး|Im Herbst ist es windig.|"harvest" ≈ Herbst|herbstlich|
+n|der Winter|Winter|winter|ဆောင်း|Im Winter schneit es.|winter|winterlich|der Sommer
+v|finden|findet, hat gefunden|to find / think (opinion)|ရှာတွေ့တယ်၊ ထင်တယ်|Findest du 16 Grad nicht kalt? – Doch.|find|der Fund|Wie findest du …? (opinion)
+n|das Grad|Grade|degree|ဒီဂရီ|Es ist 16 Grad.|grade|die Temperatur|
+adv|doch||yes (contradicting a negative)|ဟုတ်တာပေါ့ (အငြင်းကို ပြန်ငြင်း)|Findest du 16 Grad nicht kalt? – Doch.|"doch!" — ငြင်းချက်ကို ပြန်လှန်|ja, nein|Modalpartikel: Komm doch!
+n|der Januar|Januare|January|ဇန်နဝါရီ|Im Januar ist es kalt.|English|der Monat|im + Monat
+n|der Februar|Februare|February|ဖေဖော်ဝါရီ|Der Februar ist kurz.|English||
+n|der März|Märze|March|မတ်|Im März kommt der Frühling.|English||
+n|der April|Aprile|April|ဧပြီ|Im April regnet es oft.|English||
+n|der Mai|Maie|May|မေ|Mein Lieblingsmonat: Mai|English||
+n|der Juni|Junis|June|ဇွန်|Im Juni ist es warm.|English||
+n|der Juli|Julis|July|ဇူလိုင်|Im Juli habe ich Urlaub.|English||
+n|der August|Auguste|August|ဩဂုတ်|Im August ist es heiß.|English||
+n|der September|September|September|စက်တင်ဘာ|Im September beginnt die Schule.|English||
+n|der Oktober|Oktober|October|အောက်တိုဘာ|Im Oktober ist Herbst.|English||
+n|der November|November|November|နိုဝင်ဘာ|Im November ist es grau.|English||
+n|der Dezember|Dezember|December|ဒီဇင်ဘာ|Im Dezember schneit es.|English||
+n|der Monat|Monate|month|လ|Mein Lieblingsmonat: Mai|Mond (လ) → Monat|monatlich|die Woche, das Jahr
+n|die Temperatur|Temperaturen|temperature|အပူချိန်|Temperatur: 20 bis 25 Grad|English|das Fieber|das Grad
+pron|viel|mehr, am meisten|a lot / much|များများ|Es regnet viel.|"feel" — များများ ခံစား|viele, vielleicht|↔ wenig
+pron|wenig||little / few|နည်းနည်း|Es schneit wenig.|"wenig" ≈ meagre|weniger, wenige|↔ viel
+v|putzen|putzt, hat geputzt|to clean|သန့်ရှင်းရေးလုပ်တယ်|Wir haben das ganze Wochenende geputzt.|"put-zen" — polish|der Putz, die Putzfrau|auf·räumen
+n|die Woche|Wochen|week|ရက်သတ္တပတ်|Wie viele Stunden arbeitet Hoa in der Woche?|week ≈ Woche|das Wochenende, wöchentlich|der Monat
+n|der Geburtstag|Geburtstage|birthday|မွေးနေ့|Wann hast du Geburtstag?|Geburt (မွေးဖွား) + Tag|geboren, die Geburt|Alles Gute zum Geburtstag!
+adj|doof||stupid / silly|အ၊ ပေါ|Hoa findet Frau Poppe doof.|"doof" ≈ dope|blöd|↔ toll
+v|geben|gibt, hat gegeben|to give|ပေးတယ်|Es gibt Pfannkuchen.|give ≈ geben; e→i|es gibt (there is), aus·geben|es gibt + Akkusativ
+n|der Pfannkuchen|Pfannkuchen|pancake|ပန်ကိတ်|Es gibt Pfannkuchen.|Pfanne (ဒယ်အိုး) + Kuchen|die Pfanne, der Kuchen|
+n|der Quatsch|Sg.|nonsense|အဓိပ္ပာယ်မရှိ|So ein Quatsch!|"quatsch" — ဘဲအော်သံ|quatschen (ပေါက်ကရပြော)|
+v|sagen|sagt, hat gesagt|to say|ပြောတယ်|Man sagt „bitte".|say ≈ sagen|die Sage|sprechen
+n|der Kurs|Kurse|course|သင်တန်း|Im Kurs telefoniert man nicht.|course|der Deutschkurs|der Unterricht
+pron|man||one / you (general)|လူတွေ (အထွေထွေ)|Im Kurs telefoniert man nicht.|man (≠ der Mann!) = people|jemand|man + er-form
++n|der Regen|Sg.|rain|မိုး|Ich mag keinen Regen.|rain ≈ Regen|regnen, der Regenschirm|die Sonne
++n|der Schnee|Sg.|snow|နှင်း|Im Winter gibt es Schnee.|snow ≈ Schnee|schneien|
++n|der Wind|Winde|wind|လေ|Heute gibt es viel Wind.|wind|windig|
++adj|heiß||hot|ပူ|Im Sommer ist es heiß.|heat ≈ heiß (heißen မဟုတ်!)|die Hitze|↔ kalt
++adj|sonnig||sunny|နေသာ|Heute ist es sonnig.|Sonne + -ig|die Sonne|bewölkt

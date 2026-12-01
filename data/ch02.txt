@@ -1,0 +1,60 @@
+# Lektion 2 · Ahmet – Wohnen Sie auch hier?
+n|der Familienname|Familiennamen|surname|မျိုးရိုးအမည်|Mein Familienname ist Yavuz.|Familie + Name|der Nachname, der Vorname|n-Deklination
+n|der Vorname|Vornamen|first name|ရှေ့နာမည်|Mein Vorname ist Ahmet.|vor (ရှေ့) + Name|der Familienname|n-Deklination
+n|die Straße|Straßen|street|လမ်း|Ich wohne in der Goethestraße.|"strasse" ≈ street (str-)|die Hauptstraße, die Straßenbahn|die Hausnummer
+n|die Hausnummer|Hausnummern|house number|အိမ်နံပါတ်|Meine Hausnummer ist 12.|Haus + Nummer|das Haus, die Nummer|die Straße, die Postleitzahl
+n|der Partner|Partner|partner|အဖော်၊ ချစ်သူ|Mein Partner heißt Philip.|English နဲ့ တူ|die Partnerin, die Partnerschaft|der Freund
+n|die Partnerin|Partnerinnen|partner (female)|အဖော် (မ)|Meine Partnerin kommt aus Polen.|-in = အမျိုးသမီး|der Partner|-in → die, Pl. -innen
+adj|verheiratet||married|အိမ်ထောင်ရှိ|Sind Sie auch verheiratet?|heiraten (လက်ထပ်) → ver-…-et|heiraten, die Heirat, die Hochzeit|ledig, geschieden, verwitwet
+adv|nein||no|မဟုတ်ဘူး|Nein, aber wir wohnen zusammen.|nine → no|nicht, kein|↔ ja / doch
+adv|zusammen||together|အတူတူ|Wir wohnen zusammen.|zu + sammeln (စု) → အတူစု|zusammen·arbeiten|↔ allein
+v|haben|hat, hat gehabt (hatte)|to have|ရှိတယ်|Haben Sie Kinder?|habe-hast-hat — "have" နဲ့ တူ|hatte, gehabt|Akkusativ: Ich habe einen Sohn.
+n|das Kind|Kinder|child|ကလေး|Ja, wir haben zwei Kinder.|"kind" (Kindergarten)|der Kindergarten, das Kindergeld, kinderlos|der Sohn, die Tochter
+adj|alt|älter, am ältesten|old|အသက်ကြီး၊ ဟောင်း|Wie alt sind Sie?|"old" ≈ alt|das Alter, älter, der/die Alte|↔ jung / ↔ neu
+n|das Jahr|Jahre|year|နှစ်|Emin ist 25 Jahre alt.|"year" ≈ Jahr (y→j)|jährlich, das Geburtsjahr, die Jahreszeit|der Monat, die Woche
+v|studieren|studiert, hat studiert|to study (at university)|တက္ကသိုလ်မှာ ပညာသင်တယ်|Sie studieren beide in Berlin.|"study" + -ieren|der Student, das Studium, die Universität|lernen (≠ studieren)
+pron|beide||both|နှစ်ယောက်လုံး|Sie studieren beide in Berlin.|"bo-the" ≈ beide|beides|alle
+adj|interessant||interesting|စိတ်ဝင်စားစရာ|Das ist ja interessant.|English နဲ့ တူ|das Interesse, sich interessieren für|↔ langweilig
+adj|ledig||single (unmarried)|လူပျို/အပျို|Ich bin ledig.|"lady" တစ်ယောက်တည်း|der Single|↔ verheiratet
+adj|geschieden||divorced|ကွာရှင်းပြီး|Mario ist geschieden.|scheiden = ခွဲ → ge-…-en|die Scheidung, sich scheiden lassen|verheiratet, verwitwet
+phr|Noch einmal, bitte.||once more, please|ထပ်ပြောပါဦး|Wie bitte? Noch einmal, bitte.|noch = still/again, einmal = once|einmal, zweimal|Wie bitte?
+n|der Familienstand|Sg.|marital status|အိမ်ထောင်ရေးအခြေအနေ|Familienstand: verheiratet|Familie + Stand (အခြေအနေ)|stehen, der Stand|ledig, verheiratet, geschieden
+n|das Alter|Alter|age|အသက်|Alter: 34 Jahre|alt → das Alter|alt, älter|das Geburtsjahr
+n|die Adresse|Adressen|address|လိပ်စာ|Meine Adresse ist Goethestraße 12.|English address (d တစ်လုံးပဲ!)|die E-Mail-Adresse|die Straße, die Hausnummer
+v|sprechen|spricht, hat gesprochen|to speak|ပြောတယ်|Pauline spricht Französisch, Englisch und Deutsch.|"speak" ≈ sprechen; e→i (du sprichst)|die Sprache, das Gespräch, versprechen|sprechen mit / über
+n|das Französisch|Sg.|French (language)|ပြင်သစ်ဘာသာ|Ich spreche ein bisschen Französisch.|Frankreich + -isch|Frankreich, der Franzose|Sprachen: kein Artikel im Satz
+n|das Englisch|Sg.|English (language)|အင်္ဂလိပ်ဘာသာ|Sprechen Sie Englisch?|English|England, englisch|Deutsch, Französisch
+n|das Deutsch|Sg.|German (language)|ဂျာမန်ဘာသာ|Ich lerne Deutsch.|Deutschland|deutsch, der/die Deutsche, der Deutschkurs|Ich spreche Deutsch (Artikel မပါ)
+phr|ein bisschen||a little|နည်းနည်း|Pauline spricht ein bisschen Französisch.|"a bit" ≈ bisschen|bisschen|↔ viel
+v|leben|lebt, hat gelebt|to live|နေထိုင်တယ်၊ အသက်ရှင်တယ်|Ahmet lebt schon 34 Jahre in Deutschland.|"live" ≈ leben|das Leben, lebendig, der Lebenslauf|wohnen (နေရာ) / leben (ဘဝ)
+q|was||what|ဘာ|Und was sprichst du?|"what" ≈ was|was für ein, etwas|wer, wie, wo
+pron|ihr||you (plural, informal)|မင်းတို့|Ihr sprecht sehr gut Deutsch!|ihr + verb -t|euch, euer|du (Sg.) → ihr (Pl.)
+pron|wir||we|ကျွန်တော်တို့|Wir sprechen auch drei Sprachen.|"we" ≈ wir|uns, unser|ihr, sie
+n|die Sprache|Sprachen|language|ဘာသာစကား|Wir sprechen drei Sprachen.|sprechen → Sprache|die Muttersprache, die Fremdsprache|sprechen
+adv|lange||long (time)|ကြာကြာ|Wie lange lebt ihr schon in Deutschland?|"long" ≈ lange|lang, die Länge|kurz
+adv|schon||already|ရှိပြီးသား၊ … ကတည်းက|Wie lange lebt ihr schon in Deutschland?|"schon" — sure-already|schon mal|↔ noch nicht
+adj|nett||nice / kind|သဘောကောင်း|Ihr seid so nett!|"nett" ≈ neat → nice|freundlich|↔ unfreundlich
+adv|also||so / well|ဒါဆိုရင်၊ ဆိုတော့|Also: Wie alt sind wir?|English "also" မဟုတ်! = so|also (≠ auch)|auch = also (English)
+phr|Okay.||okay|ရပြီ|Okay, bis morgen!|English|in Ordnung|Alles klar.
+num|zwanzig||twenty|နှစ်ဆယ်|Ich bin zwanzig Jahre alt.|zwei → zwan-zig (-zig = tens)|einundzwanzig, zweiundzwanzig|21 = eins+und+zwanzig
+num|dreißig||thirty|သုံးဆယ်|Er ist dreißig.|သတိ: -ßig (မဟုတ် -zig)|dreiunddreißig|vierzig
+num|vierzig||forty|လေးဆယ်|Vierzig Euro, bitte.|vier + zig|vierundvierzig|fünfzig
+num|fünfzig||fifty|ငါးဆယ်|Meine Mutter ist fünfzig.|fünf + zig|fünfundfünfzig|sechzig
+num|sechzig||sixty|ခြောက်ဆယ်|Sechzig Minuten = eine Stunde.|sech(s) + zig — s ပြုတ်|sechzehn|siebzig
+num|siebzig||seventy|ခုနစ်ဆယ်|Mein Opa ist siebzig.|sieb(en) + zig — en ပြုတ်|siebzehn|achtzig
+num|achtzig||eighty|ရှစ်ဆယ်|Achtzig Kilometer pro Stunde.|acht + zig|achtzehn|neunzig
+num|neunzig||ninety|ကိုးဆယ်|Neun Euro neunzig.|neun + zig|neunzehn|hundert
+n|die Postleitzahl|Postleitzahlen|postcode (PLZ)|စာပို့သင်္ကေတ|Wie ist Ihre Postleitzahl?|Post + leiten (လမ်းပြ) + Zahl|die Post, die Zahl|PLZ, der Wohnort
+n|der Wohnort|Wohnorte|place of residence|နေထိုင်ရာမြို့|Wohnort: Neuberg|wohnen + Ort (နေရာ)|der Ort, der Geburtsort|die Adresse
+n|die E-Mail|E-Mails|email|အီးမေးလ်|Ich schreibe eine E-Mail.|English|mailen|die Nachricht
+n|die E-Mail-Adresse|E-Mail-Adressen|email address|အီးမေးလ်လိပ်စာ|Meine E-Mail-Adresse ist orhan-guel@…|E-Mail + Adresse|der Punkt, minus, at (@)|die Telefonnummer
+n|die Telefonnummer|Telefonnummern|phone number|ဖုန်းနံပါတ်|Wie ist Ihre Telefonnummer?|Telefon + Nummer|telefonieren, die Handynummer|die Vorwahl
+n|die Nummer|Nummern|number (ID/phone)|နံပါတ်|Welche Nummer hat der Bus?|English number|die Hausnummer, nummerieren|die Zahl (ဂဏန်း) vs Nummer (နံပါတ်)
+n|das Telefon|Telefone|telephone|တယ်လီဖုန်း|Das Telefon klingelt.|English|telefonieren, die Telefonnummer|das Handy
+n|die Unterschrift|Unterschriften|signature|လက်မှတ်|Hier bitte Ihre Unterschrift.|unter (အောက်) + Schrift (စာ) → အောက်ခြေမှာ ရေး|unterschreiben, schreiben|das Formular
+n|das Taxi|Taxis|taxi|တက္ကစီ|Ahmet fährt Taxi.|English|der Taxifahrer|der Bus, das Auto
+adv|minus||minus / hyphen|အနုတ်၊ (-) dash|Meine E-Mail-Adresse ist Orhan minus Gül …|math minus|plus|der Punkt
+n|der Punkt|Punkte|dot / point / full stop|အစက်|orhan punkt guel at …|"point" ≈ Punkt|pünktlich, der Treffpunkt|minus, at
++n|die Familie|Familien|family|မိသားစု|Das ist meine Familie.|family နဲ့ တူ|der Familienname, der Familienstand|die Eltern, die Kinder
++v|kennen·lernen|lernt kennen, hat kennengelernt|to get to know / meet|မိတ်ဆက်သိကျွမ်းတယ်|Ich möchte dich kennenlernen.|kennen (သိ) + lernen (သင်) → သိအောင်သင်|kennen, lernen, bekannt|Freut mich!
++phr|Freut mich!||nice to meet you|တွေ့ရတာ ဝမ်းသာပါတယ်|Ich bin Samir. – Freut mich!|freuen = ဝမ်းသာ|die Freude, sich freuen|Angenehm.

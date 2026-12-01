@@ -1,0 +1,9 @@
++prep|seit|+ Dativ|since / for (time)|… ကတည်းက|Ich lerne seit drei Monaten Deutsch.|"since" ≈ seit|seitdem|Dativ preposition
++n|der Anfang|Anfänge|beginning|အစ|Am Anfang ist alles schwer.|an·fangen|an·fangen|↔ das Ende
++n|das Ende|Enden|end|အဆုံး|Ende gut, alles gut.|end|enden|↔ der Anfang
++v|enden|endet, hat geendet|to end|ပြီးဆုံးတယ်|Der Kurs endet um 17:30 Uhr.|end|das Ende|
++n|der Moment|Momente|moment|ခဏ|Einen Moment, bitte.|moment|im Moment|
++adv|zurzeit||currently|လောလောဆယ်|Zurzeit arbeite ich viel.|zur + Zeit|die Zeit|im Moment
++v|auf·hören|hört auf, hat aufgehört|to stop|ရပ်တယ်|Hör auf!|auf + hören|hören|↔ an·fangen
++n|der Schluss|Schlüsse|end / conclusion|အဆုံး|Zum Schluss sagen wir Tschüss.|schließen → Schluss|schließen|
++adj|eilig||urgent / in a hurry|အလျင်လို|Ich habe es eilig.|"eilig" — early & hurry|die Eile|

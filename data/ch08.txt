@@ -1,0 +1,59 @@
+# Lektion 8 · Amadou – Du spielst super Fußball!
+n|der Verein|Vereine|club (association)|အသင်း|Amadou spielt in einem Verein.|ver- + ein (တစ်) → တစ်စုတည်း|vereinigen, der Sportverein|der Club
+v|spielen|spielt, hat gespielt|to play|ကစားတယ်|Amadou spielt Fußball.|"spiel" — play|das Spiel, der Spieler, der Spielplatz|Klavier/Fußball spielen
+n|das Training|Trainings|training|လေ့ကျင့်ခန်း|Das Training ist jeden Montag.|English|trainieren, der Trainer|
+v|schauen|schaut, hat geschaut|to look / watch|ကြည့်တယ်|Sinan schaut zweimal pro Woche Serien.|"show" ≈ schauen|an·schauen, der Schauspieler|sehen
+adv|zweimal||twice|နှစ်ကြိမ်|Ich gehe zweimal pro Woche schwimmen.|zwei + mal|einmal, dreimal, das Mal|
+prep|pro||per|… တစ်ခုစီ|zweimal pro Woche|English per|pro Person|
+n|die Serie|Serien|series|ဇာတ်လမ်းတွဲ|Ich schaue gern Serien.|series|der Film|
+pron|jed-||every / each|… တိုင်း|Erica macht jeden Tag Sport.|"jed" — each|jeder, jede, jedes, jeden|jeden Tag (Akk.)
+n|der Spieler|Spieler|player|ကစားသမား|Der Spieler ist schnell.|spielen + -er|die Spielerin, spielen|
+n|die Spielerin|Spielerinnen|player (f)|ကစားသမား (မ)|Die Spielerin gewinnt.|-in|der Spieler|
+n|der Trainer|Trainer|coach|နည်းပြ|Ich denke, der Mann ist der Trainer.|English|die Trainerin, trainieren|
+n|die Trainerin|Trainerinnen|coach (f)|နည်းပြ (မ)|Die Trainerin ist streng.|-in|der Trainer|
+v|glauben|glaubt, hat geglaubt|to believe / think|ယုံတယ်၊ ထင်တယ်|Ich glaube, er ist der Trainer.|"glaub" — believe|der Glaube|denken
+v|können|kann, hat gekonnt|can / be able to|… နိုင်တယ်|Du kannst wirklich sehr gut Fußball spielen!|"can" ≈ kann|die Kenntnis|Modalverb: Inf. ကို နောက်ဆုံး
+adv|bald||soon|မကြာခင်|Vielleicht spielst du bald in unserer Profimannschaft.|"bald" — ခေါင်းပြောင် မကြာခင်ဖြစ်မယ်|Bis bald!|später
+n|die Mannschaft|Mannschaften|team|အသင်း|Die Mannschaft gewinnt.|Mann + -schaft (အုပ်စု)|das Team|der Verein
+n|die Musik|Sg.|music|ဂီတ|Ich höre gern Musik.|music|der Musiker|Musik hören
+v|hören|hört, hat gehört|to hear / listen|ကြားတယ်၊ နားထောင်တယ်|Ich höre Musik.|hear ≈ hören|zu·hören, gehören, Auf Wiederhören|
+v|tanzen|tanzt, hat getanzt|to dance|ကတယ်|Wir tanzen gern.|dance ≈ tanzen|der Tanz|
+v|backen|backt (bäckt), hat gebacken|to bake|မုန့်ဖုတ်တယ်|Pekka backt Brötchen.|bake ≈ backen|die Bäckerei, der Bäcker|kochen
+v|fotografieren|fotografiert, hat fotografiert|to take photos|ဓာတ်ပုံရိုက်တယ်|Ich fotografiere gern.|photograph|das Foto, der Fotograf|
+n|das Klavier|Klaviere|piano|စန္ဒယား|Ich spiele Klavier.|"clavier" — key (clavis)|Klavier spielen|die Gitarre
+v|malen|malt, hat gemalt|to paint|ပန်းချီဆွဲတယ်|Ich habe ein Bild gemalt.|"mal" — ဆေးကို မွှေ|der Maler, das Bild|zeichnen
+v|nähen|näht, hat genäht|to sew|ချုပ်တယ်|Meine Oma näht Kleider.|"needle" ≈ nähen|die Nähmaschine|
+n|das Fahrrad|Fahrräder|bicycle|စက်ဘီး|Ich fahre mit dem Fahrrad.|fahren + Rad (ဘီး)|das Rad|
+n|das Rad|Räder|wheel / bike|ဘီး၊ စက်ဘီး|Rad fahren|"rad" — radial ဘီး|das Fahrrad, der Radfahrer|
+phr|Rad fahren|fährt Rad, ist Rad gefahren|to cycle|စက်ဘီးစီးတယ်|Ich fahre gern Rad.|Rad + fahren|der Radfahrer|
+v|fahren|fährt, ist gefahren|to drive / ride / go (by vehicle)|ယာဉ်စီးသွားတယ်|Ich fahre mit dem Bus.|"fare" ≈ fahren; a→ä|die Fahrt, der Fahrer, die Fahrkarte, ab·fahren|Perfekt mit sein
+v|rechnen|rechnet, hat gerechnet|to calculate|တွက်တယ်|Ich kann gut rechnen.|"reckon" ≈ rechnen|die Rechnung, der Rechner|
+v|schwimmen|schwimmt, ist geschwommen|to swim|ရေကူးတယ်|Ich schwimme gern im See.|swim ≈ schwimmen|das Schwimmbad|Perfekt mit sein
+v|singen|singt, hat gesungen|to sing|သီချင်းဆိုတယ်|Wer kann gut singen?|sing|der Sänger, das Lied|
+n|die Gitarre|Gitarren|guitar|ဂီတာ|Ich spiele Gitarre.|guitar|Gitarre spielen|das Klavier
+phr|gar nicht||not at all|လုံးဝ မ…|Ich kann gar nicht singen.|gar = လုံးဝ|überhaupt nicht|↔ sehr gut
+phr|überhaupt nicht||not at all|လုံးဝ မ…|Ich kann überhaupt nicht tanzen.|über + haupt (ခေါင်း) → လုံးဝ|gar nicht|
+n|das Auto|Autos|car|ကား|Er kommt mit dem Auto.|auto-mobile|Auto fahren, die Autobahn|der Bus
+n|das Spiel|Spiele|game / match|ပွဲ၊ ဂိမ်း|In einem schönen Spiel gewinnt der SC Neuberg.|spielen → Spiel|spielen, der Spielplatz|
+v|gewinnen|gewinnt, hat gewonnen|to win|နိုင်တယ်|Amadou will jedes Spiel gewinnen.|"win" ≈ gewinnen|der Gewinner, der Gewinn|↔ verlieren
+v|trainieren|trainiert, hat trainiert|to train|လေ့ကျင့်တယ်|Er trainiert jeden Tag.|train|das Training, der Trainer|
+v|wollen|will, hat gewollt|to want|… ချင်တယ်|Amadou will jedes Spiel gewinnen.|"will" ≈ want (English will ≠)|der Wille|Modalverb
+v|werden|wird, ist geworden|to become|… ဖြစ်လာတယ်|Amadou will Fußballprofi werden.|"werden" — word → become|wurde, geworden|du wirst, er wird
+n|der Urlaub|Urlaube|holiday / vacation|ခွင့်ရက်၊ အားလပ်ခရီး|Elli will Urlaub machen.|"ur-laub" — leave (ခွင့်)|der Urlauber|Urlaub machen
+n|der Führerschein|Führerscheine|driving licence|ယာဉ်မောင်းလိုင်စင်|Elli will den Führerschein machen.|führen (မောင်း) + Schein (စာရွက်)|führen, der Schein|
+v|reisen|reist, ist gereist|to travel|ခရီးသွားတယ်|Sara will reisen.|"rise" and go|die Reise, das Reisebüro|Perfekt mit sein
+v|heiraten|heiratet, hat geheiratet|to marry|လက်ထပ်တယ်|Wir wollen heiraten.|"hire" a partner|die Heirat, verheiratet, die Hochzeit|
+v|kaufen|kauft, hat gekauft|to buy|ဝယ်တယ်|einen Laptop kaufen|"cow-fen" — နွားဝယ်|ein·kaufen, verkaufen, der Kauf|↔ verkaufen
+n|der Plan|Pläne|plan|အစီအစဉ်|Meine Pläne: schwimmen lernen, …|plan|planen|
+n|die Freizeit|Freizeiten|free time|အားလပ်ချိန်|Was macht ihr in der Freizeit?|frei + Zeit|frei, die Zeit|das Hobby
+n|das Video|Videos|video|ဗီဒီယို|Ich schaue Videos.|English||
+n|die Information|Informationen|information|သတင်းအချက်အလက်|Eure Informationen sind wichtig für uns.|English|informieren|die Auskunft
+adj|wichtig||important|အရေးကြီး|Das ist wichtig!|"wichtig" — weighty|die Wichtigkeit|↔ unwichtig
+n|der/die Jugendliche|Jugendlichen|young person|လူငယ်|Was machen die Jugendlichen in der Freizeit?|jung → Jugend → Jugendliche|jung, die Jugend|Adjektiv-Nomen
+v|hassen|hasst, hat gehasst|to hate|မုန်းတယ်|Ich hasse Serien schauen.|hate ≈ hassen|der Hass|↔ lieben
+v|lieben|liebt, hat geliebt|to love|ချစ်တယ်|Ich liebe Eis mit Sahne.|love ≈ lieben|die Liebe, lieb, Lieblings-|↔ hassen
+n|das Hobby|Hobbys|hobby|ဝါသနာ|Mein Hobby ist Kochen.|English|die Freizeit|
+n|der Film|Filme|film|ရုပ်ရှင်|Mein Lieblingsfilm ist Rocky.|English|das Kino|
++v|wandern|wandert, ist gewandert|to hike|တောင်တက်လမ်းလျှောက်တယ်|Am Wochenende wandern wir.|wander|die Wanderung|spazieren gehen
++n|das Schwimmbad|Schwimmbäder|swimming pool|ရေကူးကန်|Ich gehe ins Schwimmbad.|schwimmen + Bad|schwimmen|
++v|verlieren|verliert, hat verloren|to lose|ရှုံးတယ်၊ ပျောက်တယ်|Wir haben das Spiel verloren.|"lose" — ver-lieren|der Verlierer|↔ gewinnen

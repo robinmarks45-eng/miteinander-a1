@@ -1,0 +1,86 @@
+# Lektion 10 · Zofia – Was ist denn WIN?
+adv|gerade||just / right now|အခုလေးတင်|Sie sind gerade angekommen?|"grade" — အခု ဒီအဆင့်|geradeaus (≠)|jetzt
+v|an·kommen|kommt an, ist angekommen|to arrive|ရောက်တယ်|Wir sind gerade angekommen.|an (ဆီ) + kommen|die Ankunft|trennbar; Perfekt mit sein
+n|die App|Apps|app|အက်ပ်|WIN ist die App für Neuberg-Besucher.|English|das Handy|
+n|der Tourist|Touristen|tourist|ကမ္ဘာလှည့်ခရီးသည်|Viele Touristen besuchen Neuberg.|English|die Touristin, der Tourismus|n-Deklination
+n|die Touristin|Touristinnen|tourist (f)|ကမ္ဘာလှည့်ခရီးသည် (မ)|Die Touristin fotografiert den Dom.|-in|der Tourist|
+n|der Besuch|Besuche|visit|အလည်အပတ်|Wir freuen uns über Ihren Besuch.|be- + suchen|besuchen, der Besucher|
+adj|praktisch||practical|လက်တွေ့ကျ၊ အသုံးဝင်|Die App ist praktisch und kostenlos.|practical|die Praxis|
+adj|kostenlos||free of charge|အခမဲ့|Die App ist kostenlos.|Kosten + -los (မဲ့)|kosten|gratis
+adj|einfach||simple / easy|ရိုးရှင်း၊ လွယ်|Wie kommt man einfach und schnell dorthin?|ein + fach (ထပ်) → single fold|vereinfachen|↔ schwierig
+adj|schnell||fast|မြန်|Wie kommt man schnell dorthin?|"snell" — snap ချက်ချင်း|die Schnelligkeit|↔ langsam
+adv|dorthin||(to) there|ဟိုကို|Wie kommt man dorthin?|dort (ဟို) + hin (သို့)|dort, hin|wo? dort / wohin? dorthin
+adv|gleich||right away / same|ချက်ချင်း၊ အတူတူ|Wir haben gleich ein Geschenk für Sie.|"gleich" — like (same)|vergleichen|sofort
+adj|herzlich||warm / cordial|နွေးထွေးစွာ|Herzlich willkommen!|Herz (နှလုံး) + -lich|das Herz|
+adj|willkommen||welcome|ကြိုဆိုပါတယ်|Herzlich willkommen!|will + kommen → welcome|der Willkommen|
+n|der Tipp|Tipps|tip|အကြံ|WIN hat viele tolle Tipps für Sie.|English tip|tippen|der Rat
+adj|wunderbar||wonderful|အံ့ဩစရာကောင်း|Das ist wunderbar!|wonder + -bar|das Wunder|toll, super
+pron|nichts||nothing|ဘာမှ|Die App kostet nichts.|nicht + s|nicht|↔ etwas, alles
+n|der Bus|Busse|bus|ဘတ်စ်ကား|Max fährt mit dem Bus zum Arzt.|English|die Bushaltestelle|mit dem Bus
+phr|zu Fuß||on foot|ခြေလျင်|Kann ich zu Fuß gehen?|Fuß = foot|der Fuß, der Fußgänger|
+adv|geradeaus||straight ahead|တည့်တည့်|Sie gehen hier geradeaus.|gerade (တည့်) + aus|gerade|links, rechts
+n|die U-Bahn|U-Bahnen|underground / subway|မြေအောက်ရထား|Nehmen Sie die U-Bahn.|U = Untergrund|die Bahn, die S-Bahn|
+adv|links||left|ဘယ်ဘက်|Nach links oder nach rechts?|"links" — L = left|link-|↔ rechts
+adv|rechts||right|ညာဘက်|Gehen Sie nach rechts.|right ≈ rechts|recht-|↔ links
+n|die S-Bahn|S-Bahnen|suburban train|မြို့စွန်ရထား|Sie fahren mit der S-Bahn zum Krankenhaus.|S = Stadtschnellbahn|die Bahn|
+n|die Straßenbahn|Straßenbahnen|tram|ဓာတ်ရထား|Man muss fünf Stationen mit der Straßenbahn fahren.|Straße + Bahn|die Tram|
+n|die Station|Stationen|station / stop|မှတ်တိုင်|Bei der Station Am Graben steigen Sie aus.|station|die Haltestelle|
+v|aus·steigen|steigt aus, ist ausgestiegen|to get off|ယာဉ်ပေါ်က ဆင်းတယ်|An der Station Am Graben steigen Sie aus.|aus (ထွက်) + steigen (တက်/ဆင်း)|ein·steigen, um·steigen|↔ ein·steigen
+n|die Haltestelle|Haltestellen|stop (bus/tram)|မှတ်တိုင်|Gehen Sie zur Bushaltestelle.|halten (ရပ်) + Stelle (နေရာ)|halten|
+prep|zu|+ Dativ|to|… ဆီသို့|Ich gehe zum Arzt.|"to" ≈ zu|zum (= zu dem), zur (= zu der)|zu + Dat.
+n|das Museum|Museen|museum|ပြတိုက်|Sie fahren mit dem Bus bis zum Stadtmuseum.|English||
+v|tun|tut, hat getan|to do|လုပ်တယ်|Was kann ich für Sie tun?|"do" ≈ tun|weh·tun, leid·tun|machen
+q|wohin||where to|ဘယ်ကိုလဲ|Wohin möchte der Mann?|wo + hin (သို့)|woher, hin|wohin? + Akkusativ
+n|die Bäckerei|Bäckereien|bakery|မုန့်ဖုတ်ဆိုင်|Gibt es hier in der Nähe eine Bäckerei?|backen + -erei (ဆိုင်)|der Bäcker, backen|-ei → die
+n|die Nähe|Sg.|nearness / vicinity|အနီးအနား|Gibt es hier in der Nähe ein Hotel?|nah (နီး) → Nähe (near)|nah, nächst-|in der Nähe
+n|das Café|Cafés|café|ကော်ဖီဆိုင်|Können Sie den Weg zum Café beschreiben?|French|der Kaffee|
+v|beschreiben|beschreibt, hat beschrieben|to describe|ဖော်ပြတယ်|Können Sie den Weg beschreiben?|be- + schreiben|die Beschreibung|
+v|fragen|fragt, hat gefragt|to ask|မေးတယ်|Willst du nicht die Lehrerin fragen?|Frage → fragen|die Frage|+ Akkusativ
+n|der Weg|Wege|way / path|လမ်း|Ich kenne den Weg nicht.|way ≈ Weg|weg (away)|die Straße
+adj|weit||far|ဝေး|Das ist nicht weit.|"wide" ≈ weit|die Weite|↔ nah
+n|der Dom|Dome|cathedral|ဘုရားရှိခိုးကျောင်းကြီး|Wie komme ich zum Dom?|dome|die Kirche|
+n|das Hotel|Hotels|hotel|ဟိုတယ်|Gibt es hier ein Hotel?|English|übernachten|
+n|die Polizei|Sg.|police|ရဲ|Wie komme ich zur Polizei?|police|der Polizist|
+n|die Post|Sg.|post office / mail|စာတိုက်|Wie komme ich zur Post?|post|die Postleitzahl|
+n|das Schwimmbad|Schwimmbäder|swimming pool|ရေကူးကန်|Gibt es ein Schwimmbad?|schwimmen + Bad|schwimmen|
+n|die Zahnarztpraxis|Zahnarztpraxen|dental practice|သွားဆေးခန်း|Wie komme ich zur Zahnarztpraxis?|Zahnarzt + Praxis|die Praxis|
+pron|all-||all|အားလုံး|Alle unsere Fragen finden Sie in der App.|"all" ≈ all|alles, alle|
+v|mit·machen|macht mit, hat mitgemacht|to join in / take part|ပါဝင်တယ်|Machen Sie mit!|mit (အတူ) + machen|machen|trennbar
+v|antworten|antwortet, hat geantwortet|to answer|ဖြေတယ်|Die Nutzer können antworten.|Antwort → antworten|die Antwort|+ Dativ (Person)
+v|bekommen|bekommt, hat bekommen|to get / receive|ရရှိတယ်|Ich bekomme eine Nachricht.|"become" မဟုတ်! = get|kommen|false friend!
+v|funktionieren|funktioniert, hat funktioniert|to work / function|အလုပ်လုပ်တယ် (စက်)|Was hat gut funktioniert?|function|die Funktion|
+v|an·fangen|fängt an, hat angefangen|to begin|စတယ်|Ich habe gerade angefangen.|an + fangen (ဖမ်း) → စဖမ်း|der Anfang|beginnen
+n|der Anrufbeantworter|Anrufbeantworter|answering machine|ဖုန်းအသံဖမ်းစက်|Ich habe die Information auf dem Anrufbeantworter gehört.|Anruf + beantworten|an·rufen, die Antwort|
+v|an·sehen|sieht an, hat angesehen|to look at|ကြည့်တယ်|Ich habe die Funktionen genau angesehen.|an + sehen|sehen|trennbar
+phr|auf sein|ist auf, ist auf gewesen|to be open|ဖွင့်ထားတယ်|Das Museum ist auf.|auf = open|auf·machen|↔ zu sein
+phr|zu sein|ist zu, ist zu gewesen|to be closed|ပိတ်ထားတယ်|Das Museum ist zu.|zu = closed|zu·machen|↔ auf sein
+adj|früh||early|စောစော|Heute bin ich extra früh aufgestanden.|"früh" ≈ fro(nt)|früher, das Frühstück, der Frühling|↔ spät
+pron|wenig-||few / little|နည်းနည်း|Im Museum waren wenige Besucher.|wenig|weniger|↔ viel-
+v|kommentieren|kommentiert, hat kommentiert|to comment|မှတ်ချက်ပေးတယ်|Ich habe gestern einen Post kommentiert.|comment|der Kommentar|
+n|das Rezept|Rezepte|recipe|ဟင်းချက်နည်း|Ich habe das Rezept „Kartoffelsuppe" ausprobiert.|recipe (၂ မျိုး!)|das Kochbuch|Rezept = recipe / prescription
+adj|öffentlich||public|အများပြည်သူ|Wie finden Sie die öffentlichen Verkehrsmittel?|offen (ဖွင့်) → အများသုံး|die Öffentlichkeit|↔ privat
+n|das Verkehrsmittel|Verkehrsmittel|means of transport|သယ်ယူပို့ဆောင်ရေးယာဉ်|Ich nehme öffentliche Verkehrsmittel.|Verkehr + Mittel|der Verkehr|
+n|die Umwelt|Sg.|environment|ပတ်ဝန်းကျင်|Das ist super für die Umwelt.|um (ပတ်) + Welt (ကမ္ဘာ)|die Welt, umweltfreundlich|
+v|kennen|kennt, hat gekannt|to know (person/place)|သိတယ် (လူ/နေရာ)|Den Westpark kenne ich noch nicht.|"ken" (Scot. know)|kennen·lernen, bekannt|wissen ≠ kennen
+n|der Bahnhof|Bahnhöfe|train station|ဘူတာ|Sie sind am Südbahnhof.|Bahn (ရထား) + Hof (ခြံ)|der Hauptbahnhof|
+adv|dort||there|ဟိုမှာ|Dort steigen Sie ein.|"dort" ≈ there|dorthin|↔ hier
+v|ein·steigen|steigt ein, ist eingestiegen|to get on|ယာဉ်ပေါ် တက်တယ်|Dort steigen Sie ein.|ein (ထဲ) + steigen|aus·steigen, um·steigen|↔ aus·steigen
+v|erklären|erklärt, hat erklärt|to explain|ရှင်းပြတယ်|Erklären Sie den Weg.|er- + klar (ရှင်း) → ရှင်းအောင်လုပ်|klar, die Erklärung|
+n|die Richtung|Richtungen|direction|ဦးတည်ရာ|Fahren Sie mit der U-Bahn Richtung Windallee.|richtig → Richtung|richtig|
+n|das Schloss|Schlösser|castle / lock|ရဲတိုက်၊ သော့ခလောက်|Sie haben das Schloss angesehen.|schließen → Schloss|schließen, der Schlüssel|
+n|das Stadion|Stadien|stadium|အားကစားကွင်း|Sie möchten schnell zum Stadion.|English|der Fußball|
+v|um·steigen|steigt um, ist umgestiegen|to change (trains)|ယာဉ်ပြောင်းစီးတယ်|Sie steigen um und fahren mit der U3 weiter.|um (ပြောင်း) + steigen|ein·steigen|trennbar; sein
+adv|weiter||further / on|ဆက်ပြီး|Sie fahren mit der U3 weiter.|"further" ≈ weiter|weit|
+n|der Zoo|Zoos|zoo|တိရစ္ဆာန်ရုံ|Sie möchten zum Zoo fahren.|English|das Tier|
+v|ab·fahren|fährt ab, ist abgefahren|to depart|ထွက်ခွာတယ်|Der Bus fährt um 11:38 Uhr am Hauptbahnhof ab.|ab (ထွက်) + fahren|die Abfahrt|↔ an·kommen
+n|der Hauptbahnhof|Hauptbahnhöfe|main station (Hbf)|ဘူတာကြီး|Der Bus fährt am Hauptbahnhof ab.|Haupt (ခေါင်း) + Bahnhof|der Bahnhof|
+n|die Minute|Minuten|minute|မိနစ်|Die U3 kommt 10 Minuten später.|English|die Stunde|
++n|der Zug|Züge|train|ရထား|Der Zug fährt um 8 Uhr ab.|ziehen (ဆွဲ) → Zug|ziehen, der Bahnhof|die Bahn
++n|das Gleis|Gleise|platform / track|ရထားလမ်း၊ ပလက်ဖောင်း|Der Zug fährt von Gleis 3.|"glide" track|der Bahnsteig|
++n|die Fahrkarte|Fahrkarten|ticket|လက်မှတ်|Ich brauche eine Fahrkarte nach Berlin.|fahren + Karte|das Ticket|
++n|die Abfahrt|Abfahrten|departure|ထွက်ခွာချိန်|Abfahrt: 8:15 Uhr|ab·fahren|ab·fahren|↔ die Ankunft
++n|die Ankunft|Ankünfte|arrival|ဆိုက်ရောက်ချိန်|Ankunft in Berlin: 12 Uhr|an·kommen|an·kommen|↔ die Abfahrt
++n|die Kirche|Kirchen|church|ဘုရားကျောင်း|Die Kirche ist alt.|church ≈ Kirche|der Dom|
++adj|nah|näher, am nächsten|near|နီး|Der Bahnhof ist ganz nah.|near ≈ nah|die Nähe, nächst-|↔ weit
++n|die Ecke|Ecken|corner|ထောင့်|Die Bank ist an der Ecke.|"edge" ≈ Ecke|eckig|
++n|die Brücke|Brücken|bridge|တံတား|Gehen Sie über die Brücke.|bridge ≈ Brücke||

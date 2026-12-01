@@ -1,0 +1,26 @@
++prep|durch|+ Akkusativ|through|… ကိုဖြတ်ပြီး|Gehen Sie durch den Park.|"through" ≈ durch||Akkusativ preposition
++adv|zurück||back|နောက်ပြန်|Ich komme um 5 Uhr zurück.|"zu-rück" — back (Rücken)|zurück·kommen|
++adv|daneben||next to it|ဘေးမှာ|Die Bank ist daneben.|da + neben|neben|
++adv|hinten||at the back|နောက်ဘက်မှာ|Der Ausgang ist hinten.|hinter → hinten||↔ vorne
++n|der Ausgang|Ausgänge|exit|ထွက်ပေါက်|Wo ist der Ausgang?|aus + gehen|aus·gehen|↔ der Eingang
++n|der Eingang|Eingänge|entrance|ဝင်ပေါက်|Der Eingang ist links.|ein + gehen||↔ der Ausgang
++n|die Mitte|Mitten|middle|အလယ်|Das Hotel ist in der Mitte der Stadt.|"mid" ≈ Mitte|der Mittag, der Mittwoch|
++n|der Platz|Plätze|square / seat / place|ရင်ပြင်၊ ထိုင်ခုံ|Ist der Platz frei?|place ≈ Platz|der Spielplatz, der Arbeitsplatz|
++n|die Autobahn|Autobahnen|motorway|အမြန်လမ်း|Auf der Autobahn fährt man schnell.|Auto + Bahn||
++n|der Bahnsteig|Bahnsteige|platform|ရထားစင်္ကြံ|Der Zug kommt auf Bahnsteig 2.|Bahn + steigen|das Gleis|
++n|der Fahrer|Fahrer|driver|ယာဉ်မောင်း|Der Fahrer ist nett.|fahren + -er|die Fahrerin|
++n|der Lkw|Lkws|truck (lorry)|ကုန်တင်ကား|Der Lkw ist groß.|Last·kraft·wagen||
++v|mit·nehmen|nimmt mit, hat mitgenommen|to take along|ယူသွားတယ်|Nimm einen Schirm mit!|mit + nehmen|nehmen|trennbar; e→i
++n|der Anschluss|Anschlüsse|connection (transport)|ဆက်သွယ်ရထား|Ich habe keinen Anschluss.|an + schließen|an·schließen|
++n|die Durchsage|Durchsagen|announcement|ကြေညာချက်|Achtung, eine Durchsage!|durch + sagen|sagen|
++n|die Ansage|Ansagen|announcement|ကြေညာချက်|Hören Sie die Ansage.|an + sagen|sagen|
++adj|besetzt||occupied|လူရှိနေ|Ist hier besetzt?|be- + setzen (ထိုင်)|setzen|↔ frei
++n|der Schalter|Schalter|counter / switch|ကောင်တာ၊ ခလုတ်|Fahrkarten gibt es am Schalter.|schalten (switch)|schalten|
++v|ab·fliegen|fliegt ab, ist abgeflogen|to take off (flight)|လေယာဉ်ထွက်တယ်|Wann fliegt das Flugzeug ab?|ab + fliegen|der Abflug|
++n|der Abflug|Abflüge|departure (flight)|လေယာဉ်ထွက်ခွာ|Abflug: 10:30 Uhr|ab + Flug|fliegen|↔ die Ankunft
++n|der Zoll|Sg.|customs|အကောက်ခွန်|Am Flughafen gibt es Zoll.|toll ≈ Zoll||
++n|die Führung|Führungen|guided tour|လမ်းညွှန်ခရီး|Die Führung beginnt um 10 Uhr.|führen (ဦးဆောင်)|führen|
++v|besichtigen|besichtigt, hat besichtigt|to visit (sights)|လှည့်လည်ကြည့်ရှုတယ်|Wir besichtigen den Dom.|be- + Sicht (မြင်)|die Sehenswürdigkeit|
++n|der Eintritt|Eintritte|admission|ဝင်ကြေး|Der Eintritt ist frei.|ein + treten (နင်း)|eintreten|
++n|die Halle|Hallen|hall|ခန်းမ|Die Halle ist groß.|hall||
++n|der Reiseführer|Reiseführer|travel guide|ခရီးလမ်းညွှန်|Ich kaufe einen Reiseführer.|Reise + führen|führen|

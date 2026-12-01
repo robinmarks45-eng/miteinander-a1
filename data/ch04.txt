@@ -1,0 +1,53 @@
+# Lektion 4 · Samir – Das ist meine Familie.
+n|die Familie|Familien|family|မိသားစု|Das ist Samirs Familie.|family|der Familienname, familiär|die Eltern, die Geschwister
+n|das Picknick|Picknicks|picnic|ပျော်ပွဲစား|Brunos Familie macht ein Picknick.|English|picknicken|der Park
+v|lernen|lernt, hat gelernt|to learn|သင်ယူတယ်|Samir und Bruno lernen zusammen.|"learn" ≈ lernen|der Lerner, kennen·lernen|studieren
+n|die Mutter|Mütter|mother|အမေ|Vera ist Timos Mutter.|"mother" ≈ Mutter|die Mama, die Muttersprache, die Großmutter|der Vater
+n|der Sohn|Söhne|son|သား|Timo ist Veras Sohn.|"son" ≈ Sohn|der Enkel|die Tochter
+n|die Tochter|Töchter|daughter|သမီး|Vera ist Brunos Tochter.|"daughter" ≈ Tochter|die Enkelin|der Sohn
+n|der Vater|Väter|father|အဖေ|Bruno ist Veras Vater.|"father" ≈ Vater|der Papa, der Großvater|die Mutter
+n|die Geschwister|Pl.|siblings|မောင်နှမ|Hast du Geschwister?|Ge- (အုပ်စု) + Schwester|der Bruder, die Schwester|Pl. only
+n|die Großeltern|Pl.|grandparents|အဘိုးအဘွား|Meine Großeltern leben in Homs.|groß (ကြီး) + Eltern|der Großvater, die Großmutter|die Enkel
+n|der Bruder|Brüder|brother|အစ်ကို/ညီ|Mein Bruder ist Ingenieur.|"brother" ≈ Bruder|brüderlich|die Schwester
+n|der Großvater|Großväter|grandfather|အဘိုး|Mein Großvater ist 80.|groß + Vater|der Opa|die Großmutter
+n|die Großmutter|Großmütter|grandmother|အဘွား|Meine Großmutter kocht gut.|groß + Mutter|die Oma|der Großvater
+n|der Opa|Opas|grandpa|အဘိုး (ရင်းနှီး)|Opa liest die Zeitung.|"O-pa"|der Großvater|die Oma
+n|die Oma|Omas|grandma|အဘွား (ရင်းနှီး)|Oma backt Kuchen.|"O-ma"|die Großmutter|der Opa
+n|die Schwester|Schwestern|sister / nurse|အစ်မ/ညီမ|Ist Alia deine Schwester?|"sister" ≈ Schwester|die Geschwister, die Krankenschwester|der Bruder
+art|mein-||my|ကျွန်တော့်ရဲ့|Meine Eltern leben in Homs.|mein ≈ mine|mein, meine, meinen, meinem|Possessiv: ein-Endung
+art|dein-||your (informal)|မင်းရဲ့|Ist Alia deine Schwester?|du → dein|dein, deine, deinen|Possessiv
+n|der Freund|Freunde|friend / boyfriend|သူငယ်ချင်း၊ ချစ်သူ(ကျား)|Das ist mein Freund Bilal.|"friend" ≈ Freund|die Freundin, freundlich, die Freundschaft|der Kollege
+n|die Freundin|Freundinnen|friend / girlfriend|သူငယ်ချင်း(မ)၊ ချစ်သူ(မ)|Das ist meine Freundin.|-in|der Freund|
+n|der Mann|Männer|man / husband|ယောက်ျား၊ ခင်ပွန်း|Farid ist mein Mann.|"man" ≈ Mann|der Ehemann, männlich, man|die Frau
+n|der Enkel|Enkel|grandson / grandchild|မြေး|Macht dein Enkel eine Ausbildung?|"en-kel" — ankle လို ခြေထောက်အောက်ဆုံးမျိုးဆက်|die Enkelin, die Enkelkinder|die Großeltern
+n|die Enkelin|Enkelinnen|granddaughter|မြေးမ|Meine Enkelin ist fünf.|-in|der Enkel|
+n|der Kollege|Kollegen|colleague|လုပ်ဖော်ကိုင်ဖက်|Das ist mein Kollege Paul.|English colleague|die Kollegin|n-Deklination: den Kollegen
+n|die Kollegin|Kolleginnen|colleague (f)|လုပ်ဖော်ကိုင်ဖက် (မ)|Meine Kollegin heißt Anna.|-in|der Kollege|
+n|der Nachbar|Nachbarn|neighbour|အိမ်နီးချင်း|Mein Nachbar ist nett.|"neighbour" ≈ Nachbar (nach = near)|die Nachbarin, die Nachbarschaft|n-Deklination: den Nachbarn
+n|die Nachbarin|Nachbarinnen|neighbour (f)|အိမ်နီးချင်း (မ)|Meine Nachbarin hilft mir.|-in|der Nachbar|
+n|der Baum|Bäume|tree|သစ်ပင်|Der Baum ist groß.|"boom" ≈ beam (သစ်တုံး)|der Weihnachtsbaum|die Blume
+n|die Blume|Blumen|flower|ပန်း|Die Blumen sind schön.|"bloom" ≈ Blume|der Blumenladen|der Baum
+n|die Sonne|Sonnen|sun|နေ|Die Sonne scheint.|"sun" ≈ Sonne|sonnig, der Sonntag, die Sonnenbrille|der Mond
+art|kein-||no / not a|မရှိ၊ မဟုတ်|Was ist das hier? Kein Tattoo!|k + ein = not a|kein, keine, keinen|kein + Nomen / nicht + Verb
+n|die Gruppe|Gruppen|group|အုပ်စု|Die Picknick-Gruppe|English|die Gruppenarbeit|das Team
+n|der Fußball|Fußbälle|football|ဘောလုံး|Spielen wir hier Fußball?|Fuß (ခြေ) + Ball|der Fuß, der Ball|Fußball spielen
+conj|oder||or|သို့မဟုတ်|Machen wir Picknick oder spielen wir Fußball?|"oder" ≈ or (other)|entweder … oder|Position 0
+n|der Text|Texte|text|စာသား|Und kein Fehler im Text!|English|texten|der Satz, das Wort
+n|der Fehler|Fehler|mistake|အမှား|Kein Fehler im Text!|fehlen → Fehler (fail)|fehlen, fehlerfrei|richtig ↔ falsch
+n|der Onkel|Onkel|uncle|ဦးလေး|Das ist mein Onkel Ruben.|"uncle" ≈ Onkel|die Tante|der Cousin
+n|die Tante|Tanten|aunt|အဒေါ်|Das ist meine Tante Helga.|"aunt" ≈ Tante|der Onkel|die Cousine
+n|der Cousin|Cousins|cousin (m)|ဝမ်းကွဲ (ကျား)|Das ist mein Cousin Bilal.|French cousin (ku-ZEN)|die Cousine|der Onkel
+n|die Cousine|Cousinen|cousin (f)|ဝမ်းကွဲ (မ)|Meine Cousine wohnt in Köln.|-e (French ending)|der Cousin|
+adj|alleinerziehend||single parent|တစ်ဦးတည်း ကလေးပြုစု|Vera ist alleinerziehend.|allein (တစ်ယောက်တည်း) + erziehen (ပြုစု)|allein, erziehen|
+adj|verwitwet||widowed|မုဆိုးဖို/မ|Bruno ist verwitwet.|Witwe = widow|die Witwe, der Witwer|ledig, verheiratet, geschieden
++art|sein-||his / its|သူ၏|Das ist sein Auto.|er → sein|seine, seinen|ihr- (her)
++art|ihr-||her / their|သူမ၏ / သူတို့၏|Das ist ihre Tochter.|sie → ihr|ihre, ihren|Ihr- (your formal)
++art|unser-||our|ကျွန်တော်တို့၏|Das ist unser Haus.|wir → unser|unsere, unseren|euer- (your pl.)
++n|das Baby|Babys|baby|ကလေးငယ်|Familie Kurz bekommt ein Baby.|English|das Kind|
++n|das Mädchen|Mädchen|girl|မိန်းကလေး|Junge oder Mädchen?|-chen → das (အမြဲ!)|die Magd|↔ der Junge
++n|der Junge|Jungen|boy|ယောက်ျားလေး|Der Junge spielt Fußball.|"young" ≈ Junge|jung|n-Deklination; ↔ das Mädchen
++adj|jung|jünger, am jüngsten|young|ငယ်|Meine Schwester ist jung.|"young" ≈ jung|der Junge, die Jugend, der Jugendliche|↔ alt
++n|der Ehemann|Ehemänner|husband|ခင်ပွန်း|Ihr Ehemann heißt Farid.|Ehe (အိမ်ထောင်) + Mann|die Ehe, die Ehefrau|
++n|die Ehefrau|Ehefrauen|wife|ဇနီး|Meine Ehefrau arbeitet in Deutschland.|Ehe + Frau|die Ehe, der Ehemann|
++n|der/die Verwandte|Verwandten|relative|ဆွေမျိုး|Wir besuchen unsere Verwandten.|ver- + wenden → သွေးတော်စပ်|verwandt|Adjektiv-Nomen
++n|der/die Bekannte|Bekannten|acquaintance|အသိ|Er ist ein Bekannter von mir.|bekannt (သိ) → Bekannte|kennen, bekannt|Adjektiv-Nomen

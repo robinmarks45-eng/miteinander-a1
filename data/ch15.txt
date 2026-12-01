@@ -1,0 +1,47 @@
+# Lektion 15 · Hoa – Wie geht das?
+n|die Fahrkarte|Fahrkarten|ticket|ခရီးလက်မှတ်|Hoa möchte eine Fahrkarte kaufen.|fahren + Karte|der Fahrkartenautomat|das Ticket
+n|das Passwort|Passwörter|password|စကားဝှက်|Hoa muss ein Passwort eingeben.|English|das Wort|
+v|ein·geben|gibt ein, hat eingegeben|to enter (data)|ရိုက်ထည့်တယ်|Geben Sie das Passwort ein.|ein + geben|geben|trennbar; e→i
+adj|falsch||wrong|မှား|Das Passwort ist falsch.|false ≈ falsch||↔ richtig
+adv|hoffentlich||hopefully|မျှော်လင့်ပါတယ်|Na, hoffentlich!|hoffen + -lich|hoffen|
+v|versprechen|verspricht, hat versprochen|to promise|ကတိပေးတယ်|Wirklich? Versprochen?|ver- + sprechen|das Versprechen|e→i
+n|die Reise|Reisen|journey / trip|ခရီး|Sie sprechen über eine Reise.|"rise" and go|reisen, das Reisebüro|
+n|der Berg|Berge|mountain|တောင်|Wir wandern in den Bergen.|"iceberg"|die Burg|das Tal
+n|das Fest|Feste|festival / party|ပွဲတော်|Das Fest ist toll.|feast ≈ Fest|feiern|
+n|die Insel|Inseln|island|ကျွန်း|Wir fahren auf eine Insel.|"isle" ≈ Insel||
+n|die Küste|Küsten|coast|ကမ်းရိုးတန်း|An der Küste ist es windig.|coast ≈ Küste||
+n|das Meer|Meere|sea|ပင်လယ်|Wohin fährst du gern? Ans Meer.|"mere" (Latin mare)||der See
+n|der Mond|Monde|moon|လ|Der Mond ist hell.|moon ≈ Mond|der Montag, der Monat|
+n|der Strand|Strände|beach|ကမ်းခြေ|Wir liegen am Strand.|strand|der Sandstrand|
+n|der Wald|Wälder|forest|တော|Wir gehen im Wald spazieren.|"wald" — wild/wood||
+n|der Dschungel|Dschungel|jungle|တောနက်|Im Dschungel gibt es viele Tiere.|jungle||
+n|die Wüste|Wüsten|desert|သဲကန္တာရ|In der Wüste ist es heiß.|"waste" (land) ≈ Wüste||
+n|das Flugzeug|Flugzeuge|aeroplane|လေယာဉ်|mit dem Flugzeug fliegen|Flug + Zeug (ပစ္စည်း)|fliegen, der Flughafen|
+n|das Gepäck|Sg.|luggage|ခရီးဆောင်အိတ်|ohne Gepäck reisen|"pack" ≈ Gepäck|packen, der Koffer|
+n|die Hochzeit|Hochzeiten|wedding|မင်္ဂလာဆောင်|eine Hochzeit mit vielen Gästen feiern|hoch (မြင့်) + Zeit → high time!|heiraten|
+v|feiern|feiert, hat gefeiert|to celebrate|ပွဲကျင်းပတယ်|Wir feiern Geburtstag.|"fire" party|die Feier|
+n|die Werkstatt|Werkstätten|workshop / garage|အလုပ်ရုံ|in einer Werkstatt arbeiten|Werk (အလုပ်) + Statt (နေရာ)|das Werkzeug|
+n|die Anmeldung|Anmeldungen|registration|မှတ်ပုံတင်ခြင်း|Eine Anmeldung ist nicht nötig.|an·melden + -ung|an·melden|
+v|benutzen|benutzt, hat benutzt|to use|သုံးတယ်|Benutzen Sie Ihr Smartphone als Kamera?|be- + nutzen (use)|der Benutzer, nützlich|
+adj|gemeinsam||together / joint|အတူတကွ|Wir finden gemeinsam den richtigen Beruf.|"common" ≈ gemeinsam|die Gemeinschaft|zusammen
+n|der Job|Jobs|job|အလုပ်|Vielleicht sucht sie einen Job.|English|die Arbeit|
+adj|laut||loud|ကျယ်လောင်|Laut oder leise?|"loud" ≈ laut||↔ leise
+n|der Lebenslauf|Lebensläufe|CV|ကိုယ်ရေးရာဇဝင်|Bitte bringen Sie Ihren Lebenslauf mit.|Leben + Lauf (ပြေး) = curriculum vitae|das Leben|
+v|mit·bringen|bringt mit, hat mitgebracht|to bring along|ယူလာတယ်|Bitte bringen Sie den Lebenslauf mit.|mit + bringen|bringen|trennbar
+n|der Mensch|Menschen|human being|လူသား|Viele Menschen haben Angst.|"mensch" — man/person|menschlich|n-Deklination
+n|das Bewerbungsgespräch|Bewerbungsgespräche|job interview|အလုပ်အင်တာဗျူး|Vor einem Bewerbungsgespräch haben viele Angst.|Bewerbung + Gespräch|die Bewerbung|
+adj|normal||normal|ပုံမှန်|Das ist ganz normal.|English||
+v|passen|passt, hat gepasst|to fit / suit|ကိုက်ညီတယ်|Welcher Beruf passt zu mir?|"pass" ≈ fit|passend|+ Dativ
+n|die Reparatur|Reparaturen|repair|ပြုပြင်မှု|Wir treffen uns in der Reparaturwerkstatt.|repair|reparieren|
+n|das Werkzeug|Werkzeuge|tool|ကိရိယာ|Wir haben Werkzeug für Sie.|Werk (အလုပ်) + Zeug|die Werkstatt|
+n|der/die Erwachsene|Erwachsenen|adult|လူကြီး|Gibt es auch Kurse für Erwachsene?|er- + wachsen (ကြီး)|wachsen|Adjektiv-Nomen
+v|vergessen|vergisst, hat vergessen|to forget|မေ့တယ်|Ich habe alles vergessen.|"forget" ≈ vergessen; e→i||↔ sich erinnern
++n|das Reisebüro|Reisebüros|travel agency|ခရီးသွားအေဂျင်စီ|Ich buche die Reise im Reisebüro.|Reise + Büro|die Reise|
++v|übernachten|übernachtet, hat übernachtet|to stay overnight|ညအိပ်တယ်|Wir übernachten im Hotel.|über + Nacht|die Übernachtung|
++n|das Ticket|Tickets|ticket|လက်မှတ်|Wie viel kostet das Ticket?|English|die Fahrkarte|
++v|buchen|bucht, hat gebucht|to book|ကြိုတင်မှာတယ်|Ich buche einen Flug.|book|die Buchung|
++n|die Sehenswürdigkeit|Sehenswürdigkeiten|sight / attraction|သွားရောက်ကြည့်ရှုစရာ|Berlin hat viele Sehenswürdigkeiten.|sehen + würdig (ထိုက်)|sehen|
++n|das Tier|Tiere|animal|တိရစ္ဆာန်|Im Zoo gibt es viele Tiere.|"deer" ≈ Tier|der Tierarzt|
++n|das Dorf|Dörfer|village|ရွာ|Meine Oma wohnt in einem Dorf.|"thorp" ≈ Dorf||↔ die Stadt
++v|lernen|lernt, hat gelernt|to learn|သင်ယူတယ်|Wie lernt man das?|learn|der Lerner|
++v|wiederholen|wiederholt, hat wiederholt|to repeat|ထပ်လုပ်တယ်|Bitte wiederholen Sie!|wieder (ပြန်) + holen|die Wiederholung|nicht trennbar

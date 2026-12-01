@@ -1,0 +1,8 @@
++adj|bitter||bitter|ခါး|Der Kaffee ist bitter.|English||süß
++n|das Lokal|Lokale|pub / restaurant|စားသောက်ဆိုင်|Wir gehen in ein Lokal.|local||das Restaurant
++n|der Kiosk|Kioske|kiosk|ဆိုင်ငယ်|Ich kaufe eine Zeitung am Kiosk.|English||
++n|der Prospekt|Prospekte|brochure|ကြော်ငြာစာစောင်|Im Prospekt sind Angebote.|prospect||
++v|empfehlen|empfiehlt, hat empfohlen|to recommend|အကြံပြုတယ်|Was empfehlen Sie?|"emp-fehl" — fell for it|die Empfehlung|e→ie
++v|an·bieten|bietet an, hat angeboten|to offer|ကမ်းလှမ်းတယ်|Darf ich Ihnen etwas anbieten?|an + bieten (bid)|das Angebot|
++adj|süß||sweet|ချို|Der Kuchen ist süß.|sweet ≈ süß||↔ bitter, salzig
++v|riechen|riecht, hat gerochen|to smell|နံတယ်|Das riecht gut!|"reek" ≈ riechen|der Geruch|

@@ -1,0 +1,84 @@
+# Lektion 6 · Pekka – Haben Sie keine Croissants?
+n|der Saft|Säfte|juice|ဖျော်ရည်|Ich trinke Orangensaft.|"sap" (အရည်) ≈ Saft|der Orangensaft, der Apfelsaft|das Wasser
+n|der Tee|Tees|tea|လက်ဖက်ရည်|Möchtest du einen Tee?|tea|der Pfefferminztee|der Kaffee
+n|die Milch|Sg.|milk|နွားနို့|Ich trinke Kaffee mit Milch.|milk ≈ Milch|die Sahne|der Käse
+n|das Wasser|Wasser|water|ရေ|Zwei Flaschen Wasser, bitte.|water ≈ Wasser|das Mineralwasser, waschen|
+n|das Bier|Biere|beer|ဘီယာ|Drei Dosen Bier|beer|das Bierglas|der Wein
+n|das Brötchen|Brötchen|bread roll|ပေါင်မုန့်လုံး|Pekka backt Brötchen.|Brot + -chen (ငယ်) → မုန့်လုံးလေး|das Brot|-chen → das
+n|das Croissant|Croissants|croissant|ခရိုဆွန့်|Haben Sie keine Croissants?|French|das Brötchen|
+n|das Ei|Eier|egg|ကြက်ဥ|Was kostet ein Ei?|"eye" ပုံ ဥ|das Spiegelei|das Huhn
+n|die Birne|Birnen|pear / light bulb|သစ်တော်သီး၊ မီးသီး|Ein Kilo Birnen, bitte.|ပုံစံတူ — pear & bulb|die Glühbirne|der Apfel
+n|der Apfel|Äpfel|apple|ပန်းသီး|Ich möchte einen Apfel.|apple ≈ Apfel|der Apfelsaft, der Apfelkuchen|die Birne
+n|das Brot|Brote|bread|ပေါင်မုန့်|Er mag zum Frühstück Brot.|bread ≈ Brot|das Brötchen, das Butterbrot|
+n|die Tüte|Tüten|(paper/plastic) bag|အိတ် (ဈေးဝယ်)|Was ist in der Tüte?|"tüte" — ဈေးဝယ်အိတ် တွဲလောင်း|die Plastiktüte|die Tasche
+v|kosten|kostet, hat gekostet|to cost|ကုန်ကျတယ်|Was kostet ein Ei?|cost ≈ kosten|die Kosten, kostenlos|Wie viel kostet …?
+n|der Einkauf|Einkäufe|shopping / purchase|ဈေးဝယ်ခြင်း|Wie viel kostet Pekkas Einkauf?|ein + kaufen|ein·kaufen, kaufen|
+n|der Cent|Cents|cent|ဆင့်|0,50 € = fünfzig Cent|English|der Euro|
+n|der Euro|Euros|euro|ယူရို|1,50 € = ein Euro fünfzig|English|der Cent|Preis: 2 Euro (Pl. မပြောင်း)
+n|der Kuchen|Kuchen|cake|ကိတ်မုန့်|Wie viel kostet ein Stück Kuchen?|"cook-en" ဖုတ်ထားတာ|der Apfelkuchen, backen|die Torte
+n|der Kunde|Kunden|customer|ဖောက်သည်|Der Kunde möchte Brot.|"kunde" — ဆိုင်ကို သိသူ (kennen)|die Kundin|n-Deklination: den Kunden
+n|die Kundin|Kundinnen|customer (f)|ဖောက်သည် (မ)|Die Kundin bezahlt.|-in|der Kunde|
+v|möchten|möchte, (wollen)|would like|… လိုချင်ပါတယ်|Ich möchte einen Apfel, bitte.|mögen ရဲ့ ယဉ်ကျေးပုံစံ|mögen|ich/er möchte (-t မပါ)
+pron|etwas||something|တစ်ခုခု|Möchten Sie sonst noch etwas?|"et-was" ≈ something|was|↔ nichts
+n|der Dank|Sg.|thanks|ကျေးဇူး|Vielen Dank!|thank ≈ Dank|danken, danke|Vielen Dank!
+v|mögen|mag, hat gemocht|to like|ကြိုက်တယ်|Er mag zum Frühstück Brot oder Brötchen.|"mag" — magnet လို ဆွဲ|möchten, die Vorliebe|ich mag / er mag (-t မပါ)
+n|das Frühstück|Frühstücke|breakfast|မနက်စာ|Was isst du zum Frühstück?|früh (စောစော) + Stück (အပိုင်း)|frühstücken, früh|das Mittagessen
+n|die Wurst|Würste|sausage|ဝက်အူချောင်း|Ich esse Brot mit Wurst.|"worst"? no — Wurst!|die Bratwurst|der Schinken
+n|der Käse|Käse|cheese|ချိစ်|Brot mit Käse|cheese ≈ Käse|der Käsekuchen|die Butter
+adv|oft|öfter|often|မကြာခဏ|Oft isst sie auch Croissants.|"oft" ≈ often|öfter|nie → selten → manchmal → oft → immer
+v|essen|isst, hat gegessen|to eat|စားတယ်|Er isst am Morgen nie etwas.|"eat" ≈ essen; du/er isst|das Essen, das Mittagessen|trinken
+adv|immer||always|အမြဲ|Sie isst am Morgen immer Müsli.|"ever" ≈ immer|immer noch|↔ nie
+n|das Müsli|Müslis|muesli|မူစလီ|Ich esse Müsli mit Joghurt.|Swiss|die Haferflocken|
+n|das Obst|Sg.|fruit|သစ်သီး|Sie isst Müsli, Obst und Joghurt.|"ob-st" — ဥယျာဉ်|der Obstsalat|das Gemüse
+n|der Joghurt|Joghurts|yoghurt|ဒိန်ချဉ်|Ich esse Joghurt mit Obst.|English|die Milch|
+adv|meistens||mostly / usually|များသောအားဖြင့်|Meistens trinke ich Tee.|meist = most|meist, am meisten|oft
+adv|nie||never|ဘယ်တော့မှ မ…|Er isst am Morgen nie etwas.|"nie" ≈ never (n-)|niemand, nichts|↔ immer
+adv|selten||rarely|ခဏခဏ မဟုတ်|Ich trinke selten Bier.|"seldom" ≈ selten|die Seltenheit|↔ oft
+adv|manchmal||sometimes|တစ်ခါတလေ|Manchmal esse ich Fisch.|manch (တချို့) + mal (ကြိမ်)|manche|oft, selten
+n|die Dose|Dosen|can / tin|ဗူး|3 Dosen Bier|"dose" — ဗူးတစ်ဗူးစာ|die Steckdose|die Flasche
+n|das Kilo|Kilos|kilo|ကီလို|1 Kilo Kartoffeln|English|das Kilogramm|das Gramm
+n|das Kilogramm|Sg.|kilogram|ကီလိုဂရမ်|Ein Kilogramm Äpfel|English|das Kilo|
+n|die Kartoffel|Kartoffeln|potato|အာလူး|1 Kilo Kartoffeln|"Kartoffel" — car-toffee ပုံ အာလူး|der Kartoffelsalat, die Pommes|
+n|die Flasche|Flaschen|bottle|ပုလင်း|2 Flaschen Wasser|"flask" ≈ Flasche|die Weinflasche|die Dose
+n|das Gramm|Sg.|gram|ဂရမ်|200 Gramm Schinken|English|das Kilogramm|
+n|der Schinken|Schinken|ham|ဝက်ပေါင်ခြောက်|200 Gramm Schinken|"shin" (ပေါင်) ≈ Schinken|die Wurst|
+n|der Salat|Salate|salad / lettuce|အသုပ်|Ich nehme einen Salat.|English|der Obstsalat|
+n|der Liter|Liter|litre|လီတာ|1 Liter Saft|English|der Milliliter|
+n|die Tomate|Tomaten|tomato|ခရမ်းချဉ်သီး|Mein Lieblingsessen ist Tomatensuppe.|English|die Tomatensuppe|das Gemüse
+n|der Becher|Becher|cup / pot (e.g. yoghurt)|ခွက်|2 Becher Sahne|"beaker" ≈ Becher|der Joghurtbecher|die Tasse
+n|die Sahne|Sg.|cream|ခရင်မ်|Eis mit Sahne|"sah-ne" — နို့ဆီ ဖန်ဖန်|die Schlagsahne|die Milch
+n|die Banane|Bananen|banana|ငှက်ပျောသီး|Die Banane ist gelb.|English|das Obst|
+adj|online||online|အွန်လိုင်း|Der Online-Supermarkt: Lebensmittel immer frisch.|English|das Internet|
+n|der Supermarkt|Supermärkte|supermarket|စူပါမားကတ်|Ich kaufe im Supermarkt ein.|super + Markt|der Markt|der Laden
+n|das Lebensmittel|Lebensmittel|food / groceries|စားသောက်ကုန်|Lebensmittel immer frisch|Leben (ဘဝ) + Mittel (နည်းလမ်း)|leben, das Mittel|
+adj|frisch||fresh|လတ်ဆတ်|Das Brot ist frisch.|fresh ≈ frisch|die Frische|↔ alt
+adj|lecker||delicious|အရသာရှိ|Der Kuchen ist lecker!|"lick-er" — လျှာနဲ့ လျက်ချင်|schmecken|↔ eklig
+n|das Gemüse|Sg.|vegetables|ဟင်းသီးဟင်းရွက်|Ich esse viel Gemüse.|"ge-müse" — mush (ပြုတ်ထား)|der Gemüsereis|das Obst
+n|das Fleisch|Sg.|meat|အသား|Ich esse kein Fleisch.|"flesh" ≈ Fleisch|der Fleischer|vegetarisch
+n|das Getränk|Getränke|drink|သောက်စရာ|Was ist dein Lieblingsgetränk?|trinken → Getränk|trinken|das Essen
+adv|nur||only|… သာ|Nur 1,49 €!|"nur" ≈ only (no more)|nur noch|auch ↔ nur
+n|der Nachtisch|Nachtische|dessert|အချိုပွဲ|Was gibt es zum Nachtisch?|nach (ပြီးနောက်) + Tisch (စားပွဲ)|der Tisch|die Vorspeise
+n|das Essen|Essen|food / meal|အစားအစာ|Das Essen ist lecker.|essen → das Essen|essen, das Mittagessen|das Getränk
+n|das Lieblingsessen|Lieblingsessen|favourite food|အကြိုက်ဆုံးအစား|Mein Lieblingsessen ist Pizza.|Lieblings- + Essen|Lieblings-|
+n|der Reis|Sg.|rice|ဆန်၊ ထမင်း|Ich esse gern Reis.|rice ≈ Reis|der Gemüsereis|die Nudeln
+n|die Schokolade|Schokoladen|chocolate|ချောကလက်|Schokoladeneis|chocolate|der Schokoladenkuchen|
+n|das Eis|Sg.|ice cream / ice|ရေခဲမုန့်၊ ရေခဲ|Eis mit Sahne|"ice" ≈ Eis|das Schokoladeneis|kalt
+v|nehmen|nimmt, hat genommen|to take|ယူတယ်|Ich nehme einen Obstsalat.|"nim" (take) — e→i: du nimmst|mit·nehmen, an·nehmen|+ Akkusativ
+n|die Suppe|Suppen|soup|စွပ်ပြုတ်|Mein Lieblingsessen ist Tomatensuppe.|soup ≈ Suppe|die Tomatensuppe|
+n|das Abendessen|Abendessen|dinner|ညစာ|Was gibt es zum Abendessen?|Abend + Essen|der Abend|das Mittagessen
+n|das Mittagessen|Mittagessen|lunch|နေ့လယ်စာ|Das Mittagessen ist um zwölf.|Mittag + Essen|der Mittag|das Frühstück
+n|die Butter|Sg.|butter|ထောပတ်|Brot mit Butter|butter|das Butterbrot|
+n|der Fisch|Fische|fish|ငါး|Ich esse gern Fisch.|fish ≈ Fisch|fischen|das Fleisch
+n|die Rechnung|Rechnungen|bill / invoice|ငွေတောင်းခံလွှာ|Die Rechnung, bitte!|rechnen (တွက်) → Rechnung|rechnen|bezahlen
+prep|mit|+ Dativ|with|… နှင့်|Eis mit Sahne|"mit" ≈ with (mitt)|mit·kommen, mit·machen|↔ ohne
+prep|ohne|+ Akkusativ|without|… မပါဘဲ|Eis ohne Sahne|"oh no!" — မပါဘူး||↔ mit
+adj|vegan||vegan|ဗီဂန် (တိရစ္ဆာန်ထွက်ကုန် မစား)|Alina, isst du vegan?|English|der Veganer|vegetarisch
+adj|vegetarisch||vegetarian|သက်သတ်လွတ်|Ich esse vegetarisch.|vegetable|der Vegetarier|vegan
++v|bezahlen|bezahlt, hat bezahlt|to pay|ပေးချေတယ်|Ich möchte bitte bezahlen.|be- + Zahl (ဂဏန်း)|zahlen, die Zahlung|die Rechnung
++adj|billig||cheap|ဈေးပေါ|Das Brot ist billig.|"bill" သေးသေး|günstig|↔ teuer
++n|die Kasse|Kassen|checkout / till|ငွေရှင်းကောင်တာ|Bitte zahlen Sie an der Kasse.|cash ≈ Kasse|die Krankenkasse|
++n|das Angebot|Angebote|offer|ဈေးလျှော့ပေးချက်|Heute gibt es ein Angebot.|an + bieten (ကမ်း)|an·bieten|
++n|die Nudel|Nudeln|noodle / pasta|ခေါက်ဆွဲ|Ich esse gern Nudeln.|noodle ≈ Nudel|die Nudelsuppe|der Reis
++n|das Hähnchen|Hähnchen|chicken (food)|ကြက်သား|Ich nehme Hähnchen mit Reis.|Hahn (ကြက်ဖ) + -chen|der Hahn, das Huhn|das Fleisch
++n|der Durst|Sg.|thirst|ရေငတ်|Ich habe Durst.|thirst ≈ Durst|durstig|der Hunger
++n|die Speisekarte|Speisekarten|menu|မီနူး|Die Speisekarte, bitte.|Speise (အစား) + Karte|die Speise|bestellen
