@@ -64,7 +64,7 @@ def noun_rule(r):
     if w in days or w in ['Januar','Februar','März','April','Mai','Juni','Juli','August','September','Oktober','November','Dezember','Frühling','Sommer','Herbst','Winter']:
         rules.append('နေ့/လ/ရာသီ → အမြဲ der; "am Montag", "im Mai", "im Sommer"')
     if 'n-Deklination' in r['assoc'] or re.search(r'(Kollege|Kunde|Junge|Nachbar|Mensch|Herr|Student|Tourist|Patient|Polizist|Fotograf|Name|Buchstabe|Automat)$', w):
-        rules.append('n-Deklination: Akk/Dat/Gen မှာ -(e)n ထပ် → den/dem ' + w + ('n' if w.endswith('e') else ('n' if w=='Herr' else 'en')))
+        rules.append('n-Deklination: Akk/Dat/Gen မှာ -(e)n ထပ် → den/dem ' + w + ('n' if w.endswith('e') or w in ('Herr', 'Nachbar') else 'en'))
     if '/' in g:
         rules.append('Adjektiv-Nomen: der Deutsche / ein Deutscher — adjective ending လို ပြောင်း')
     if w[:1].isupper():
@@ -92,7 +92,7 @@ def conj(r):
         'möchten': ['möchte','möchtest','möchte','möchten','möchtet','möchten'],
         'tun': ['tue','tust','tut','tun','tut','tun'],
     }
-    if inf.startswith('war') or inf.startswith('hatte') or ' ' in inf.replace('·',''):
+    if inf.startswith('war (') or inf.startswith('hatte (') or ' ' in inf.replace('·',''):
         return None
     prefix = ''
     base = inf
@@ -111,13 +111,15 @@ def conj(r):
         # du-form derived from er-form (vowel change carries over)
         if er.endswith('et') and re.search(r'(t|d|chn|ffn|gn)$', stem):
             du = er[:-1] + 'st'
+        elif stem.endswith('t') and er.endswith('t') and not er.endswith('et'):
+            du = er + 'st'
         elif re.search(r'(s|ß|z|x)$', er[:-1]):
             du = er  # heißt, isst, sitzt
         else:
             du = er[:-1] + 'st'
         ich = stem + 'e'
         if base.endswith('ern') or base.endswith('eln'):
-            stem = base[:-1]; ich = (base[:-3] + 'le') if base.endswith('eln') else base[:-1]
+            stem = base[:-1]; ich = (base[:-3] + 'le') if base.endswith('eln') else base[:-1] + 'e'
             ihr = stem + 't'; wir = base
         else:
             wir = base
@@ -135,6 +137,8 @@ def conj(r):
     m = re.search(r'(hat|ist|hat/ist)\s+([^,;()]+)', forms)
     if m:
         perf = m.group(1) + ' ' + m.group(2).strip()
+        if refl and ' sich ' not in ' ' + perf + ' ':
+            perf = perf.replace(' ', ' sich ', 1)
     pret = ''
     m2 = re.search(r'\((war|hatte)\)', forms)
     if base == 'sein': pret = 'war'
@@ -153,11 +157,14 @@ def verb_rules(r, c):
         rules.append('Perfekt with HABEN: hat + Partizip II (ဝါကျအဆုံး)')
     inf = c['inf']
     er = c['table'][2][1].split()[0]
-    stem = inf[:-2]
-    if re.sub('[äöü]', lambda m: {'ä':'a','ö':'o','ü':'u'}[m.group()], er) != er and 'ä' not in stem and inf not in ('können','müssen','dürfen','mögen','möchten'):
-        rules.append('Stem vowel change (a→ä / au→äu): du & er/sie/es မှာသာ ပြောင်း')
-    elif re.search(r'i', er) and not re.search(r'i', stem) and inf not in ('sein','werden','wissen'):
-        rules.append('Stem vowel change (e→i / e→ie): du & er/sie/es မှာသာ ပြောင်း')
+    base = inf[len(inf) - len(c['table'][3][1].split()[0]):] if c['sep'] else inf
+    wir = c['table'][3][1].split()[0]
+    stem = wir[:-2] if wir.endswith('en') else wir[:-1]
+    if inf not in ('sein', 'haben', 'werden', 'wissen', 'können', 'müssen', 'dürfen', 'wollen', 'sollen', 'mögen', 'möchten', 'tun') and er != stem + 't' and er != stem + 'et' and er != stem:
+        if re.search('[äÄ]', er) and not re.search('[äÄ]', stem):
+            rules.append('Stem vowel change (a→ä / au→äu): du & er/sie/es မှာသာ ပြောင်း')
+        elif 'i' in er and er.replace('ie', 'e').replace('i', 'e') != er:
+            rules.append('Stem vowel change (e→i / e→ie): du & er/sie/es မှာသာ ပြောင်း')
     if inf in ('können','müssen','dürfen','wollen','sollen','mögen','möchten'):
         rules.append('Modalverb: ich/er/sie/es ပုံစံ တူ (-t မပါ); main verb (Infinitiv) ကို ဝါကျအဆုံးထား')
     if inf.endswith('ieren'):

@@ -32,7 +32,7 @@ button,select,input{font:inherit;color:inherit}
 .tabs button[aria-selected=true]{color:var(--ink);border-color:var(--ink)}
 .ctrl{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px}
 .ctrl input,.ctrl select{border:1px solid var(--line);background:var(--card);border-radius:10px;padding:9px 11px;min-height:44px;font-size:16px}
-.ctrl input{flex:1 1 220px}
+.ctrl input{flex:3 1 280px}.ctrl select{flex:1 1 150px}
 @media(max-width:600px){.ctrl{display:grid;grid-template-columns:1fr 1fr;gap:6px}.ctrl input{grid-column:1/-1}.ctrl select{font-size:14px;padding:6px 8px;min-height:40px;width:100%}h1{font-size:24px}header{padding-top:14px}.chtitle{font-size:17px}}
 .chtitle{font-size:20px;font-weight:800;margin:6px 0 2px}
 .meta{color:var(--mute);font-size:13px;margin-bottom:10px}
@@ -160,7 +160,7 @@ function renderList(){
   $('#view').innerHTML=a.slice(0,state.limit).map(w=>`<div class="row ${w.g.includes('/')?'':w.g}" id="w${w.id}">
    <div class="rh" data-open="${w.id}" role="button" tabindex="0" aria-expanded="${state.open===w.id}">
     <div class="w">${head(w)} <span class="pl">${esc(w.pos==='n'?plural(w):'')}</span></div>
-    <div class="tags">${status(w.id)==='known'?'<span class="tag ok">✓</span>':''}${w.src==='supp'?'<span class="tag s">+</span>':''}<span class="tag">#${w.rank}</span></div>
+    <div class="tags">${status(w.id)==='known'?'<span class="tag ok">✓</span>':''}${w.src==='supp'?'<span class="tag s" title="Ergänzung — Miteinander စာအုပ်ထဲ မပါ၊ အခြား A1 resources မှ">+</span>':''}<span class="tag">#${w.rank}</span></div>
     <div class="mm my">${esc(w.my)} <span class="pl">· ${esc(w.en)}</span></div></div>
    ${state.open===w.id?detail(w):''}</div>`).join('')+(a.length>state.limit?`<button class="chip more" id="more">နောက်ထပ် ${Math.min(60,a.length-state.limit)} ခု ပြပါ (${a.length-state.limit} ကျန်)</button>`:'');
 }
