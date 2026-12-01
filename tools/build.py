@@ -238,11 +238,12 @@ def freq(r):
         return round(zf(toks[0], 'de'), 2)
     return round(max(zf(t, 'de') for t in toks) - 0.3 * (len(toks) - 1), 2)
 
+EXEN = dict(l.rstrip('\n').split('\t', 1) for l in open('data/examples_en.tsv', encoding='utf-8'))
 final = []
 for i, r in enumerate(out):
     c = conj(r) if r['pos'] == 'v' else None
     e = dict(id=i + 1, ch=r['ch'], pos=r['pos'], de=r['de'], g=gender(r['de']), lemma=lemma(r['de']), forms=r['forms'],
-             en=r['en'], my=r['my'], ex=r['ex'], mn=r['mn'], fam=r['fam'], assoc=r['assoc'], src=r['src'],
+             en=r['en'], my=r['my'], ex=r['ex'], exen=EXEN.get(r['ex'], ''), mn=r['mn'], fam=r['fam'], assoc=r['assoc'], src=r['src'],
              ipa=fix_ipa(ipa_lines[i]) if i < len(ipa_lines) else '', z=freq(r), gr=grammar(r, c))
     if c: e['conj'] = c
     final.append(e)

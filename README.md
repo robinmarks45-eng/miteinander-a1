@@ -1,6 +1,6 @@
 # Miteinander A1 · Wortschatz
 
-Vocabulary web app built on **Miteinander! A1.1 + A1.2 (Lektion 1–16)** Lernwortschatz, with gap-filling A1 words (Goethe A1 list / other A1 coursebooks), Burmese meanings.
+Vocabulary web app built on **Miteinander! A1.1 + A1.2 (Lektion 1–16)** Lernwortschatz, with gap-filling A1 words (Goethe A1 list / other A1 coursebooks), Burmese meanings, English translation of every example sentence.
 
 - **1,212 entries** — 969 from the Miteinander Lernwortschatz, 243 marked `Ergänzung`
 - Grouped by Miteinander chapter (Start, L1–L16), sorted by corpus frequency (wordfreq) by default

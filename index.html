@@ -144,7 +144,7 @@ function detail(w){
   <div><h4>အဓိပ္ပာယ်</h4><div class="my">${esc(w.my)}</div><div>${esc(w.en)}</div></div>
   ${w.forms?`<div><h4>${w.pos==='n'?'Plural':w.pos==='v'?'Formen (er/sie/es · Perfekt)':'Formen'}</h4>${esc(plural(w))}</div>`:''}
   ${c?`<div><h4>Präsens${c.pret?' · Präteritum: '+esc(c.pret):''}</h4><table class="cj">${c.table.map(r=>`<tr><td>${esc(r[0])}</td><td>${esc(r[1])}</td></tr>`).join('')}<tr><td>Perfekt</td><td>${esc(c.perf)}</td></tr></table></div>`:''}
-  ${w.ex?`<div><h4>Beispiel</h4><div class="ex"><span>${esc(w.ex)}</span><button class="spk" data-say="${esc(w.ex)}" aria-label="Beispiel vorlesen">🔊</button></div></div>`:''}
+  ${w.ex?`<div><h4>Beispiel</h4><div class="ex"><span>${esc(w.ex)}${w.exen?`<br><span class="pl">${esc(w.exen)}</span>`:''}</span><button class="spk" data-say="${esc(w.ex)}" aria-label="Beispiel vorlesen">🔊</button></div></div>`:''}
   ${w.gr?.length?`<div><h4>Grammatik</h4><ul class="gr my">${w.gr.map(g=>`<li>${esc(g)}</li>`).join('')}</ul></div>`:''}
   ${w.mn?`<div><h4>Mnemonic · မှတ်ဉာဏ်ချိတ်</h4><div class="my">${esc(w.mn)}</div></div>`:''}
   ${w.fam?`<div><h4>Wortfamilie · ဆက်စပ်စကားလုံး</h4>${esc(w.fam)}</div>`:''}
@@ -180,7 +180,7 @@ function renderFC(){
   const de=`<div class="big ${g?g+'-t':''}">${esc(w.de)}</div><div class="ipa">${esc(w.ipa)}</div>${w.pos==='n'&&w.forms?`<div class="hint">Pl.: ${esc(plural(w))}</div>`:''}${w.pos==='v'?`<div class="hint">${esc(w.forms)}</div>`:''}`;
   const myf=`<div class="big my" style="font-size:clamp(22px,5.5vw,32px)">${esc(w.my)}</div><div class="hint">${esc(w.en)} · ${POSN[w.pos]||''}</div>`;
   const back=`<div style="text-align:center">${state.fcDir==='de'?myf:de}</div>
-   ${w.ex?`<div class="ex"><span>${esc(w.ex)}</span><button class="spk" data-say="${esc(w.ex)}">🔊</button></div>`:''}
+   ${w.ex?`<div class="ex"><span>${esc(w.ex)}${w.exen?`<br><span class="pl">${esc(w.exen)}</span>`:''}</span><button class="spk" data-say="${esc(w.ex)}">🔊</button></div>`:''}
    ${w.mn?`<div class="my"><b>💡</b> ${esc(w.mn)}</div>`:''}
    ${w.gr?.[0]?`<div class="my hint">${esc(w.gr[0])}</div>`:''}
    ${w.fam?`<div class="hint">↳ ${esc(w.fam)}</div>`:''}`;
