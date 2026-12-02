@@ -1,4 +1,4 @@
-/* Miteinander A1 Wortschatz — v2 */
+/* Miteinander A1 Wortschatz — v3 (Schreiben / spelling lab) */
 {
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -10,9 +10,17 @@ const load = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ?? d }
 const store = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)) } catch (e) {} };
 let P = load('mwa1-progress', {});            // id -> {b, d, s(star), w(weak), n(note), st(studied)}
 let LOG = load('mwa1-log', {});               // yyyy-mm-dd -> reviews
-let S = Object.assign({ voice: '', rate: 0.9, auto: false, font: 17, ipa: true, view: 'compact' }, load('mwa1-settings', {}));
+let ERR = load('mwa1-errs', {});              // spelling mistake type -> count
+let S = Object.assign({ voice: '', rate: 0.9, auto: false, font: 17, ipa: true, view: 'compact', theme: 'system', strictCase: true, strictUml: true, askArt: true, retry: true }, load('mwa1-settings', {}));
 const U = Object.assign({ ch: 'all', tab: 'list' }, load('mwa1-ui', {}));
-const save = () => { store('mwa1-progress', P); store('mwa1-log', LOG); store('mwa1-settings', S); store('mwa1-ui', { ch: U.ch, tab: U.tab }) };
+if (!['list', 'fc', 'drill', 'prog', 'set'].includes(U.tab)) U.tab = 'list';
+const save = () => { store('mwa1-progress', P); store('mwa1-log', LOG); store('mwa1-errs', ERR); store('mwa1-settings', S); store('mwa1-ui', { ch: U.ch, tab: U.tab, fcDir: U.fcDir }) };
+/* spelling track (separate from recognition so a der/die/das click or a flashcard never counts as "can spell it") */
+const spBox = id => P[id]?.sb ?? -1;
+const spDue = id => spBox(id) >= 0 && P[id].sd <= Date.now();
+const spWeak = id => (P[id]?.se || 0) > 0 && spBox(id) < 3;
+const spSure = id => spBox(id) >= 3;
+const artWeak = id => (P[id]?.ae || 0) > 0 && (P[id]?.aok || 0) < 2;
 const pr = id => P[id] || (P[id] = {});
 const box = id => P[id]?.b ?? -1;
 const status = id => { const p = P[id]; if (!p || (p.b ?? -1) < 0) return p?.st ? 'learn' : 'new'; return p.b >= 3 ? 'known' : 'learn' };
@@ -40,16 +48,16 @@ function filtered(opts = {}) {
   let a = W.filter(w => (U.ch === 'all' || w.ch == U.ch) && (!src || w.src === src) &&
     (!pos || (pos === 'other' ? !['n','v','adj','adv','prep','phr'].includes(w.pos) : w.pos === pos)) &&
     (!art || w.g === art) &&
-    (!st || (st === 'star' ? P[w.id]?.s : st === 'weak' ? isWeak(w.id) : status(w.id) === st)) &&
+    (!st || (st === 'star' ? P[w.id]?.s : st === 'weak' ? isWeak(w.id) : st === 'spdue' ? spDue(w.id) : st === 'spweak' ? spWeak(w.id) : st === 'artweak' ? artWeak(w.id) : status(w.id) === st)) &&
     (!q || (w.de + ' ' + w.lemma + ' ' + w.en + ' ' + w.my + ' ' + w.fam + ' ' + (P[w.id]?.n || '')).toLowerCase().includes(q)));
   const s = $('#sort').value;
-  if (s === 'freq') a.sort((x, y) => y.z - x.z); else if (s === 'az') a.sort((x, y) => x.lemma.localeCompare(y.lemma, 'de')); else a.sort((x, y) => x.ch - y.ch || x.id - y.id);
+  if (s === 'freq') a.sort((x, y) => y.z - x.z); else if (s === 'az') a.sort((x, y) => x.lemma.localeCompare(y.lemma, 'de')); else a.sort((x, y) => x.ch - y.ch || (x.o ?? x.id) - (y.o ?? y.id));
   return a;
 }
 const gcls = w => w.g.includes('/') ? '' : w.g;
 const head = w => { const m = w.de.match(/^(der\/die|der|die|das)\s+(.*)$/); return m ? `<span class="art">${esc(m[1])}</span> ${esc(m[2])}` : esc(w.de) };
 const plural = w => w.pos === 'n' ? (w.forms === 'Sg.' ? 'nur Sg.' : w.forms === 'Pl.' ? 'nur Pl.' : w.forms ? 'die ' + w.forms : '') : w.forms;
-const stTag = id => { if (P[id]?.w) return '<span class="tag wk">weak</span>'; const s = status(id); return s === 'known' ? '<span class="tag k">✓</span>' : s === 'learn' ? '<span class="tag l">…</span>' : '' };
+const stTag = id => { const s = status(id); return (P[id]?.w ? '<span class="tag wk">weak</span>' : s === 'known' ? '<span class="tag k">✓</span>' : s === 'learn' ? '<span class="tag l">…</span>' : '') + (spWeak(id) ? '<span class="tag wk" title="Spelling mistakes">✍!</span>' : spSure(id) ? '<span class="tag k" title="Spelling sicher">✍</span>' : '') };
 const dueIds = () => { const n = Date.now(); return W.filter(w => P[w.id] && (P[w.id].b ?? -1) >= 0 && P[w.id].d <= n).map(w => w.id) };
 
 /* ---------- list ---------- */
@@ -97,6 +105,8 @@ function renderDetail() {
     ${w.assoc ? `<div class="sec"><h4>ASSOZIATION · ↔ / collocation</h4><span class="my">${esc(w.assoc)}</span></div>` : ''}
     <div class="sec"><h4>STATUS — ကိုယ်တိုင် မှတ်ပါ</h4><div class="stat">${statBtn('new', 'New')}${statBtn('learn', '✓ Studied')}${statBtn('known', '★ Known')}${statBtn('weak', '! Weak')}</div>
       ${p.d && (p.b ?? -1) >= 0 ? `<div class="hint" style="margin-top:6px">နောက်တစ်ကြိမ် ပြန်လေ့ကျင့်ရန်: ${new Date(p.d).toLocaleDateString()}</div>` : ''}</div>
+    <div class="sec"><h4>✍ SCHREIBEN · စာလုံးပေါင်း</h4><div class="spst"><span>${spBox(w.id) < 0 ? 'မရေးရသေး' : spSure(w.id) ? '✓ sicher · Box ' + p.sb : 'Box ' + p.sb}</span>${p.se ? `<span class="tag wk">${p.se}× မှား</span>` : ''}${w.g && p.ae != null ? `<span class="hint">Artikel ✗${p.ae || 0} · ✓${p.aok || 0} ဆက်တိုက်</span>` : ''}
+      ${spellTarget(w, 'sm') ? `<button class="btn" data-spellone="${w.id}">✍ ရေးကြည့်မယ်</button>` : ''}</div></div>
     <div class="sec"><h4>MY NOTES · ကိုယ်ပိုင်မှတ်စု (auto-save)</h4><textarea id="note" placeholder="ကိုယ်ပိုင်ဝါကျ၊ အမှားများ၊ မှတ်ချက်…">${esc(p.n || '')}</textarea></div>
   </div>
   <div class="sfoot"><button class="btn" data-prev ${ui.di <= 0 ? 'disabled' : ''}>← Back</button><button class="btn" data-say="${esc(w.de)}" aria-label="Listen">🔊</button><button class="btn pri" data-next ${ui.di >= ui.ctx.length - 1 ? 'disabled' : ''}>Next →</button></div>
@@ -155,19 +165,28 @@ function rate(r) {
 function undo() { const u = ui.undo; if (!u) return; const pv = JSON.parse(u.prev); if (pv) P[u.id] = pv; else delete P[u.id]; if (LOG[u.d]) LOG[u.d]--; ui.fcQueue = u.q; ui.fcIdx = u.idx; ui.fcFlip = false; ui.undo = null; save(); renderDue(); renderFC() }
 
 /* ---------- drills ---------- */
+// kind: 'spell' = typed, strict, own SRS track · 'rec' = recognition
 const DRILLS = {
-  type: ['✎ Meaning → Deutsch', 'မြန်မာ/English အဓိပ္ပာယ်ကြည့်ပြီး German (article အပါ) ရိုက်ပါ'],
-  listen: ['🎧 Hören → Bedeutung', 'အသံကြားပြီး အဓိပ္ပာယ်မှန် ရွေးပါ (၄ ခုထဲက)'],
-  cloze: ['▢ Lückentext', 'Example ဝါကျထဲ ပျောက်နေတဲ့ စကားလုံး ဖြည့်ပါ'],
-  art: ['der · die · das', 'Nomen တွေရဲ့ article ရွေးပါ'],
+  sm:  ['✍ Bedeutung → Schreiben', 'မြန်မာ/English ကြည့်ပြီး German ကို တိတိကျကျ ရေးပါ — Nomen ဆို article + စာလုံးကြီး', 'spell'],
+  sd:  ['🎧 Diktat', 'အသံကြားတဲ့အတိုင်း ရေးပါ (Goethe Hören + Schreiben)', 'spell'],
+  sc:  ['▢ Lückentext', 'Beispiel ဝါကျထဲ ပျောက်နေတဲ့ စကားလုံးကို ရေးဖြည့်ပါ', 'spell'],
+  spl: ['🔢 Plural', 'Nomen ရဲ့ အများကိန်းကို ရေးပါ (Umlaut, -e, -en, -er, -s)', 'spell'],
+  spf: ['⏱ Perfekt', 'hat / ist + Partizip II ကို ရေးပါ', 'spell'],
+  listen: ['👂 Hören → Bedeutung', 'အသံကြားပြီး အဓိပ္ပာယ်မှန် ရွေးပါ (၄ ခုထဲက)', 'rec'],
+  art: ['der · die · das', 'Nomen ရဲ့ article ရွေးပါ (Pl.-only Nomen မပါ)', 'rec'],
 };
+const isSpell = m => DRILLS[m]?.[2] === 'spell';
+const ERRN = { art: 'Article မှား', noart: 'Article မပါ', case: 'Groß/klein — စာလုံးကြီး/သေး', uml: 'ä ö ü ß', ieei: 'ie ↔ ei', double: 'Doppelkonsonant (mm, tt, ss…)', other: 'Spelling' };
 const norm = s => String(s).toLowerCase().replace(/·/g, '').replace(/\(sich\)\s*/g, '').replace(/[!?.…,;:"„“]/g, '').replace(/\s+/g, ' ').trim();
 const translit = s => s.replace(/ä/g, 'ae').replace(/ö/g, 'oe').replace(/ü/g, 'ue').replace(/ß/g, 'ss');
-const same = (a, b) => norm(a) === norm(b) || translit(norm(a)) === translit(norm(b));
+const fold = s => s.replace(/ä/g, 'ae').replace(/ö/g, 'oe').replace(/ü/g, 'ue').replace(/Ä/g, 'Ae').replace(/Ö/g, 'Oe').replace(/Ü/g, 'Ue').replace(/ß/g, 'ss');
+const sp = s => String(s).replace(/[„“"!?.,;:…]/g, '').replace(/\s+/g, ' ').trim();
+const cleanDe = s => s.replace(/^\(sich\)\s*/, '').replace(/\s*\([^)]*\)/g, '').replace(/·/g, '').replace(/[!?.]+$/, '').trim();
+function strictEq(v, t) { let a = sp(v), b = sp(t); if (!S.strictUml) { a = fold(a); b = fold(b) } if (!S.strictCase) { a = a.toLowerCase(); b = b.toLowerCase() } return a === b }
 function clozeOf(w) {
   if (!w.ex || !['n', 'v', 'adj', 'adv', 'prep', 'q', 'pron', 'conj', 'num'].includes(w.pos)) return null;
   const forms = new Set([w.lemma.toLowerCase()]);
-  if (w.pos === 'n' && w.forms && !/^(Sg|Pl)\.$/.test(w.forms)) forms.add(w.forms.toLowerCase());
+  if (w.pos === 'n' && w.forms && !/^(Sg|Pl)\./.test(w.forms)) forms.add(w.forms.toLowerCase());
   if (w.conj) { w.conj.table.forEach(r => forms.add(r[1].split(' ')[0].toLowerCase())); if (w.conj.perf) forms.add(w.conj.perf.split(' ').pop().toLowerCase()) }
   const toks = w.ex.match(/[A-Za-zÄÖÜäöüß-]+/g) || [];
   const core = w.lemma.toLowerCase();
@@ -175,89 +194,239 @@ function clozeOf(w) {
   if (!hit) return null;
   return { ans: hit, text: w.ex.replace(new RegExp('(^|[^A-Za-zÄÖÜäöüß])' + hit.replace(/[-]/g, '\\-') + '(?![A-Za-zÄÖÜäöüß])'), '$1_____') };
 }
-function startDrill(mode, n) {
-  let pool = filtered();
-  if (mode === 'art') pool = pool.filter(w => /^(der|die|das)$/.test(w.g) && w.forms !== 'Pl.');
-  if (mode === 'cloze') pool = pool.filter(w => clozeOf(w));
-  if (mode === 'type') pool = pool.filter(w => w.de.length < 40 && !/…/.test(w.de));
-  if (pool.length < (mode === 'listen' ? 4 : 1)) { toast('ဒီ filter မှာ ဒီလေ့ကျင့်ခန်းအတွက် စကားလုံး မလုံလောက်ပါ'); return }
+// what must be typed for word w in spelling mode m → {main, alts[], art?, body?, say}
+function spellTarget(w, m) {
+  if (m === 'spl') { if (w.pos !== 'n' || !w.forms || /^(Sg|Pl)\./.test(w.forms) || /\s|\//.test(w.forms)) return null; return { main: w.forms, alts: ['die ' + w.forms], say: 'die ' + w.forms } }
+  if (m === 'spf') {
+    const x = w.pos === 'v' && (w.forms || '').match(/\b((?:hat|ist|hat\/ist)\s+[^,()]+?)\s*(?:\(|,|$)/); if (!x) return null;
+    let t = x[1].trim(); const alts = [];
+    if (t.startsWith('hat/ist')) { const pp = t.slice(8); t = 'hat ' + pp; alts.push('ist ' + pp) }
+    if (/^\(sich\)/.test(w.de)) alts.push(t.replace(/^(hat|ist) /, '$1 sich '));
+    return { main: t, alts, say: t };
+  }
+  if (m === 'sc') { const cz = clozeOf(w); return cz ? { main: cz.ans, alts: [], cz, say: w.ex } : null }
+  if (/…|\.\.\./.test(w.de)) return null;
+  const s = cleanDe(w.de);
+  const g = s.match(/^(der\/die|der|die|das)\s+(.+)$/);
+  if (g) {
+    const body = g[2]; if (body.includes('/')) return null;
+    const arts = g[1].split('/');
+    const alts = arts.slice(1).map(a => a + ' ' + body); if (!S.askArt) alts.push(body);
+    return { main: arts[0] + ' ' + body, alts, art: arts, body, say: w.de };
+  }
+  if (s.includes('/') || s.length > 34) return null;
+  const alts = [];
+  if (/^\(sich\)/.test(w.de)) alts.push('sich ' + s);
+  if (s.endsWith('-')) alts.push(s.slice(0, -1));
+  return { main: s, alts, say: s.replace(/-$/, '') };
+}
+function diagnose(v, T) {
+  const out = []; let a = sp(v), b = sp(T.main);
+  if (T.art) {
+    const parts = a.split(' '), ta = parts[0].toLowerCase();
+    if (['der', 'die', 'das'].includes(ta)) { if (!T.art.includes(ta)) out.push('art'); a = parts.slice(1).join(' ') } else if (S.askArt) out.push('noart');
+    b = T.body;
+  }
+  if (a === b) return out;
+  const al = a.toLowerCase(), bl = b.toLowerCase();
+  const deU = s => s.replace(/ä/g, 'a').replace(/ö/g, 'o').replace(/ü/g, 'u').replace(/ß/g, 'ss');
+  if (al === bl) out.push('case');
+  else if (fold(al) === fold(bl) || deU(al) === deU(fold(bl).replace(/ae/g, 'a').replace(/oe/g, 'o').replace(/ue/g, 'u')) || deU(al) === deU(bl)) out.push('uml');
+  else if (al.replace(/ie|ei/g, x => x === 'ie' ? 'ei' : 'ie') === bl) out.push('ieei');
+  else if (al.replace(/([a-zäöüß])\1/g, '$1') === bl.replace(/([a-zäöüß])\1/g, '$1')) out.push('double');
+  else out.push('other');
+  if (out.includes('other') && a[0] && b[0] && a[0] !== b[0] && a[0].toLowerCase() === b[0].toLowerCase()) out.push('case');
+  return out;
+}
+// character diff (LCS, case-insensitive match; case differences marked)
+function charDiff(typed, target) {
+  const n = typed.length, m = target.length, dp = Array.from({ length: n + 1 }, () => new Int16Array(m + 1));
+  const eq = (x, y) => x.toLowerCase() === y.toLowerCase();
+  for (let i = n - 1; i >= 0; i--) for (let j = m - 1; j >= 0; j--) dp[i][j] = eq(typed[i], target[j]) ? 1 + dp[i + 1][j + 1] : Math.max(dp[i + 1][j], dp[i][j + 1]);
+  const out = []; let i = 0, j = 0;
+  while (i < n && j < m) {
+    if (eq(typed[i], target[j])) { out.push([typed[i] === target[j] ? 'eq' : 'case', target[j]]); i++; j++ }
+    else if (dp[i + 1][j] >= dp[i][j + 1]) out.push(['del', typed[i++]]);
+    else out.push(['ins', target[j++]]);
+  }
+  while (i < n) out.push(['del', typed[i++]]); while (j < m) out.push(['ins', target[j++]]);
+  return out.map(([t, c]) => `<span class="d-${t}">${c === ' ' ? '&nbsp;' : esc(c)}</span>`).join('');
+}
+function maskHint(t, lvl) {
+  if (lvl <= 0) return '';
+  return [...t].map((c, i) => (c === ' ' || c === '-' || i === 0 || (lvl >= 2 && (i % 2 === 0 || 'äöüßÄÖÜ'.includes(c))) || (lvl >= 3 && i === t.length - 1)) ? c : '_').join(' ') + `   (${t.replace(/\s/g, '').length})`;
+}
+const SPI = [0, 1, 3, 7, 14, 30];
+function srsSpell(id, ok, hinted) {
+  const p = pr(id), b = p.sb ?? -1;
+  if (ok) p.sb = hinted ? Math.max(0, b) : b < 0 ? 2 : Math.min(5, b + 1);
+  else { p.sb = 0; p.se = (p.se || 0) + 1 }
+  p.sd = Date.now() + (ok ? SPI[p.sb] * DAY : 10 * 60 * 1000);
+  logRev();
+}
+function poolFor(mode) {
+  const a = filtered();
+  if (mode === 'art') return a.filter(w => /^(der|die|das)$/.test(w.g) && w.forms !== 'Pl.');
+  if (isSpell(mode)) return a.filter(w => spellTarget(w, mode));
+  return a;
+}
+function startDrill(mode, n, ids) {
+  let pool = ids ? ids.map(i => BYID[i]).filter(Boolean) : poolFor(mode);
+  if (ids && isSpell(mode)) pool = pool.filter(w => spellTarget(w, mode));
+  if (pool.length < (mode === 'listen' ? 4 : 1)) { toast('ဒီ filter မှာ ဒီလေ့ကျင့်ခန်းအတွက် စကားလုံး မလုံလောက်ပါ'); return false }
   const now = Date.now();
-  const pri = w => (isWeak(w.id) ? 0 : status(w.id) === 'learn' && P[w.id]?.d <= now ? 1 : status(w.id) === 'new' ? 2 : status(w.id) === 'learn' ? 3 : 4) + Math.random() * 1.5;
-  pool.sort((a, b) => pri(a) - pri(b));
-  ui.drill = { mode, items: pool.slice(0, n).map(w => w.id), i: 0, ok: 0, wrong: [], ans: null, all: filtered({ ignoreStatus: true }) };
-  renderDrill();
+  const pri = w => {
+    const p = P[w.id] || {};
+    if (isSpell(mode)) return (spDue(w.id) ? 0 : spWeak(w.id) ? 1 : spBox(w.id) < 0 ? 2 + (status(w.id) === 'new' ? 0.5 : 0) : 3.5) + Math.random() * 1.2;
+    if (mode === 'art') return (artWeak(w.id) ? 0 : p.ae == null ? 1 : 2.5) + Math.random() * 1.5;
+    return (isWeak(w.id) ? 0 : status(w.id) === 'learn' && p.d <= now ? 1 : status(w.id) === 'new' ? 2 : status(w.id) === 'learn' ? 3 : 4) + Math.random() * 1.5;
+  };
+  if (!ids) pool.sort((a, b) => pri(a) - pri(b));
+  ui.drill = { mode, items: pool.slice(0, n).map(w => w.id), i: 0, ok: 0, wrong: [], ans: null, hint: 0, failed: false, errs: {}, all: filtered({ ignoreStatus: true }) };
+  if (ui.drill.all.length < 4) ui.drill.all = W;
+  renderDrill(); return true;
+}
+function toggles() {
+  const t = (id, on, l) => `<label class="tg"><input type="checkbox" id="${id}" ${on ? 'checked' : ''}> ${l}</label>`;
+  return `<div class="tgs">${t('oCase', S.strictCase, 'Groß/klein strict')}${t('oUml', S.strictUml, 'ä ö ü ß strict')}${t('oArt', S.askArt, 'Nomen + article')}${t('oRetry', S.retry, 'မှားရင် ပြန်ရေး')}</div>`;
 }
 function renderDrillHome() {
-  const n = filtered().length;
-  $('#view').innerHTML = `<p class="meta">ရွေးထားတဲ့ chapter/filter ထဲက စကားလုံး ${n} လုံးနဲ့ လေ့ကျင့်ပါမယ်။ Weak နဲ့ due ဖြစ်နေတာတွေကို ဦးစားပေးပါတယ်။</p>
-  <div class="modes">${Object.entries(DRILLS).map(([k, [t, d]]) => `<div class="mode"><b>${t}</b><span class="hint my">${d}</span><span style="display:flex;gap:6px;margin-top:6px"><button class="chip" data-drill="${k}" data-n="10">10 ခု</button><button class="chip" data-drill="${k}" data-n="20">20 ခု</button></span></div>`).join('')}</div>`;
+  const a = filtered(), ids = a.map(w => w.id);
+  const due = dueIds().filter(id => BYID[id] && ids.includes(id)).length, sd = ids.filter(spDue).length, sw = ids.filter(spWeak).length, sure = ids.filter(spSure).length;
+  const card = k => { const [t, d] = DRILLS[k], n = poolFor(k).length; return `<div class="mode"><b>${t}</b><span class="hint my">${d}</span><span class="hint">${n} words${isSpell(k) ? ' · ✍ due ' + poolFor(k).filter(w => spDue(w.id)).length : ''}</span><span style="display:flex;gap:6px;margin-top:6px"><button class="chip" data-drill="${k}" data-n="10" ${n ? '' : 'disabled'}>10 ခု</button><button class="chip" data-drill="${k}" data-n="20" ${n ? '' : 'disabled'}>20 ခု</button></span></div>` };
+  $('#view').innerHTML = `<div class="today">
+    <div class="kpi"><b>${sd}</b><span class="hint">✍ ဒီနေ့ ပြန်ရေးရန်</span></div>
+    <div class="kpi"><b>${sw}</b><span class="hint">✍ မှားဖူးတဲ့ စကားလုံး</span></div>
+    <div class="kpi"><b>${sure}<small>/${a.length}</small></b><span class="hint">✍ ရေးတတ်ပြီ (Box 3+)</span></div>
+    <div class="kpi"><b>${due}</b><span class="hint">↺ Karten due</span></div>
+    <button class="btn pri go" data-drill="sm" data-n="20">✍ ဒီနေ့ Schreiben စမယ် →</button></div>
+  <p class="meta">ရွေးထားတဲ့ chapter/filter: ${a.length} words · due → မှားဖူး → မရေးရသေး အစဉ်လိုက် ဦးစားပေးပါတယ်။</p>
+  <h3 class="sect">✍ Schreiben · စာလုံးပေါင်း</h3>${toggles()}
+  <div class="modes">${['sm', 'sd', 'sc', 'spl', 'spf'].map(card).join('')}</div>
+  <h3 class="sect">👁 Erkennen · မှတ်မိမှု</h3>
+  <div class="modes">${['listen', 'art'].map(card).join('')}</div>`;
+}
+function drillTop(D) {
+  return `<div class="bar2"><span class="meta">${DRILLS[D.mode][0]} · ${Math.min(D.i + 1, D.items.length)}/${D.items.length} · ✓ ${D.ok}</span><button class="chip" id="dhome">✕ ရပ်မယ်</button></div><div class="prog wide"><i style="width:${D.i / D.items.length * 100}%"></i></div>`;
 }
 function renderDrill() {
   const D = ui.drill; if (!D) return renderDrillHome();
   if (D.i >= D.items.length) {
-    $('#view').innerHTML = `<div class="drill"><div class="qbox"><div class="big">${D.ok} / ${D.items.length}</div><div class="hint">${DRILLS[D.mode][0]}</div>
-    ${D.wrong.length ? `<div style="text-align:left"><b>ပြန်လေ့လာရန်:</b>${D.wrong.map((id, i) => `<div><button class="chip" data-wopen="${i}" style="margin:3px 0">${esc(BYID[id].de)}</button> <span class="my hint">${esc(BYID[id].my)}</span></div>`).join('')}</div>` : '<div class="verdict ok">အကုန်မှန်ပါတယ် 🎉</div>'}
-    </div><div class="rate"><button class="g" data-drill="${D.mode}" data-n="${D.items.length}">ထပ်လုပ်မယ်</button><button class="a" id="dhome">← Modes</button></div></div>`;
+    const et = Object.entries(D.errs).filter(e => e[1] > 0).sort((a, b) => b[1] - a[1]);
+    $('#view').innerHTML = `<div class="drill"><div class="qbox"><div class="big">${D.ok} / ${D.items.length}</div><div class="hint">${DRILLS[D.mode][0]}${isSpell(D.mode) ? ' · ပထမအကြိမ်နဲ့ မှန်တာ' : ''}</div>
+    ${et.length ? `<div class="echips">${et.map(([k, n]) => `<span class="echip">${ERRN[k]} ×${n}</span>`).join('')}</div>` : ''}
+    ${D.wrong.length ? `<div style="text-align:left"><b>ပြန်လေ့လာရန်:</b>${D.wrong.map((id, i) => { const T = isSpell(D.mode) ? spellTarget(BYID[id], D.mode) : null; return `<div><button class="chip" data-wopen="${i}" style="margin:3px 0">${esc(T ? T.main : BYID[id].de)}</button> <span class="my hint">${esc(BYID[id].my)}</span></div>` }).join('')}</div>` : '<div class="verdict ok">အကုန်မှန်ပါတယ် 🎉</div>'}
+    </div><div class="rate">${D.wrong.length ? `<button class="a" id="dwrong">မှားတာတွေ ပြန်ရေးမယ် (${D.wrong.length})</button>` : ''}<button class="g" data-drill="${D.mode}" data-n="${D.items.length}">နောက်တစ်စု</button><button class="e" id="dhome">← Modes</button></div></div>`;
     return;
   }
-  const w = BYID[D.items[D.i]], top = `<div class="bar2"><span class="meta">${DRILLS[D.mode][0]} · ${D.i + 1}/${D.items.length} · ✓ ${D.ok}</span><button class="chip" id="dhome">✕ ရပ်မယ်</button></div>`;
+  if (isSpell(D.mode)) return renderSpell();
+  const w = BYID[D.items[D.i]];
   let body = '';
   const fb = D.ans ? `<div class="verdict ${D.ans.ok ? 'ok' : 'no'}">${D.ans.ok ? 'Richtig! ✓' : 'Falsch ✗'}</div>
     <div class="dword ${gcls(w)}" style="font-size:26px">${head(w)} <button class="ib" data-say="${esc(w.de)}" aria-label="Listen">🔊</button></div>
-    <div class="my">${esc(w.my)} <span class="pl">· ${esc(w.en)}</span></div>${D.ans.note ? `<div class="hint my">${esc(D.ans.note)}</div>` : ''}` : '';
-  if (D.mode === 'type' || D.mode === 'cloze') {
-    const cz = D.mode === 'cloze' ? clozeOf(w) : null;
-    body = `<div class="qbox">${cz ? `<div style="font-size:20px">${esc(cz.text)}</div><div class="hint">${esc(w.exen || '')}</div><div class="my hint">${esc(w.my)} · ${esc(w.en)}</div>`
-      : `<div class="my" style="font-size:22px">${esc(w.my)}</div><div class="hint">${esc(w.en)} · ${POSN[w.pos] || ''}${w.pos === 'n' ? ' · article ထည့်ရေးပါ' : ''}</div>`}
-      ${fb}</div>
-      ${D.ans ? `<div class="rate">${!D.ans.ok ? '<button class="g" id="override">ကျွန်တော့်အဖြေလည်း မှန်တယ်</button>' : ''}<button class="e" id="dnext">Weiter → (Enter)</button></div>`
-      : `<form class="ans" id="aform"><input id="ain" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="${cz ? 'ပျောက်နေတဲ့ စကားလုံး…' : 'Deutsch…'}" aria-label="Antwort"><button class="btn pri">Check</button></form>
-      <div class="uml">${['ä', 'ö', 'ü', 'ß', 'Ä', 'Ö', 'Ü'].map(c => `<button data-ch2="${c}" type="button">${c}</button>`).join('')}</div><button class="chip" id="skip" style="justify-self:center">မသိဘူး — အဖြေပြပါ</button>`}`;
-  } else if (D.mode === 'listen') {
+    <div class="my">${esc(w.my)} <span class="pl">· ${esc(w.en)}</span></div>` : '';
+  if (D.mode === 'listen') {
     if (!D.opts) { const others = D.all.filter(x => x.id !== w.id && x.my !== w.my); const same = others.filter(x => x.pos === w.pos); const src = same.length >= 3 ? same : others; const pick = []; while (pick.length < 3 && src.length) { const c = src.splice(Math.floor(Math.random() * src.length), 1)[0]; if (!pick.find(p => p.my === c.my)) pick.push(c) } D.opts = [...pick, w].sort(() => Math.random() - .5).map(x => x.id) }
-    body = `<div class="qbox"><button class="btn pri" data-say="${esc(w.de)}" style="justify-self:center;font-size:20px">🔊 ထပ်နားထောင်</button><button class="chip" data-slow="${esc(w.de)}" style="justify-self:center">🐢 Slow</button>${D.ans ? fb : '<div class="hint">ကြားရတဲ့ စကားလုံးရဲ့ အဓိပ္ပာယ် ရွေးပါ</div>'}</div>
-      <div class="opts">${D.opts.map(id => `<button data-opt="${id}" class="my ${D.ans ? (id === w.id ? 'ok' : id === D.ans.pick ? 'no' : '') : ''}" ${D.ans ? 'disabled' : ''}>${esc(BYID[id].my)} <span class="pl">· ${esc(BYID[id].en)}</span></button>`).join('')}</div>
-      ${D.ans ? '<div class="rate"><button class="e" id="dnext">Weiter →</button></div>' : ''}`;
+    body = `<div class="qbox"><button class="btn pri" data-say="${esc(w.de)}" style="justify-self:center;font-size:20px">🔊 ထပ်နားထောင်</button><button class="chip" data-slow="${esc(w.de)}" style="justify-self:center">🐢 Slow</button>${D.ans ? fb : '<div class="hint">ကြားရတဲ့ စကားလုံးရဲ့ အဓိပ္ပာယ် ရွေးပါ · 1–4</div>'}</div>
+      <div class="opts">${D.opts.map((id, k) => `<button data-opt="${id}" class="my ${D.ans ? (id === w.id ? 'ok' : id === D.ans.pick ? 'no' : '') : ''}" ${D.ans ? 'disabled' : ''}><span class="pl">${k + 1}</span> ${esc(BYID[id].my)} <span class="pl">· ${esc(BYID[id].en)}</span></button>`).join('')}</div>
+      ${D.ans ? '<div class="rate"><button class="e" id="dnext">Weiter → (Enter)</button></div>' : ''}`;
     if (!D.ans && !D.spoken) { D.spoken = 1; setTimeout(() => TTS.say(w.de), 200) }
   } else {
-    body = `<div class="qbox"><div class="big">${D.ans ? `<span class="${w.g}-t">${w.g}</span>` : '___'} ${esc(w.lemma)}</div><div class="my">${esc(w.my)}</div>${D.ans ? `<div class="verdict ${D.ans.ok ? 'ok' : 'no'}">${D.ans.ok ? 'Richtig! ✓' : 'Falsch ✗'}</div><div class="hint my">${esc((w.gr || []).find(g => g.startsWith('Gender')) || '')}</div>` : ''}</div>
+    body = `<div class="qbox"><div class="big">${D.ans ? `<span class="${w.g}-t">${w.g}</span>` : '___'} ${esc(w.lemma)}</div><div class="my">${esc(w.my)}</div>${D.ans ? `<div class="verdict ${D.ans.ok ? 'ok' : 'no'}">${D.ans.ok ? 'Richtig! ✓' : 'Falsch ✗'}</div><div class="hint my">${esc((w.gr || []).find(g => g.startsWith('Gender')) || '')}</div>` : '<div class="hint">1 = der · 2 = die · 3 = das</div>'}</div>
       <div class="opts art">${['der', 'die', 'das'].map(x => `<button class="${x}-t ${D.ans ? (x === w.g ? 'ok' : x === D.ans.pick ? 'no' : '') : ''}" data-art="${x}" ${D.ans ? 'disabled' : ''}>${x}</button>`).join('')}</div>
-      ${D.ans ? '<div class="rate"><button class="e" id="dnext">Weiter →</button></div>' : ''}`;
+      ${D.ans ? '<div class="rate"><button class="e" id="dnext">Weiter → (Enter)</button></div>' : ''}`;
   }
-  $('#view').innerHTML = top + `<div class="drill">${body}</div>`;
+  $('#view').innerHTML = drillTop(D) + `<div class="drill">${body}</div>`;
+}
+function renderSpell() {
+  const D = ui.drill, w = BYID[D.items[D.i]], T = spellTarget(w, D.mode), g = gcls(w);
+  let q = '';
+  if (D.mode === 'sm') q = `<div class="my" style="font-size:24px">${esc(w.my)}</div><div class="hint">${esc(w.en)} · ${POSN[w.pos] || ''}${T.art && S.askArt ? ' · <b>der/die/das</b> + Nomen' : ''}</div>`;
+  else if (D.mode === 'sd') q = `<div style="display:flex;gap:8px;justify-content:center"><button class="btn pri" data-say="${esc(T.say)}" style="font-size:20px">🔊 နားထောင်</button><button class="btn" data-slow="${esc(T.say)}">🐢</button></div>${D.hint || D.ans ? `<div class="my">${esc(w.my)} <span class="pl">· ${esc(w.en)}</span></div>` : '<div class="hint">Ctrl+Space = ထပ်နားထောင် · Hint = အဓိပ္ပာယ်</div>'}`;
+  else if (D.mode === 'sc') q = `<div style="font-size:21px;line-height:1.5">${esc(T.cz.text)}</div><div class="hint">${esc(w.exen || '')}</div><div class="my hint">${esc(w.my)} · ${esc(w.en)}</div>`;
+  else if (D.mode === 'spl') q = `<div class="big ${g ? g + '-t' : ''}" style="font-size:30px">${esc(cleanDe(w.de))}</div><div class="big" style="font-size:24px"><span class="die-t">die</span> _____ ?</div><div class="my hint">${esc(w.my)} · ${esc(w.en)}</div>`;
+  else q = `<div class="big" style="font-size:30px">${esc(cleanDe(w.de))} → <span class="pl">ich habe / bin …</span></div><div class="my hint">${esc(w.my)} · ${esc(w.en)}</div><div class="hint">hat / ist + Partizip II</div>`;
+  const hint = D.hint && !D.ans?.ok ? `<div class="prompt-hint">${esc(maskHint(T.main, D.hint))}</div>` : '';
+  let fb = '';
+  if (D.ans) {
+    const A = D.ans;
+    fb = `<div class="verdict ${A.ok ? 'ok' : 'no'}">${A.ok ? (A.retry ? 'ဒီတစ်ခါ မှန်ပြီ ✓ — လက်က မှတ်သွားပြီ' : 'Richtig! ✓') : A.reveal ? 'အဖြေ' : 'Falsch ✗'}</div>
+      ${!A.ok && A.v ? `<div class="diff" aria-label="your answer compared to the correct one">${charDiff(sp(A.v), T.main)}</div><div class="hint">🟢 မှန် · <s>အနီ</s> = ပို/မှား · <u>ဝါ</u> = ကျန်ခဲ့ · ခရမ်း = case</div>` : ''}
+      ${A.diags?.length ? `<div class="echips">${A.diags.map(k => `<span class="echip">${ERRN[k]}</span>`).join('')}</div>` : ''}
+      <div class="dword ${g}" style="font-size:26px">${D.mode === 'sm' || D.mode === 'sd' ? head(w) : esc(T.main)} <button class="ib" data-say="${esc(T.say)}" aria-label="Listen">🔊</button></div>
+      <div class="hint">${D.mode === 'sm' || D.mode === 'sd' ? (w.forms ? esc(w.pos === 'n' ? plural(w) : w.forms) + ' · ' : '') : esc(w.de) + ' · '}<span class="my">${esc(w.my)}</span></div>`;
+  }
+  const waiting = !D.ans || (!D.ans.ok && D.failed && S.retry && !D.ans.skip);
+  $('#view').innerHTML = drillTop(D) + `<div class="drill"><div class="qbox">${q}${hint}${fb}</div>
+    ${waiting ? `<form class="ans" id="aform"><input id="ain" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="${D.ans ? 'အမှန်ကို ပြန်ရေးပါ…' : D.mode === 'spl' ? 'die …' : D.mode === 'spf' ? 'hat … / ist …' : 'Deutsch…'}" aria-label="Antwort"><button class="btn pri">${D.ans ? 'Retry' : 'Check'}</button></form>
+      <div class="uml">${['ä', 'ö', 'ü', 'ß', 'Ä', 'Ö', 'Ü'].map(c => `<button data-ch2="${c}" type="button">${c}</button>`).join('')}</div>
+      <div class="rate small">${D.ans
+        ? `${D.ans.v ? '<button class="g" id="override">ကျွန်တော့်အဖြေ မှန်တယ်</button>' : ''}<button class="e" id="dskipnext">ကျော်မယ် →</button>`
+        : `<button class="g" id="hint">💡 Hint${D.hint ? ' ' + D.hint + '/3' : ''}</button><button class="a" id="skip">မသိဘူး — အဖြေပြ</button>`}</div>`
+    : `<div class="rate">${D.ans && !D.ans.ok && D.ans.v ? '<button class="g" id="override">ကျွန်တော့်အဖြေ မှန်တယ်</button>' : ''}<button class="e" id="dnext">Weiter → (Enter)</button></div>`}
+    ${D.ans && w.ex && D.mode !== 'sc' ? `<div class="ex"><span>${esc(w.ex)}${w.exen ? `<br><span class="pl">${esc(w.exen)}</span>` : ''}</span><button class="ib" data-say="${esc(w.ex)}" aria-label="Beispiel">🔊</button></div>` : ''}</div>`;
   const inp = $('#ain'); if (inp) inp.focus({ preventScroll: true });
+  if (D.mode === 'sd' && !D.ans && !D.spoken) { D.spoken = 1; setTimeout(() => TTS.say(T.say), 250) }
+}
+function checkSpell(v) {
+  const D = ui.drill, id = D.items[D.i], w = BYID[id], T = spellTarget(w, D.mode);
+  const ok = [T.main, ...T.alts].some(t => strictEq(v, t));
+  if (ok) {
+    if (!D.failed) { srsSpell(id, true, D.hint > 0); if (!D.hint) D.ok++; else D.wrong.push(id) }
+    D.ans = { ok: true, retry: D.failed };
+  } else {
+    const diags = diagnose(v, T);
+    if (!D.failed) {
+      D.prev = JSON.stringify(P[id] || null);
+      srsSpell(id, false); D.failed = true; D.wrong.push(id);
+      diags.forEach(k => { ERR[k] = (ERR[k] || 0) + 1; D.errs[k] = (D.errs[k] || 0) + 1 }); D.lastDiags = diags;
+    }
+    D.ans = { ok: false, v, diags };
+  }
+  save(); renderDue(); renderSpell();
+  TTS.say(T.say);
+}
+function overrideSpell() {
+  const D = ui.drill, id = D.items[D.i];
+  if (D.failed) {
+    const pv = JSON.parse(D.prev || 'null'); if (pv) P[id] = pv; else delete P[id];
+    (D.lastDiags || []).forEach(k => { if (ERR[k]) ERR[k]--; if (D.errs[k]) D.errs[k]-- });
+    D.wrong = D.wrong.filter(x => x !== id); srsSpell(id, true, false); D.ok++;
+  }
+  D.failed = false; D.ans = { ok: true, retry: false }; save(); renderDue(); renderSpell();
+}
+function revealSpell() {
+  const D = ui.drill, id = D.items[D.i], T = spellTarget(BYID[id], D.mode);
+  if (!D.failed) { D.prev = JSON.stringify(P[id] || null); srsSpell(id, false); D.failed = true; D.wrong.push(id); D.lastDiags = [] }
+  D.ans = { ok: false, reveal: true }; save(); renderDue(); renderSpell(); TTS.say(T.say);
 }
 function answer(ok, extra = {}) {
   const D = ui.drill, id = D.items[D.i];
   D.ans = Object.assign({ ok }, extra);
   if (ok) D.ok++; else D.wrong.push(id);
-  srs(id, ok ? 1 : 0); save(); renderDue(); renderDrill();
+  if (D.mode === 'art') { const p = pr(id); if (ok) p.aok = (p.aok || 0) + 1; else { p.ae = (p.ae || 0) + 1; p.aok = 0 } logRev() }
+  else srs(id, ok ? 1 : 0);
+  save(); renderDue(); renderDrill();
   if (D.mode !== 'listen') TTS.say(BYID[id].de);
 }
-function checkTyped(v) {
-  const D = ui.drill, w = BYID[D.items[D.i]];
-  if (D.mode === 'cloze') { const cz = clozeOf(w); return answer(same(v, cz.ans), { note: same(v, cz.ans) ? '' : 'အဖြေ: ' + cz.ans }) }
-  const targets = [w.de];
-  const m = w.de.match(/^(der\/die)\s+(.*)$/); if (m) targets.push('der ' + m[2], 'die ' + m[2]);
-  if (targets.some(t => same(v, t))) return answer(true);
-  if (w.g && same(v, w.lemma)) return answer(false, { note: 'Article မပါပါဘူး — Nomen ကို article နဲ့ အမြဲ မှတ်ပါ' });
-  const art = v.trim().split(/\s+/)[0].toLowerCase();
-  if (w.g && ['der', 'die', 'das'].includes(art) && same(v.trim().split(/\s+/).slice(1).join(' '), w.lemma)) return answer(false, { note: 'စကားလုံးမှန်တယ်၊ article မှားတယ် → ' + w.g });
-  answer(false, { note: 'သင့်အဖြေ: ' + v });
-}
-function nextQ() { const D = ui.drill; D.i++; D.ans = null; D.opts = null; D.spoken = 0; renderDrill() }
+function nextQ() { const D = ui.drill; D.i++; D.ans = null; D.opts = null; D.spoken = 0; D.hint = 0; D.failed = false; D.prev = null; D.lastDiags = null; renderDrill(); window.scrollTo(0, 0) }
 
 /* ---------- progress ---------- */
 function renderProg() {
   const tot = W.length, k = W.filter(w => status(w.id) === 'known').length, l = W.filter(w => status(w.id) === 'learn').length, wk = W.filter(w => isWeak(w.id)).length, st = W.filter(w => P[w.id]?.s).length;
+  const ss = W.filter(w => spSure(w.id)).length, sdue = W.filter(w => spDue(w.id)).length, sw = W.filter(w => spWeak(w.id)).length, aw = W.filter(w => artWeak(w.id)).length;
+  const errs = Object.entries(ERR).filter(e => e[1] > 0).sort((a, b) => b[1] - a[1]), emx = Math.max(1, ...errs.map(e => e[1]));
   const days = [...Array(14)].map((_, i) => { const d = new Date(Date.now() - (13 - i) * DAY).toISOString().slice(0, 10); return [d, LOG[d] || 0] });
   const mx = Math.max(1, ...days.map(d => d[1]));
   let streak = 0; for (let i = 0; ; i++) { const d = new Date(Date.now() - i * DAY).toISOString().slice(0, 10); if (LOG[d]) streak++; else if (i > 0) break; if (i > 400) break }
-  const rows = Object.keys(CH).map(c => { const ws = W.filter(w => w.ch == c), kk = ws.filter(w => status(w.id) === 'known').length, ll = ws.filter(w => status(w.id) === 'learn').length; return `<div class="chrow"><button class="chip" data-gotoch="${esc(c)}" title="${esc(CH[c])}">${c == 0 ? 'Start' : 'L' + c}</button><div class="sbar" aria-label="${kk} known, ${ll} learning of ${ws.length}"><i class="k" style="width:${kk / ws.length * 100}%"></i><i class="l" style="width:${ll / ws.length * 100}%"></i></div><span class="hint">${kk}/${ws.length}</span></div>` }).join('');
+  const rows = Object.keys(CH).map(c => { const ws = W.filter(w => w.ch == c), kk = ws.filter(w => status(w.id) === 'known').length, ll = ws.filter(w => status(w.id) === 'learn').length, sk = ws.filter(w => spSure(w.id)).length; return `<div class="chrow"><button class="chip" data-gotoch="${esc(c)}" title="${esc(CH[c])}">${c == 0 ? 'Start' : 'L' + c}</button><div class="sbar" aria-label="${kk} known, ${ll} learning of ${ws.length}"><i class="k" style="width:${kk / ws.length * 100}%"></i><i class="l" style="width:${ll / ws.length * 100}%"></i></div><span class="hint">${kk}/${ws.length} · ✍${sk}</span></div>` }).join('');
   $('#view').innerHTML = `<div class="kpis"><div class="kpi"><b>${k}</b><span class="hint">Known / ${tot}</span></div><div class="kpi"><b>${l}</b><span class="hint">Learning</span></div><div class="kpi"><b>${dueIds().length}</b><span class="hint">ဒီနေ့ due</span></div><div class="kpi"><b>${wk}</b><span class="hint">Weak</span></div><div class="kpi"><b>${streak}</b><span class="hint">ရက်ဆက် streak</span></div><div class="kpi"><b>${st}</b><span class="hint">★ Starred</span></div></div>
+  <h3 class="sect">✍ Schreiben</h3>
+  <div class="kpis"><div class="kpi"><b>${ss}</b><span class="hint">ရေးတတ်ပြီ (Box 3+) / ${tot}</span></div><div class="kpi"><b>${sdue}</b><span class="hint">ဒီနေ့ ပြန်ရေးရန်</span></div><div class="kpi"><b>${sw}</b><span class="hint">မှားဖူး · မခိုင်သေး</span></div><div class="kpi"><b>${aw}</b><span class="hint">Artikel weak</span></div></div>
+  ${errs.length ? `<h3 style="margin:8px 0 6px">ကိုယ့်အမှား ပုံစံ <span class="hint">(spelling mistake types — အများဆုံးကို အရင်ပြင်)</span></h3><div class="ferr">${errs.map(([t, n]) => `<div class="frow"><span>${ERRN[t] || t}</span><div class="sbar"><i class="d" style="width:${n / emx * 100}%"></i></div><span class="hint">${n}</span></div>`).join('')}</div>` : '<p class="hint">Schreiben drills လုပ်ရင် ကိုယ့်အမှားပုံစံ (article, Groß/klein, Umlaut, ie/ei, Doppelkonsonant) ဒီမှာ ပေါ်လာပါမယ်။</p>'}
   <h3 style="margin:8px 0">လွန်ခဲ့သော ၁၄ ရက် reviews</h3><div class="days">${days.map(d => `<div style="height:${d[1] / mx * 100}%" title="${d[0]}: ${d[1]}"></div>`).join('')}</div><div class="dl">${days.map((d, i) => `<span>${i % 2 ? '' : d[0].slice(8)}</span>`).join('')}</div>
-  <h3 style="margin:18px 0 6px">Chapter အလိုက် <span class="hint">(<span class="das-t">■</span> known · <span class="der-t">■</span> learning)</span></h3>${rows}
-  <div class="rate" style="margin-top:16px"><button class="g" data-quick="weak">Weak words ပြန်လေ့ကျင့်</button><button class="e" data-quick="due">Due cards (${dueIds().length})</button></div>`;
+  <h3 style="margin:18px 0 6px">Chapter အလိုက် <span class="hint">(<span class="das-t">■</span> known · <span class="der-t">■</span> learning · ✍ = ရေးတတ်ပြီ)</span></h3>${rows}
+  <div class="rate" style="margin-top:16px"><button class="a" data-quick="spweak">✍ မှားဖူးတာ ပြန်ရေး (${sw})</button><button class="g" data-quick="weak">Weak words (${wk})</button><button class="e" data-quick="due">Due cards (${dueIds().length})</button></div>`;
 }
 
 /* ---------- settings ---------- */
@@ -267,6 +436,8 @@ function renderSet() {
    <div class="field"><b>Voice · အသံ</b><select id="sVoice">${TTS.list.length ? TTS.list.map(v => `<option value="${esc(v.name)}" ${TTS.v && v.name === TTS.v.name ? 'selected' : ''}>${esc(v.name)} (${esc(v.lang)})</option>`).join('') : '<option>Default (de-DE)</option>'}</select>
      <span class="hint my">German voice မရှိရင် — iPhone: Settings → Accessibility → Spoken Content → Voices → German (Anna)။ Android: Google TTS → German ထည့်ပါ။</span></div>
    <div class="field"><b>Speech rate · အမြန်နှုန်း: <span id="rv">${(+S.rate).toFixed(2)}</span></b><input id="sRate" type="range" min="0.5" max="1.2" step="0.05" value="${S.rate}"><button class="chip" data-say="Guten Tag! Ich lerne Deutsch." style="justify-self:start">🔊 Test</button></div>
+   <div class="field"><b>Theme · အရောင်</b><span class="seg" role="group" aria-label="Theme">${[['system', 'Auto'], ['light', '☀ Light'], ['dark', '☾ Dark']].map(([v, n]) => `<button data-theme="${v}" aria-pressed="${S.theme === v}">${n}</button>`).join('')}</span></div>
+   <div class="field"><b>✍ Schreiben</b>${toggles()}<span class="hint my">Goethe A1 Schreiben အတွက် strict ကို ဖွင့်ထားဖို့ အကြံပြုပါတယ် — ae/oe/ue, စာလုံးသေး Nomen တွေကို အမှားလို့ စစ်ပါတယ်။</span></div>
    <div class="field"><label><input type="checkbox" id="sAuto" ${S.auto ? 'checked' : ''}> Auto-play — ကတ်/detail ဖွင့်တာနဲ့ အသံထွက်</label><label><input type="checkbox" id="sIpa" ${S.ipa ? 'checked' : ''}> IPA ပြမယ်</label></div>
    <div class="field"><b>Backup · Progress သိမ်းရန်</b><span class="hint my">Progress က ဒီ browser ထဲမှာပဲ ရှိပါတယ်။ ဖုန်းပြောင်းရင် (ဒါမှမဟုတ် artifact ↔ GitHub Pages) backup ကူးပါ။</span>
      <span style="display:flex;gap:6px;flex-wrap:wrap"><button class="chip" id="bCopy">📋 Copy backup</button><button class="chip" id="bDown">⬇ Download</button><label class="chip" style="display:inline-grid;place-items:center">📂 File ဖွင့်<input type="file" id="bFile" accept=".json,application/json" hidden></label></span>
@@ -274,12 +445,12 @@ function renderSet() {
    <div class="field"><b>Reset</b><span class="hint">Progress, stars, notes အားလုံး ဖျက်မယ်။ ပြန်ယူလို့ မရပါ။</span><button class="chip" id="bReset" style="justify-self:start;color:var(--die)">${ui.resetArm ? 'သေချာလား? ထပ်နှိပ်ပါ' : 'Reset all progress'}</button></div>
    <div class="hint">Miteinander A1.1 + A1.2 (L1–16) Lernwortschatz + Ergänzung · ${W.length} words · Data/IPA/frequency: wordfreq, espeak-ng · Source: <a href="https://github.com/robinmarks45-eng/miteinander-a1">GitHub</a></div></div>`;
 }
-const backup = () => JSON.stringify({ app: 'miteinander-a1', v: 2, date: new Date().toISOString(), P, LOG, S });
-function restore(txt) { try { const d = JSON.parse(txt); if (!d.P) throw 0; P = d.P; LOG = d.LOG || {}; Object.assign(S, d.S || {}); save(); applyS(); toast('Restore ပြီးပါပြီ ✓'); render() } catch (e) { toast('Backup ဖိုင် မမှန်ပါ') } }
+const backup = () => JSON.stringify({ app: 'miteinander-a1', v: 3, date: new Date().toISOString(), P, LOG, ERR, S });
+function restore(txt) { try { const d = JSON.parse(txt); if (!d.P) throw 0; P = d.P; LOG = d.LOG || {}; ERR = d.ERR || {}; Object.assign(S, d.S || {}); save(); applyS(); toast('Restore ပြီးပါပြီ ✓'); render() } catch (e) { toast('Backup ဖိုင် မမှန်ပါ') } }
 
 /* ---------- shell ---------- */
-function applyS() { document.documentElement.style.setProperty('--fs', S.font + 'px'); TTS.load() }
-function renderDue() { const n = dueIds().length; $('#due').textContent = n ? `↺ ${n} due` : '✓ 0 due' }
+function applyS() { const r = document.documentElement; r.style.setProperty('--fs', S.font + 'px'); if (S.theme === 'system') r.removeAttribute('data-theme'); else r.dataset.theme = S.theme; TTS.load() }
+function renderDue() { const n = dueIds().length, m = W.filter(w => spDue(w.id)).length; $('#due').innerHTML = `${n ? '↺ ' + n : '✓ 0'} <span class="pl">Karten</span> · ${m ? '✍ ' + m : '✍ 0'}`; $('#due').title = `${n} cards due · ${m} spelling due — နှိပ်ပြီး Üben သွားမယ်` }
 function render() {
   document.querySelectorAll('[data-tab]').forEach(b => b.setAttribute('aria-selected', b.dataset.tab === U.tab));
   document.querySelectorAll('#rail button').forEach(b => b.setAttribute('aria-pressed', b.dataset.ch == U.ch));
@@ -312,24 +483,29 @@ document.addEventListener('click', e => {
   if (t.id === 'undo') { undo(); return }
   if (t.id === 'dir') { U.fcDir = (U.fcDir || 'de') === 'de' ? 'my' : 'de'; ui.fcFlip = false; renderFC(); return }
   if (t.id === 'reset') { const a = filtered().map(w => w.id); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]] } ui.fcQueue = a; ui.fcIdx = 0; ui.fcFlip = false; renderFC(); return }
-  if (d.drill) { startDrill(d.drill, +d.n); render(); return }
+  if (d.drill) { if (startDrill(d.drill, +d.n)) render(); return }
   if (t.id === 'dhome') { ui.drill = null; render(); return }
   if (t.id === 'dnext') { nextQ(); return }
-  if (t.id === 'skip') { answer(false, { note: 'အဖြေ: ' + (ui.drill.mode === 'cloze' ? clozeOf(BYID[ui.drill.items[ui.drill.i]]).ans : BYID[ui.drill.items[ui.drill.i]].de) }); return }
-  if (t.id === 'override') { const D = ui.drill, id = D.items[D.i]; D.wrong = D.wrong.filter(x => x !== id); D.ok++; srs(id, 1); save(); D.ans.ok = true; D.ans.note = ''; renderDrill(); return }
+  if (t.id === 'skip') { revealSpell(); return }
+  if (t.id === 'hint') { const D = ui.drill; D.hint = Math.min(3, D.hint + 1); renderSpell(); if (D.hint === 3) TTS.say(spellTarget(BYID[D.items[D.i]], D.mode).say, true); return }
+  if (t.id === 'override') { overrideSpell(); return }
+  if (t.id === 'dskipnext') { nextQ(); return }
+  if (t.id === 'dwrong') { const D = ui.drill; startDrill(D.mode, D.wrong.length, D.wrong.slice()); return }
+  if (d.spellone) { const id = +d.spellone; ui.di = -1; $('#sheet').innerHTML = ''; document.body.style.overflow = ''; U.tab = 'drill'; save(); render(); startDrill('sm', 1, [id]); render(); return }
+  if (d.theme) { S.theme = d.theme; save(); applyS(); renderSet(); return }
   if (d.ch2) { const i = $('#ain'); if (i) { const s = i.selectionStart ?? i.value.length; i.value = i.value.slice(0, s) + d.ch2 + i.value.slice(i.selectionEnd ?? s); i.focus(); i.setSelectionRange(s + 1, s + 1) } return }
   if (d.opt) { const w = BYID[ui.drill.items[ui.drill.i]]; answer(+d.opt === w.id, { pick: +d.opt }); TTS.say(w.de); return }
   if (d.art) { const w = BYID[ui.drill.items[ui.drill.i]]; answer(d.art === w.g, { pick: d.art }); return }
   if (d.wopen !== undefined) { openDetail(+d.wopen, ui.drill.wrong.slice()); return }
   if (d.gotoch !== undefined) { U.ch = d.gotoch; U.tab = 'list'; save(); reset(); return }
-  if (d.quick) { $('#st').value = d.quick === 'weak' ? 'weak' : ''; U.ch = 'all'; U.tab = d.quick === 'weak' ? 'drill' : 'fc'; save(); if (d.quick === 'weak') { startDrill('type', 20) } reset(); return }
+  if (d.quick) { const q = d.quick; $('#st').value = q === 'due' ? '' : q; U.ch = 'all'; U.tab = q === 'due' ? 'fc' : 'drill'; save(); reset(); if (q !== 'due') { startDrill('sm', 20); render() } return }
   if (t.id === 'bCopy') { navigator.clipboard?.writeText(backup()).then(() => toast('Backup copy ပြီးပါပြီ — Notes/Files ထဲ paste လုပ်ထားပါ'), () => { $('#bText').value = backup(); toast('Copy မရလို့ အောက်က box ထဲ ထည့်ပေးထားပါတယ်') }); return }
   if (t.id === 'bDown') { try { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([backup()], { type: 'application/json' })); a.download = 'miteinander-a1-backup-' + today() + '.json'; a.click() } catch (er) {} $('#bText').value = backup(); return }
   if (t.id === 'bLoad') { restore($('#bText').value); return }
-  if (t.id === 'bReset') { if (!ui.resetArm) { ui.resetArm = 1; renderSet(); setTimeout(() => { ui.resetArm = 0 }, 4000); return } P = {}; LOG = {}; ui.resetArm = 0; save(); toast('Reset ပြီးပါပြီ'); render(); return }
+  if (t.id === 'bReset') { if (!ui.resetArm) { ui.resetArm = 1; renderSet(); setTimeout(() => { ui.resetArm = 0 }, 4000); return } P = {}; LOG = {}; ERR = {}; ui.resetArm = 0; save(); toast('Reset ပြီးပါပြီ'); render(); return }
 });
 document.addEventListener('click', e => { const c = e.target.closest('#card'); if (c && U.tab === 'fc' && !e.target.closest('button')) { ui.fcFlip = !ui.fcFlip; c.classList.toggle('f') } });
-document.addEventListener('submit', e => { if (e.target.id === 'aform') { e.preventDefault(); const v = $('#ain').value; if (v.trim()) checkTyped(v) } });
+document.addEventListener('submit', e => { if (e.target.id === 'aform') { e.preventDefault(); const v = $('#ain').value; if (v.trim()) checkSpell(v) } });
 document.addEventListener('change', e => {
   const id = e.target.id;
   if (['sort', 'pos', 'art', 'src', 'st'].includes(id)) { if (id === 'pos') $('#art').value = ''; ui.drill = null; reset(); return }
@@ -337,14 +513,20 @@ document.addEventListener('change', e => {
   if (id === 'sAuto') { S.auto = e.target.checked; save() }
   if (id === 'sIpa') { S.ipa = e.target.checked; save() }
   if (id === 'sRate') { S.rate = +e.target.value; save() }
+  const tg = { oCase: 'strictCase', oUml: 'strictUml', oArt: 'askArt', oRetry: 'retry' }[id]; if (tg) { S[tg] = e.target.checked; save(); document.querySelectorAll('#' + id).forEach(x => x.checked = S[tg]); if (U.tab === 'drill' && !ui.drill) renderDrillHome() }
   if (id === 'bFile') { const f = e.target.files[0]; if (f) f.text().then(restore) }
 });
 document.addEventListener('input', e => { if (e.target.id === 'q') { ui.drill = null; reset() } if (e.target.id === 'sRate') $('#rv').textContent = (+e.target.value).toFixed(2) });
 document.addEventListener('keydown', e => {
   if (ui.di >= 0) { if (e.target.matches('textarea')) return; if (e.key === 'ArrowRight') step(1); else if (e.key === 'ArrowLeft') step(-1); else if (e.key === 'Escape') closeDetail(); else if (e.key.toLowerCase() === 'p') TTS.say(BYID[ui.ctx[ui.di]].de); return }
+  if (U.tab === 'drill' && ui.drill && isSpell(ui.drill.mode) && e.ctrlKey && e.code === 'Space') { e.preventDefault(); const D = ui.drill; TTS.say(spellTarget(BYID[D.items[D.i]], D.mode).say); return }
+  if (U.tab === 'drill' && ui.drill && isSpell(ui.drill.mode) && e.ctrlKey && e.key.toLowerCase() === 'h' && !ui.drill.ans) { e.preventDefault(); $('#hint')?.click(); return }
   if (e.target.matches('input,select,textarea')) return;
   if (U.tab === 'fc') { if (e.key === ' ') { e.preventDefault(); ui.fcFlip = !ui.fcFlip; $('#card')?.classList.toggle('f') } else if (['1', '2', '3'].includes(e.key)) rate(+e.key - 1); else if (e.key.toLowerCase() === 'p') { const w = BYID[ui.fcQueue[ui.fcIdx]]; if (w) TTS.say(w.de) } }
-  if (U.tab === 'drill' && ui.drill?.ans && e.key === 'Enter') nextQ();
+  if (U.tab === 'drill' && ui.drill?.ans && !$('#ain') && e.key === 'Enter') { e.preventDefault(); nextQ(); return }
+  if (U.tab === 'drill' && ui.drill && !ui.drill.ans) { const D = ui.drill, k = e.key;
+    if (D.mode === 'art' && ['1', '2', '3'].includes(k)) $(`[data-art="${['der', 'die', 'das'][+k - 1]}"]`)?.click();
+    if (D.mode === 'listen' && ['1', '2', '3', '4'].includes(k)) document.querySelectorAll('[data-opt]')[+k - 1]?.click() }
 });
 // swipe left/right in detail sheet
 let sx = null, sy = null;

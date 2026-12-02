@@ -16,6 +16,24 @@ n|der Strand|Strände|beach|ကမ်းခြေ|Wir liegen am Strand.|strand|d
 n|der Wald|Wälder|forest|တော|Wir gehen im Wald spazieren.|"wald" — wild/wood||
 n|der Dschungel|Dschungel|jungle|တောနက်|Im Dschungel gibt es viele Tiere.|jungle||
 n|die Wüste|Wüsten|desert|သဲကန္တာရ|In der Wüste ist es heiß.|"waste" (land) ≈ Wüste||
+n|der Norden|Sg.|north|မြောက်ဘက်|Rügen ist im Norden von Deutschland.|"north" ≈ Norden|nördlich, Norddeutschland|↔ der Süden
+n|der Süden|Sg.|south|တောင်ဘက်|Genf ist im Süden der Schweiz.|"south" ≈ Süden|südlich, Süddeutschland|↔ der Norden
+n|der Osten|Sg.|east|အရှေ့ဘက်|Weimar ist im Osten von Deutschland.|"east" ≈ Osten (Ostern = Easter)|östlich|↔ der Westen
+n|der Westen|Sg.|west|အနောက်ဘက်|Saarbrücken ist im Westen von Deutschland.|"west" ≈ Westen|westlich|↔ der Osten
+n|die Technik|Sg.|technology|နည်းပညာ|Frau Dehner hatte früher Probleme mit der Technik.|"technique" ≈ Technik|technisch|
+n|der Kursleiter|Kursleiter|course instructor (m.)|သင်တန်းဆရာ|Er ist der Kursleiter.|Kurs + Leiter|leiten, die Kursleiterin|
+n|die Kursleiterin|Kursleiterinnen|course instructor (f.)|သင်တန်းဆရာမ|Wer ist die Kursleiterin?|Kursleiter + -in|der Kursleiter|
+n|der Leiter|Leiter|head / manager (m.)|ခေါင်းဆောင်၊ တာဝန်ခံ|Er ist der Leiter.|leiten = lead → Leiter = leader|leiten, die Leitung|≠ die Leiter (လှေကား)
+n|die Leiterin|Leiterinnen|head / manager (f.)|ခေါင်းဆောင်၊ တာဝန်ခံ (အမျိုးသမီး)|Sie ist die Leiterin.|Leiter + -in|der Leiter|
+v|herunter·laden|lädt herunter, hat heruntergeladen|to download|ဒေါင်းလုဒ်ဆွဲတယ်|Ich würde gern Apps für das Smartphone herunterladen.|herunter (အောက်) + laden (load) = download|der Download|trennbar; a→ä
+n|das Smartphone|Smartphones|smartphone|စမတ်ဖုန်း|Mein Smartphone ist neu.|English|das Handy|
+v|installieren|installiert, hat installiert|to install|ထည့်သွင်းတယ် (software)|Ich würde gern Apps herunterladen und sie dann selbst installieren.|English; -ieren → Perfekt မှာ ge- မပါ|die Installation|
+adv|selbst||oneself / myself|ကိုယ်တိုင်|Ich möchte die App selbst installieren.|"self" ≈ selbst|selbstständig|
+n|die Daten|Pl.|data|ဒေတာ၊ အချက်အလက်များ|Ich würde gern meine Daten sicher speichern.|data ≈ Daten|das Datum (Pl. Daten = dates)|
+adj|sicher||safe / secure / sure|လုံခြုံတယ်၊ သေချာတယ်|Im Internet sicher bestellen und bezahlen.|"secure" ≈ sicher|die Sicherheit|↔ unsicher
+v|speichern|speichert, hat gespeichert|to save (data)|သိမ်းဆည်းတယ်|Ich speichere die Datei.|der Speicher = storage|der Speicher|
+adj|perfekt||perfect|ပြီးပြည့်စုံတယ်|perfekt fotografieren|English||
+v|schneiden|schneidet, hat geschnitten|to cut|ဖြတ်တယ်၊ ညှပ်တယ်|Haare schneiden|"snip" ≈ schneiden|die Schere, der Schnitt|
 n|das Flugzeug|Flugzeuge|aeroplane|လေယာဉ်|mit dem Flugzeug fliegen|Flug + Zeug (ပစ္စည်း)|fliegen, der Flughafen|
 n|das Gepäck|Sg.|luggage|ခရီးဆောင်အိတ်|ohne Gepäck reisen|"pack" ≈ Gepäck|packen, der Koffer|
 n|die Hochzeit|Hochzeiten|wedding|မင်္ဂလာဆောင်|eine Hochzeit mit vielen Gästen feiern|hoch (မြင့်) + Zeit → high time!|heiraten|
@@ -39,7 +57,7 @@ v|vergessen|vergisst, hat vergessen|to forget|မေ့တယ်|Ich habe alles 
 +n|das Reisebüro|Reisebüros|travel agency|ခရီးသွားအေဂျင်စီ|Ich buche die Reise im Reisebüro.|Reise + Büro|die Reise|
 +v|übernachten|übernachtet, hat übernachtet|to stay overnight|ညအိပ်တယ်|Wir übernachten im Hotel.|über + Nacht|die Übernachtung|
 +n|das Ticket|Tickets|ticket|လက်မှတ်|Wie viel kostet das Ticket?|English|die Fahrkarte|
-+v|buchen|bucht, hat gebucht|to book|ကြိုတင်မှာတယ်|Ich buche einen Flug.|book|die Buchung|
+v|buchen|bucht, hat gebucht|to book|ကြိုတင်မှာတယ်|Ich buche einen Flug.|book|die Buchung|
 +n|die Sehenswürdigkeit|Sehenswürdigkeiten|sight / attraction|သွားရောက်ကြည့်ရှုစရာ|Berlin hat viele Sehenswürdigkeiten.|sehen + würdig (ထိုက်)|sehen|
 +n|das Tier|Tiere|animal|တိရစ္ဆာန်|Im Zoo gibt es viele Tiere.|"deer" ≈ Tier|der Tierarzt|
 +n|das Dorf|Dörfer|village|ရွာ|Meine Oma wohnt in einem Dorf.|"thorp" ≈ Dorf||↔ die Stadt

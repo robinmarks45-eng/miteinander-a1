@@ -10,7 +10,7 @@
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;600;800&family=Noto+Sans+Myanmar:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=2">
+<link rel="stylesheet" href="styles.css?v=3">
 </head>
 <body>
 <header>
@@ -18,14 +18,14 @@
     <h1>Miteinander A1 · Wortschatz</h1>
     <p class="sub" id="sub">ဝေါဟာရများ ဖွင့်နေပါသည်…</p>
   </div>
-  <span class="pill" id="due" title="ဒီနေ့ ပြန်လေ့ကျင့်ရမယ့် ကတ်">—</span>
+  <button class="pill" id="due" data-tab="drill" title="ဒီနေ့ ပြန်လေ့ကျင့်ရမယ့် ကတ်">—</button>
 </header>
 <div class="wrap">
   <nav class="rail" id="rail" aria-label="Kapitel"></nav>
   <nav class="tabs" role="tablist" aria-label="Hauptnavigation">
     <button role="tab" data-tab="list" aria-selected="true"><span class="ic">☷</span>Liste</button>
     <button role="tab" data-tab="fc" aria-selected="false"><span class="ic">▭</span>Karten</button>
-    <button role="tab" data-tab="drill" aria-selected="false"><span class="ic">✎</span>Üben</button>
+    <button role="tab" data-tab="drill" aria-selected="false"><span class="ic">✍</span>Üben</button>
     <button role="tab" data-tab="prog" aria-selected="false"><span class="ic">▥</span>Fortschritt</button>
     <button role="tab" data-tab="set" aria-selected="false"><span class="ic">⚙</span>Settings</button>
   </nav>
@@ -36,13 +36,13 @@
       <select id="pos" aria-label="Wortart"><option value="">Wortart: အားလုံး</option><option value="n">Nomen</option><option value="v">Verb</option><option value="adj">Adjektiv</option><option value="adv">Adverb</option><option value="prep">Präposition</option><option value="phr">Ausdruck</option><option value="other">Andere</option></select>
       <select id="art" aria-label="Artikel" hidden><option value="">der/die/das: အားလုံး</option><option value="der">der</option><option value="die">die</option><option value="das">das</option></select>
       <select id="src" aria-label="Quelle"><option value="">Quelle: အားလုံး</option><option value="book">Miteinander စာအုပ်</option><option value="supp">Ergänzung (+)</option></select>
-      <select id="st" aria-label="Status"><option value="">Status: အားလုံး</option><option value="new">New · မလေ့လာရသေး</option><option value="learn">Learning · လေ့လာဆဲ</option><option value="known">Known · သိပြီ</option><option value="weak">Weak · အားနည်း</option><option value="star">★ Starred</option></select>
+      <select id="st" aria-label="Status"><option value="">Status: အားလုံး</option><option value="new">New · မလေ့လာရသေး</option><option value="learn">Learning · လေ့လာဆဲ</option><option value="known">Known · သိပြီ</option><option value="weak">Weak · အားနည်း</option><option value="star">★ Starred</option><option value="spdue">✍ Schreiben due</option><option value="spweak">✍ Spelling weak</option><option value="artweak">Artikel weak</option></select>
     </div>
     <div class="chtitle" id="cht"></div>
   </div>
   <main id="view"></main>
 </div>
 <div id="sheet"></div>
-<script src="app.js?v=2"></script>
+<script src="app.js?v=3"></script>
 </body>
 </html>
