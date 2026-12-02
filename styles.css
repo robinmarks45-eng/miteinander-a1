@@ -113,6 +113,7 @@ textarea{width:100%;min-height:76px;border:1px solid var(--line);border-radius:1
 .field select{border:1px solid var(--line);border-radius:10px;background:var(--bg);padding:6px 8px}
 .toast{position:fixed;left:50%;bottom:90px;transform:translateX(-50%);background:var(--acc);color:var(--bg);padding:10px 16px;border-radius:12px;z-index:30;font-size:14px;max-width:90vw}
 /* v3 · Schreiben */
+.rqb{color:var(--warn)}
 .sect{margin:22px 0 8px;font-size:18px;font-weight:800;display:flex;gap:8px;align-items:center}
 .today{display:grid;grid-template-columns:repeat(4,minmax(0,1fr)) auto;gap:10px;align-items:stretch;margin-bottom:10px}
 .today .kpi b small{font-size:.5em;color:var(--mute);font-weight:600}

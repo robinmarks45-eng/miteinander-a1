@@ -9,7 +9,8 @@ Vocabulary web app built on **Miteinander! A1.1 + A1.2 (Lektion 1–16)** Lernwo
 
 ### v3 — Schreiben (spelling lab)
 - **Üben → ✍ Schreiben**: Bedeutung → Schreiben, Diktat, Lückentext, Plural, Perfekt — all typed and **strict** (Groß/klein, ä/ö/ü/ß; `ae` for `ä` counts as a mistake). Toggles for strict case / umlaut / article / retry
-- Character diff of your answer vs. the correct spelling; mistake type detected (article missing/wrong, Groß/klein, Umlaut/ß, ie↔ei, Doppelkonsonant); **retry until correct**; 3-level hint; "my answer was right" override
+- **Re-test:** a missed word comes back 4 questions later with the answer hidden (retrieval, not copying); summary shows first-try score and re-test score separately
+- Character diff of your answer vs. the correct spelling; mistake type detected (article missing/wrong, Groß/klein, Umlaut/ß, ie↔ei, Doppelkonsonant — two types at once when both apply); **retry until correct**; 3-level hint; "my answer was right" override
 - **Separate spelling SRS track** (`sb`/`sd`/`se` per word) — flashcards and der/die/das clicks no longer count as "can spell it"; article drill keeps its own score (`ae`/`aok`)
 - Fortschritt: spelling KPIs, personal mistake-type chart, ✍ per chapter; Liste: ✍ tags + status filters *Schreiben due / Spelling weak / Artikel weak*; detail sheet: "✍ ရေးကြည့်မယ်"
 - L15 p. 220 words added (Norden/Süden/Osten/Westen, Technik, Kursleiter/in, Leiter/in, herunterladen, Smartphone, installieren, selbst, Daten, sicher, speichern, perfekt, schneiden); `build.py` now keeps existing ids stable so saved progress survives rebuilds; IPA fix for /ʊɐ/

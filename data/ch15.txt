@@ -31,7 +31,7 @@ v|installieren|installiert, hat installiert|to install|ထည့်သွင်�
 adv|selbst||oneself / myself|ကိုယ်တိုင်|Ich möchte die App selbst installieren.|"self" ≈ selbst|selbstständig|
 n|die Daten|Pl.|data|ဒေတာ၊ အချက်အလက်များ|Ich würde gern meine Daten sicher speichern.|data ≈ Daten|das Datum (Pl. Daten = dates)|
 adj|sicher||safe / secure / sure|လုံခြုံတယ်၊ သေချာတယ်|Im Internet sicher bestellen und bezahlen.|"secure" ≈ sicher|die Sicherheit|↔ unsicher
-v|speichern|speichert, hat gespeichert|to save (data)|သိမ်းဆည်းတယ်|Ich speichere die Datei.|der Speicher = storage|der Speicher|
+v|speichern|speichert, hat gespeichert|to save (data)|(ဖိုင်/ဒေတာ) သိမ်းဆည်းတယ်|Ich speichere die Datei.|der Speicher = storage|der Speicher|
 adj|perfekt||perfect|ပြီးပြည့်စုံတယ်|perfekt fotografieren|English||
 v|schneiden|schneidet, hat geschnitten|to cut|ဖြတ်တယ်၊ ညှပ်တယ်|Haare schneiden|"snip" ≈ schneiden|die Schere, der Schnitt|
 n|das Flugzeug|Flugzeuge|aeroplane|လေယာဉ်|mit dem Flugzeug fliegen|Flug + Zeug (ပစ္စည်း)|fliegen, der Flughafen|

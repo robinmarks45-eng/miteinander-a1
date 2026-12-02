@@ -228,15 +228,18 @@ function diagnose(v, T) {
     b = T.body;
   }
   if (a === b) return out;
-  const al = a.toLowerCase(), bl = b.toLowerCase();
-  const deU = s => s.replace(/ä/g, 'a').replace(/ö/g, 'o').replace(/ü/g, 'u').replace(/ß/g, 'ss');
-  if (al === bl) out.push('case');
-  else if (fold(al) === fold(bl) || deU(al) === deU(fold(bl).replace(/ae/g, 'a').replace(/oe/g, 'o').replace(/ue/g, 'u')) || deU(al) === deU(bl)) out.push('uml');
-  else if (al.replace(/ie|ei/g, x => x === 'ie' ? 'ei' : 'ie') === bl) out.push('ieei');
-  else if (al.replace(/([a-zäöüß])\1/g, '$1') === bl.replace(/([a-zäöüß])\1/g, '$1')) out.push('double');
-  else out.push('other');
-  if (out.includes('other') && a[0] && b[0] && a[0] !== b[0] && a[0].toLowerCase() === b[0].toLowerCase()) out.push('case');
-  return out;
+  // find the smallest set of "forgivable" differences that makes the two equal → can report 2 types at once
+  const TR = {
+    case: s => s.toLowerCase(),
+    uml: s => s.replace(/ä|ae/g, 'a').replace(/ö|oe/g, 'o').replace(/ü|ue/g, 'u').replace(/Ä|Ae/g, 'A').replace(/Ö|Oe/g, 'O').replace(/Ü|Ue/g, 'U').replace(/ß/g, 'ss'),
+    ieei: s => s.replace(/ie|ei/g, 'Ɛ'),
+    double: s => s.replace(/([A-Za-zÄÖÜäöüß])\1/g, '$1'),
+  };
+  const keys = Object.keys(TR);
+  const sets = []; for (let m = 1; m < 16; m++) sets.push(keys.filter((_, i) => m & (1 << i)));
+  sets.sort((x, y) => x.length - y.length);
+  const hit = sets.find(ks => { let x = a, y = b; ks.forEach(k => { x = TR[k](x); y = TR[k](y) }); return x === y });
+  return out.concat(hit || ['other']);
 }
 // character diff (LCS, case-insensitive match; case differences marked)
 function charDiff(typed, target) {
@@ -282,7 +285,8 @@ function startDrill(mode, n, ids) {
     return (isWeak(w.id) ? 0 : status(w.id) === 'learn' && p.d <= now ? 1 : status(w.id) === 'new' ? 2 : status(w.id) === 'learn' ? 3 : 4) + Math.random() * 1.5;
   };
   if (!ids) pool.sort((a, b) => pri(a) - pri(b));
-  ui.drill = { mode, items: pool.slice(0, n).map(w => w.id), i: 0, ok: 0, wrong: [], ans: null, hint: 0, failed: false, errs: {}, all: filtered({ ignoreStatus: true }) };
+  ui.drill = { mode, items: pool.slice(0, n).map(w => w.id), i: 0, ok: 0, wrong: [], ans: null, hint: 0, failed: false, errs: {}, rq: {}, rqOk: 0, rqN: 0, all: filtered({ ignoreStatus: true }) };
+  ui.drill.n0 = ui.drill.items.length;
   if (ui.drill.all.length < 4) ui.drill.all = W;
   renderDrill(); return true;
 }
@@ -307,13 +311,13 @@ function renderDrillHome() {
   <div class="modes">${['listen', 'art'].map(card).join('')}</div>`;
 }
 function drillTop(D) {
-  return `<div class="bar2"><span class="meta">${DRILLS[D.mode][0]} · ${Math.min(D.i + 1, D.items.length)}/${D.items.length} · ✓ ${D.ok}</span><button class="chip" id="dhome">✕ ရပ်မယ်</button></div><div class="prog wide"><i style="width:${D.i / D.items.length * 100}%"></i></div>`;
+  return `<div class="bar2"><span class="meta">${DRILLS[D.mode][0]} · ${Math.min(D.i + 1, D.items.length)}/${D.items.length} · ✓ ${D.ok}${D.isRetest ? ' · <b class="rqb">↺ ပြန်မေးခွန်း — ခုနက မှားခဲ့တာ</b>' : ''}</span><button class="chip" id="dhome">✕ ရပ်မယ်</button></div><div class="prog wide"><i style="width:${D.i / D.items.length * 100}%"></i></div>`;
 }
 function renderDrill() {
   const D = ui.drill; if (!D) return renderDrillHome();
   if (D.i >= D.items.length) {
     const et = Object.entries(D.errs).filter(e => e[1] > 0).sort((a, b) => b[1] - a[1]);
-    $('#view').innerHTML = `<div class="drill"><div class="qbox"><div class="big">${D.ok} / ${D.items.length}</div><div class="hint">${DRILLS[D.mode][0]}${isSpell(D.mode) ? ' · ပထမအကြိမ်နဲ့ မှန်တာ' : ''}</div>
+    $('#view').innerHTML = `<div class="drill"><div class="qbox"><div class="big">${D.ok} / ${D.n0 || D.items.length}</div><div class="hint">${DRILLS[D.mode][0]}${isSpell(D.mode) ? ' · ပထမအကြိမ်နဲ့ မှန်တာ' : ''}</div>${D.rqN ? `<div class="hint">↺ နောက်မှ ပြန်မေးတာ (အဖြေမပြဘဲ): <b>${D.rqOk} / ${D.rqN}</b> မှန်</div>` : ''}
     ${et.length ? `<div class="echips">${et.map(([k, n]) => `<span class="echip">${ERRN[k]} ×${n}</span>`).join('')}</div>` : ''}
     ${D.wrong.length ? `<div style="text-align:left"><b>ပြန်လေ့လာရန်:</b>${D.wrong.map((id, i) => { const T = isSpell(D.mode) ? spellTarget(BYID[id], D.mode) : null; return `<div><button class="chip" data-wopen="${i}" style="margin:3px 0">${esc(T ? T.main : BYID[id].de)}</button> <span class="my hint">${esc(BYID[id].my)}</span></div>` }).join('')}</div>` : '<div class="verdict ok">အကုန်မှန်ပါတယ် 🎉</div>'}
     </div><div class="rate">${D.wrong.length ? `<button class="a" id="dwrong">မှားတာတွေ ပြန်ရေးမယ် (${D.wrong.length})</button>` : ''}<button class="g" data-drill="${D.mode}" data-n="${D.items.length}">နောက်တစ်စု</button><button class="e" id="dhome">← Modes</button></div></div>`;
@@ -368,9 +372,16 @@ function renderSpell() {
   const inp = $('#ain'); if (inp) inp.focus({ preventScroll: true });
   if (D.mode === 'sd' && !D.ans && !D.spoken) { D.spoken = 1; setTimeout(() => TTS.say(T.say), 250) }
 }
+// a missed word comes back 4 questions later, answer hidden → real retrieval, not just copying
+function requeue(D, id) { if (D.rq[id] || D.isRetest) return; D.rq[id] = 1; D.items.splice(Math.min(D.items.length, D.i + 4), 0, id) }
 function checkSpell(v) {
   const D = ui.drill, id = D.items[D.i], w = BYID[id], T = spellTarget(w, D.mode);
   const ok = [T.main, ...T.alts].some(t => strictEq(v, t));
+  if (D.isRetest) {
+    if (!D.failed) { D.rqN++; if (ok) { D.rqOk++; const p = pr(id); p.sb = Math.max(p.sb ?? 0, 1); p.sd = Date.now() + DAY } else D.failed = true }
+    D.ans = ok ? { ok: true, retry: D.failed } : { ok: false, v, diags: diagnose(v, T) };
+    save(); renderDue(); renderSpell(); TTS.say(T.say); return;
+  }
   if (ok) {
     if (!D.failed) { srsSpell(id, true, D.hint > 0); if (!D.hint) D.ok++; else D.wrong.push(id) }
     D.ans = { ok: true, retry: D.failed };
@@ -378,7 +389,7 @@ function checkSpell(v) {
     const diags = diagnose(v, T);
     if (!D.failed) {
       D.prev = JSON.stringify(P[id] || null);
-      srsSpell(id, false); D.failed = true; D.wrong.push(id);
+      srsSpell(id, false); D.failed = true; D.wrong.push(id); requeue(D, id);
       diags.forEach(k => { ERR[k] = (ERR[k] || 0) + 1; D.errs[k] = (D.errs[k] || 0) + 1 }); D.lastDiags = diags;
     }
     D.ans = { ok: false, v, diags };
@@ -388,16 +399,19 @@ function checkSpell(v) {
 }
 function overrideSpell() {
   const D = ui.drill, id = D.items[D.i];
+  if (D.isRetest) { if (D.failed) { D.rqOk++; const p = pr(id); p.sb = Math.max(p.sb ?? 0, 1); p.sd = Date.now() + DAY } D.failed = false; D.ans = { ok: true }; save(); renderSpell(); return }
   if (D.failed) {
     const pv = JSON.parse(D.prev || 'null'); if (pv) P[id] = pv; else delete P[id];
     (D.lastDiags || []).forEach(k => { if (ERR[k]) ERR[k]--; if (D.errs[k]) D.errs[k]-- });
     D.wrong = D.wrong.filter(x => x !== id); srsSpell(id, true, false); D.ok++;
+    if (D.rq[id]) { const k = D.items.indexOf(id, D.i + 1); if (k > 0) D.items.splice(k, 1); delete D.rq[id] }
   }
   D.failed = false; D.ans = { ok: true, retry: false }; save(); renderDue(); renderSpell();
 }
 function revealSpell() {
   const D = ui.drill, id = D.items[D.i], T = spellTarget(BYID[id], D.mode);
-  if (!D.failed) { D.prev = JSON.stringify(P[id] || null); srsSpell(id, false); D.failed = true; D.wrong.push(id); D.lastDiags = [] }
+  if (D.isRetest) { if (!D.failed) { D.rqN++; D.failed = true } }
+  else if (!D.failed) { D.prev = JSON.stringify(P[id] || null); srsSpell(id, false); D.failed = true; D.wrong.push(id); D.lastDiags = []; requeue(D, id) }
   D.ans = { ok: false, reveal: true }; save(); renderDue(); renderSpell(); TTS.say(T.say);
 }
 function answer(ok, extra = {}) {
@@ -409,7 +423,7 @@ function answer(ok, extra = {}) {
   save(); renderDue(); renderDrill();
   if (D.mode !== 'listen') TTS.say(BYID[id].de);
 }
-function nextQ() { const D = ui.drill; D.i++; D.ans = null; D.opts = null; D.spoken = 0; D.hint = 0; D.failed = false; D.prev = null; D.lastDiags = null; renderDrill(); window.scrollTo(0, 0) }
+function nextQ() { const D = ui.drill; D.i++; D.ans = null; D.opts = null; D.spoken = 0; D.hint = 0; D.failed = false; D.prev = null; D.lastDiags = null; D.isRetest = isSpell(D.mode) && D.i < D.items.length && D.items.indexOf(D.items[D.i]) < D.i; renderDrill(); window.scrollTo(0, 0) }
 
 /* ---------- progress ---------- */
 function renderProg() {
