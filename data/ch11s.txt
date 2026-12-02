@@ -6,5 +6,4 @@
 +phr|an sein|ist an, ist an gewesen|to be on (light/device)|ဖွင့်ထား|Das Licht ist an.|an = on|an·machen|↔ aus sein
 +phr|aus sein|ist aus, ist aus gewesen|to be off|ပိတ်ထား|Der Computer ist aus.|aus = off|aus·machen|↔ an sein
 +phr|weg sein|ist weg, ist weg gewesen|to be gone|ပျောက်သွား၊ မရှိ|Mein Schlüssel ist weg!|"away"|weg·gehen|
-+n|das Feuer|Feuer|fire|မီး|Feuer! Rufen Sie die Feuerwehr!|fire ≈ Feuer|das Feuerzeug, die Feuerwehr|
 +n|die Vorsicht|Sg.|caution|သတိ|Vorsicht, Stufe!|vor + Sicht|vorsichtig|Achtung!

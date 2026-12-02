@@ -46,5 +46,3 @@ adj|super||super / great|အရမ်းကောင်း|Wie geht's dir, Heba?
 n|Europa|Sg. (das)|Europe|ဥရောပ|Er kommt aus Europa.|English Europe|der Europäer, europäisch, die EU|Asien, Afrika
 +n|der Name|Namen|name|နာမည်|Mein Name ist Ahmet Yavuz.|"name" နဲ့ တူ|der Vorname, der Familienname, nennen|n-Deklination: den Namen
 +n|das Land|Länder|country / land|နိုင်ငံ၊ ကျေးလက်|Aus welchem Land kommen Sie?|"land" နဲ့ တူ|Deutschland, das Herkunftsland, das Ausland|↔ die Stadt
-+n|Österreich|Sg. (das)|Austria|ဩစတြီးယား|Wien ist in Österreich.|Öster = east + Reich = နိုင်ငံ → အရှေ့နိုင်ငံ|der Österreicher, österreichisch|Deutschland, die Schweiz
-+n|die Schweiz|Sg.|Switzerland|ဆွစ်ဇာလန်|Ich komme aus der Schweiz.|"Swiss" — die ပါတဲ့ နိုင်ငံ|der Schweizer, schweizerisch|aus der Schweiz (article ပါ!)

@@ -253,12 +253,20 @@ if os.path.exists('words.json'):
     for e in json.load(open('words.json', encoding='utf-8'))['words']:
         OLD[(e['ch'], e['de'])] = e['id']
 next_id = max(OLD.values(), default=0) + 1
+# fallback by headword, so an entry moved to another chapter keeps its id (and its progress)
+from collections import Counter as _C
+_dc = _C(d for (_, d) in OLD)
+OLD_DE = {d: i for (c, d), i in OLD.items() if _dc[d] == 1}
+used = set()
 final = []
 for i, r in enumerate(out):
     c = conj(r) if r['pos'] == 'v' else None
     oid = OLD.get((r['ch'], r['de']))
-    if oid is None:
+    if oid is None or oid in used:
+        oid = OLD_DE.get(r['de'])
+    if oid is None or oid in used:
         oid = next_id; next_id += 1
+    used.add(oid)
     e = dict(id=oid, o=i + 1, ch=r['ch'], pos=r['pos'], de=r['de'], g=gender(r['de']), lemma=lemma(r['de']), forms=r['forms'],
              en=r['en'], my=r['my'], ex=r['ex'], exen=EXEN.get(r['ex'], ''), mn=r['mn'], fam=r['fam'], assoc=r['assoc'], src=r['src'],
              ipa=fix_ipa(ipa_lines[i]) if i < len(ipa_lines) else '', z=freq(r), gr=grammar(r, c))

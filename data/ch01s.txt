@@ -1,11 +1,9 @@
 +adv|sehr||very|အရမ်း|Sehr gut, danke!|"sehr" ≈ sure, very|sehr gut|ziemlich
-+prep|von|+ Dativ|from / of|… မှ၊ … ၏|Ich bin Ahmet von WIN.|"von" — from (von Goethe)|vom (= von dem)|Dativ preposition
 +pron|mich / dich||me / you (Akkusativ)|ကျွန်တော့်ကို / မင်းကို|Ich rufe dich an.|ich→mich, du→dich (Akk.)|mir, dir|Akkusativ
 +pron|mir / dir||(to) me / (to) you (Dativ)|ကျွန်တော့်အား / မင်းအား|Wie geht's dir? – Mir geht's gut.|ich→mir, du→dir (Dat.)|mich, dich|Dativ
 +pron|ihn / ihm||him (Akk) / (to) him (Dat)|သူ့ကို / သူ့အား|Ich sehe ihn. Ich helfe ihm.|er → ihn (Akk) → ihm (Dat)|er|Akk vs Dat
 +pron|uns / euch||us / you all (Akk/Dat)|ကျွန်တော်တို့ကို / မင်းတို့ကို|Besuch uns!|wir → uns, ihr → euch|unser, euer|
 +phr|Wie viel? / Wie viele?||how much / how many|ဘယ်လောက် / ဘယ်နှခု|Wie viel kostet das? Wie viele Kinder haben Sie?|viel (uncountable) / viele (countable)|viel|
 +phr|was für ein||what kind of|ဘယ်လိုမျိုး|Was für ein Auto hast du?|what for a → what kind|was|
-+adv|da||there / then|အဲဒီမှာ|Ist Frau Bär da?|"da" — there|dann, dort|hier
 +adv|einmal||once|တစ်ကြိမ်|Noch einmal, bitte.|ein + mal|zweimal, mal|
 +adv|circa (ca.)||approximately|ခန့်|Das kostet circa 20 Euro.|circa (Latin)|ungefähr|

@@ -2,7 +2,7 @@
 
 Vocabulary web app built on **Miteinander! A1.1 + A1.2 (Lektion 1–16)** Lernwortschatz, with gap-filling A1 words (Goethe A1 list / other A1 coursebooks), Burmese meanings, English translation of every example sentence.
 
-- **1,230 entries** — 988 from the Miteinander Lernwortschatz, 242 marked `Ergänzung`
+- **1,230 entries** — 994 from the Miteinander Lernwortschatz, 236 marked `Ergänzung`
 - Grouped by Miteinander chapter (Start, L1–L16), sorted by corpus frequency (wordfreq) by default
 - Each word: article (colour-coded der/die/das), plural / verb forms, full Präsens table + Perfekt, IPA (espeak-ng), 🔊 TTS, Burmese + English meaning, book example sentence, auto grammar rules, mnemonic, word family, associations
 - Modes: **Liste**, **Karteikarten** (Leitner spaced repetition, progress in localStorage), **der · die · das** article drill
@@ -13,7 +13,7 @@ Vocabulary web app built on **Miteinander! A1.1 + A1.2 (Lektion 1–16)** Lernwo
 - Character diff of your answer vs. the correct spelling; mistake type detected (article missing/wrong, Groß/klein, Umlaut/ß, ie↔ei, Doppelkonsonant — two types at once when both apply); **retry until correct**; 3-level hint; "my answer was right" override
 - **Separate spelling SRS track** (`sb`/`sd`/`se` per word) — flashcards and der/die/das clicks no longer count as "can spell it"; article drill keeps its own score (`ae`/`aok`)
 - Fortschritt: spelling KPIs, personal mistake-type chart, ✍ per chapter; Liste: ✍ tags + status filters *Schreiben due / Spelling weak / Artikel weak*; detail sheet: "✍ ရေးကြည့်မယ်"
-- L15 p. 220 words added (Norden/Süden/Osten/Westen, Technik, Kursleiter/in, Leiter/in, herunterladen, Smartphone, installieren, selbst, Daten, sicher, speichern, perfekt, schneiden); `build.py` now keeps existing ids stable so saved progress survives rebuilds; IPA fix for /ʊɐ/
+- L15 p. 220 words added (Norden/Süden/Osten/Westen, Technik, Kursleiter/in, Leiter/in, herunterladen, Smartphone, installieren, selbst, Daten, sicher, speichern, perfekt, schneiden); `build.py` now keeps existing ids stable so saved progress survives rebuilds; IPA fix for /ʊɐ/; von, da, die Schweiz, Österreich, bezahlen, das Feuer moved from Ergänzung (L1/L6/L11) to L15 Lernwortschatz with S. 220 examples — ids kept
 - Theme (Auto / Light / Dark), header pill shows Karten + ✍ due and opens Üben; keyboard: Enter = check/next, Ctrl+Space = replay (Diktat), Ctrl+H = hint, 1–3 der/die/das, 1–4 Hören
 
 ### v2 features

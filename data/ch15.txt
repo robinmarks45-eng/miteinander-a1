@@ -16,6 +16,12 @@ n|der Strand|Strände|beach|ကမ်းခြေ|Wir liegen am Strand.|strand|d
 n|der Wald|Wälder|forest|တော|Wir gehen im Wald spazieren.|"wald" — wild/wood||
 n|der Dschungel|Dschungel|jungle|တောနက်|Im Dschungel gibt es viele Tiere.|jungle||
 n|die Wüste|Wüsten|desert|သဲကန္တာရ|In der Wüste ist es heiß.|"waste" (land) ≈ Wüste||
+n|Österreich|Sg. (das)|Austria|ဩစတြီးယား|Klagenfurt ist im Süden von Österreich.|Öster = east + Reich = နိုင်ငံ → အရှေ့နိုင်ငံ|der Österreicher, österreichisch|Deutschland, die Schweiz
+n|die Schweiz|Sg.|Switzerland|ဆွစ်ဇာလန်|Genf ist im Süden der Schweiz.|"Swiss" — die ပါတဲ့ နိုင်ငံ|der Schweizer, schweizerisch|aus der Schweiz (article ပါ!)
+prep|von|+ Dativ|from / of|… မှ၊ … ၏|Rügen ist im Norden von Deutschland.|"von" — from (von Goethe)|vom (= von dem)|Dativ preposition
+adv|da||there / then|အဲဒီမှာ|Wart ihr da schon mal?|"da" — there|dann, dort|hier
+v|bezahlen|bezahlt, hat bezahlt|to pay|ပေးချေတယ်|Ich möchte im Internet sicher bestellen und bezahlen.|be- + Zahl (ဂဏန်း)|zahlen, die Zahlung|die Rechnung
+n|das Feuer|Feuer|fire|မီး|ohne Feuerzeug Feuer machen|fire ≈ Feuer|das Feuerzeug, die Feuerwehr|
 n|der Norden|Sg.|north|မြောက်ဘက်|Rügen ist im Norden von Deutschland.|"north" ≈ Norden|nördlich, Norddeutschland|↔ der Süden
 n|der Süden|Sg.|south|တောင်ဘက်|Genf ist im Süden der Schweiz.|"south" ≈ Süden|südlich, Süddeutschland|↔ der Norden
 n|der Osten|Sg.|east|အရှေ့ဘက်|Weimar ist im Osten von Deutschland.|"east" ≈ Osten (Ostern = Easter)|östlich|↔ der Westen
