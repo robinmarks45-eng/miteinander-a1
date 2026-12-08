@@ -1,4 +1,4 @@
-/* Miteinander A1 Wortschatz — v3.6 (book texts & per-lesson review) */
+/* Miteinander A1 Wortschatz — v3.7 (book texts & per-lesson review) */
 {
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));

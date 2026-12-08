@@ -68,30 +68,30 @@ adj|lila||purple|ခရမ်းရောင်|Meine Lieblingsfarbe ist Lila.|l
 +n|der Buchstabe|Buchstaben|letter (of alphabet)|စာလုံး၊ အက္ခရာ|Wie viele Buchstaben hat Ihr Name?|Buch (စာအုပ်) + Stab (တုတ်) → စာလုံးတုတ်|buchstabieren, das Alphabet|n-Deklination: den Buchstaben
 
 # --- Aus Texten & Übungen dieser Lektion (nicht im Lernwortschatz) ---
-*prep|zur (= zu der)||to the (fem.)|(zu + der) …ဆီ၊ …ကို||||
-*conj|sowie||as well as|…နှင့်အတူ၊ …လည်း||||
-*n|die Form|Formen|form, shape|ပုံစံ||||
-*n|die W-Frage|W-Fragen|wh-question (wer, was, wo …)|W-မေးခွန်း (wer/was/wo နဲ့ စတဲ့ မေးခွန်း)||||
-*v|bilden|bildet, hat gebildet|to form, to build (sentences)|(ဝါကျ) ဖွဲ့တယ်၊ တည်ဆောက်တယ်||||
-*v|verwenden|verwendet, hat verwendet|to use|သုံးတယ်||||
-*v|sammeln|sammelt, hat gesammelt|to collect|စုတယ်၊ စုဆောင်းတယ်||||
-*n|die Kommunikation|Sg.|communication|ဆက်သွယ်ပြောဆိုခြင်း||||
-*n|das Kreuz|Kreuze|cross (✗)|ကြက်ခြေခတ် (✗)||||
-*v|reagieren|reagiert, hat reagiert|to react, to respond|တုံ့ပြန်တယ်||||
-*v|trennen|trennt, hat getrennt|to separate|ခွဲတယ်||||
-*v|verbinden|verbindet, hat verbunden|to connect, to match|ဆက်တယ်၊ တွဲပေးတယ်||||
-*v|tauschen|tauscht, hat getauscht|to swap, to exchange|လဲတယ်၊ ဖလှယ်တယ်||||
-*v|ergänzen|ergänzt, hat ergänzt|to complete, to fill in|ဖြည့်တယ် (ကွက်လပ်)||||
-*v|markieren|markiert, hat markiert|to mark, to highlight|အမှတ်အသားလုပ်တယ်||||
-*v|sortieren|sortiert, hat sortiert|to sort|စီတယ်၊ အမျိုးအစားခွဲတယ်||||
-*v|ordnen|ordnet, hat geordnet|to put in order|အစီအစဉ်တကျ စီတယ်||||
-*v|umkreisen|umkreist, hat umkreist|to circle|ဝိုင်းပတ်တယ် (အဖြေကို)||||
-*n|die Visitenkarte|Visitenkarten|business card|လိပ်စာကတ်||||
-*n|das Kärtchen|Kärtchen|small card|ကတ်ပြားလေး||||
-*n|das Anmeldeformular|Anmeldeformulare|registration form|စာရင်းသွင်းဖောင်||||
-*n|das Spanisch|Sg.|Spanish (language)|စပိန်ဘာသာ||||
-*n|das Türkisch|Sg.|Turkish (language)|တူရကီဘာသာ||||
-*n|das Arabisch|Sg.|Arabic (language)|အာရပ်ဘာသာ||||
-*n|England|Sg.|England|အင်္ဂလန်||||
-*n|Afghanistan|Sg.|Afghanistan|အာဖဂန်နစ္စတန်||||
-*n|Australien|Sg.|Australia|ဩစတြေးလျ||||
+*prep|zur (= zu der)||to the (fem.)|(zu + der) …ဆီ၊ …ကို|Ich gehe zur Schule.|||
+*conj|sowie||as well as|…နှင့်အတူ၊ …လည်း|Ich spreche Deutsch sowie Englisch.|||
+*n|die Form|Formen|form, shape|ပုံစံ|Welche Form hat das Verb?|||
+*n|die W-Frage|W-Fragen|wh-question (wer, was, wo …)|W-မေးခွန်း (wer/was/wo နဲ့ စတဲ့ မေးခွန်း)|„Wie heißt du?“ ist eine W-Frage.|||
+*v|bilden|bildet, hat gebildet|to form, to build (sentences)|(ဝါကျ) ဖွဲ့တယ်၊ တည်ဆောက်တယ်|Bilden Sie Sätze.|||
+*v|verwenden|verwendet, hat verwendet|to use|သုံးတယ်|Verwenden Sie die Wörter aus dem Kasten.|||
+*v|sammeln|sammelt, hat gesammelt|to collect|စုတယ်၊ စုဆောင်းတယ်|Sammeln Sie Wörter an der Tafel.|||
+*n|die Kommunikation|Sg.|communication|ဆက်သွယ်ပြောဆိုခြင်း|Kommunikation ist im Kurs wichtig.|||
+*n|das Kreuz|Kreuze|cross (✗)|ကြက်ခြေခတ် (✗)|Machen Sie ein Kreuz.|||
+*v|reagieren|reagiert, hat reagiert|to react, to respond|တုံ့ပြန်တယ်|Wie reagieren Sie?|||
+*v|trennen|trennt, hat getrennt|to separate|ခွဲတယ်|Trennen Sie die Wörter.|||
+*v|verbinden|verbindet, hat verbunden|to connect, to match|ဆက်တယ်၊ တွဲပေးတယ်|Verbinden Sie die Fragen und Antworten.|||
+*v|tauschen|tauscht, hat getauscht|to swap, to exchange|လဲတယ်၊ ဖလှယ်တယ်|Tauschen Sie die Kärtchen.|||
+*v|ergänzen|ergänzt, hat ergänzt|to complete, to fill in|ဖြည့်တယ် (ကွက်လပ်)|Ergänzen Sie die Sätze.|||
+*v|markieren|markiert, hat markiert|to mark, to highlight|အမှတ်အသားလုပ်တယ်|Markieren Sie die Verben.|||
+*v|sortieren|sortiert, hat sortiert|to sort|စီတယ်၊ အမျိုးအစားခွဲတယ်|Sortieren Sie die Wörter.|||
+*v|ordnen|ordnet, hat geordnet|to put in order|အစီအစဉ်တကျ စီတယ်|Ordnen Sie den Dialog.|||
+*v|umkreisen|umkreist, hat umkreist|to circle|ဝိုင်းပတ်တယ် (အဖြေကို)|Umkreisen Sie die richtige Antwort.|||
+*n|die Visitenkarte|Visitenkarten|business card|လိပ်စာကတ်|Hier ist meine Visitenkarte.|||
+*n|das Kärtchen|Kärtchen|small card|ကတ်ပြားလေး|Schreiben Sie Ihren Namen auf ein Kärtchen.|||
+*n|das Anmeldeformular|Anmeldeformulare|registration form|စာရင်းသွင်းဖောင်|Füllen Sie bitte das Anmeldeformular aus.|||
+*n|das Spanisch|Sg.|Spanish (language)|စပိန်ဘာသာ|Pablo spricht Spanisch.|||
+*n|das Türkisch|Sg.|Turkish (language)|တူရကီဘာသာ|Sprichst du Türkisch?|||
+*n|das Arabisch|Sg.|Arabic (language)|အာရပ်ဘာသာ|Rabia spricht Arabisch und Deutsch.|||
+*n|England|Sg.|England|အင်္ဂလန်|Sie kommt aus England.|||
+*n|Afghanistan|Sg.|Afghanistan|အာဖဂန်နစ္စတန်|Hamid kommt aus Afghanistan.|||
+*n|Australien|Sg.|Australia|ဩစတြေးလျ|Australien ist sehr groß.|||

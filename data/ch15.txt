@@ -71,49 +71,48 @@ v|buchen|bucht, hat gebucht|to book|ကြိုတင်မှာတယ်|Ich 
 +v|wiederholen|wiederholt, hat wiederholt|to repeat|ထပ်လုပ်တယ်|Bitte wiederholen Sie!|wieder (ပြန်) + holen|die Wiederholung|nicht trennbar
 
 # --- Aus Texten & Übungen dieser Lektion (nicht im Lernwortschatz) ---
-*conj|damit||so that|…အောင်||||
-*v|lassen|lässt, hat gelassen|to let; to leave|ခွင့်ပြုတယ်၊ ထားခဲ့တယ်||||
-*prep|statt||instead of|…အစား||||
-*adv|bzw. (beziehungsweise)||or; respectively|သို့မဟုတ်||||
-*adj|egal||all the same|ဘာဖြစ်ဖြစ် ရတယ်||||
-*adv|rund||around, about|ခန့်||||
-*prep|ans (= an das)||to the|(an + das) …ဆီ||||
-*n|die Natur|Sg.|nature|သဘာဝ||||
-*n|die Hoffnung|Hoffnungen|hope|မျှော်လင့်ချက်||||
-*n|der Autor|Autoren|author|စာရေးဆရာ||||
-*adv|vorne||at the front|ရှေ့မှာ||||
-*v|schlagen|schlägt, hat geschlagen|to hit; to beat|ရိုက်တယ်||||
-*n|die Erklärung|Erklärungen|explanation|ရှင်းလင်းချက်||||
-*n|der Umgang|Sg.|dealing with, handling|ကိုင်တွယ်ပုံ||||
-*v|gucken|guckt, hat geguckt|to look, to watch|ကြည့်တယ် (အပြော)||||
-*v|geraten|gerät, ist geraten|to get into|(အခြေအနေ) ထဲ ရောက်သွားတယ်||||
-*n|das Update|Updates|update|အပ်ဒိတ်||||
-*n|der Profi|Profis|pro|ကျွမ်းကျင်သူ||||
-*n|der Experte|Experten|expert|ကျွမ်းကျင်သူ||||
-*adj|korrekt||correct|မှန်ကန်တယ်||||
-*n|das Medium|Medien|medium; (Pl.) media|မီဒီယာ||||
-*v|packen|packt, hat gepackt|to pack|ထုပ်ပိုးတယ်||||
-*n|der Filter|Filter|filter|စစ်ထုတ်ကိရိယာ||||
-*n|der Knopf|Knöpfe|button|ခလုတ်၊ ကြယ်သီး||||
-*adj|individuell||individual|တစ်ဦးချင်း||||
-*n|das Japanisch|Sg.|Japanese (language)|ဂျပန်ဘာသာ||||
-*n|das Kompliment|Komplimente|compliment|ချီးမွမ်းစကား||||
-*n|der VHS-Kurs|VHS-Kurse|adult-education course|လူကြီးပညာရေး (VHS) သင်တန်း||||
-*v|weg·werfen|wirft weg, hat weggeworfen|to throw away|လွှင့်ပစ်တယ်||||
-*n|die Lücke|Lücken|gap|ကွက်လပ်||||
-*n|die Landkarte|Landkarten|map|မြေပုံ||||
-*n|die Suchmaschine|Suchmaschinen|search engine|ရှာဖွေရေး အင်ဂျင်||||
-*n|der Toaster|Toaster|toaster|ပေါင်မုန့်ကင်စက်||||
-*n|das Reiseziel|Reiseziele|destination|ခရီးပန်းတိုင်||||
-*n|das Kinderbuch|Kinderbücher|children's book|ကလေးစာအုပ်||||
-*n|die Teilnehmerzahl|Teilnehmerzahlen|number of participants|ပါဝင်သူ အရေအတွက်||||
-*n|das Gartenhaus|Gartenhäuser|garden shed|ဥယျာဉ်ထဲက အိမ်ငယ်||||
-*n|das Ladegerät|Ladegeräte|charger|အားသွင်းကြိုး||||
-*n|der Cappuccino|Cappuccinos|cappuccino|ကာပူချီနို||||
-*n|der Konjunktiv|Konjunktive|subjunctive|Konjunktiv (ဆန္ဒပြပုံစံ)||||
-*adj|indisch||Indian|အိန္ဒိယ||||
-*n|der Traumjob|Traumjobs|dream job|အိပ်မက်အလုပ်||||
-*n|das Regenwetter|Sg.|rainy weather|မိုးရာသီဥတု||||
-*n|der Berufswunsch|Berufswünsche|career aspiration|လုပ်ချင်တဲ့ အလုပ်အကိုင်||||
-*n|der Tanzkurs|Tanzkurse|dance class|အကသင်တန်း||||
-*n|das Lernziel|Lernziele|learning goal|သင်ယူမှု ပန်းတိုင်||||
+*conj|damit||so that|…အောင်|Ich lerne viel, damit ich die Prüfung schaffe.|||
+*v|statt·finden|findet statt, hat stattgefunden|to take place|ကျင်းပတယ်၊ ဖြစ်တယ်|Wann findet der Kurs statt?|||
+*adv|bzw. (beziehungsweise)||or; respectively|သို့မဟုတ်|Schreiben Sie Ihre Wünsche bzw. Vorlieben.|||
+*adj|egal||all the same|ဘာဖြစ်ဖြစ် ရတယ်|Das ist mir egal.|||
+*adv|rund (um)||around, about; all about|ခန့်၊ …နဲ့ ပတ်သက်တဲ့|Ich kenne Wörter rund um eine Party.|||
+*prep|ans (= an das)||to the|(an + das) …ဆီ|Im Sommer fahren wir ans Meer.|||
+*n|die Natur|Sg.|nature|သဘာဝ|Ich bin gern in der Natur.|||
+*n|die Hoffnung|Hoffnungen|hope|မျှော်လင့်ချက်|Ich habe Hoffnung.|||
+*n|der Autor|Autoren|author|စာရေးဆရာ|Der Autor liest aus seinem Buch.|||
+*adv|vorne||at the front|ရှေ့မှာ|Die Landkarte ist vorne im Buch.|||
+*v|schlagen|schlägt, hat geschlagen|to hit; to beat|ရိုက်တယ်|Schlagen Sie das Buch auf.|||
+*n|die Erklärung|Erklärungen|explanation|ရှင်းလင်းချက်|Danke für die Erklärung!|||
+*n|der Umgang|Sg.|dealing with, handling|ကိုင်တွယ်ပုံ|Ich lerne den Umgang mit Apps.|||
+*v|gucken|guckt, hat geguckt|to look, to watch|ကြည့်တယ် (အပြော)|Guck mal, das war in Italien!|||
+*v|geraten|gerät, ist geraten|to get into|(အခြေအနေ) ထဲ ရောက်သွားတယ်|Hast du richtig geraten?|||
+*n|das Update|Updates|update|အပ်ဒိတ်|Es gibt ein neues Update.|||
+*n|der Profi|Profis|pro|ကျွမ်းကျင်သူ|Sie ist ein Profi am Computer.|||
+*n|der Experte|Experten|expert|ကျွမ်းကျင်သူ|Der Experte zeigt, wie es geht.|||
+*adj|korrekt||correct|မှန်ကန်တယ်|Achten Sie auf die korrekte Form.|||
+*n|das Medium|Medien|medium; (Pl.) media|မီဒီယာ|Medien und Technik sind heute wichtig.|||
+*n|der Filter|Filter|filter|စစ်ထုတ်ကိရိယာ|Das Foto hat einen Filter.|||
+*n|der Knopf|Knöpfe|button|ခလုတ်၊ ကြယ်သီး|An meinem Hemd fehlt ein Knopf.|||
+*adj|individuell||individual|တစ်ဦးချင်း|Jeder hat individuelle Lernziele.|||
+*n|das Japanisch|Sg.|Japanese (language)|ဂျပန်ဘာသာ|Ich möchte Japanisch lernen.|||
+*n|das Kompliment|Komplimente|compliment|ချီးမွမ်းစကား|Danke für das Kompliment!|||
+*n|der VHS-Kurs|VHS-Kurse|adult-education course|လူကြီးပညာရေး (VHS) သင်တန်း|Ich mache einen VHS-Kurs.|||
+*v|weg·werfen|wirft weg, hat weggeworfen|to throw away|လွှင့်ပစ်တယ်|Wirf die Kamera nicht weg!|||
+*n|die Lücke|Lücken|gap|ကွက်လပ်|Ergänzen Sie die Lücken.|||
+*n|die Landkarte|Landkarten|map|မြေပုံ|Sehen Sie die Landkarte an.|||
+*n|die Suchmaschine|Suchmaschinen|search engine|ရှာဖွေရေး အင်ဂျင်|Suchen Sie das Wort mit einer Suchmaschine.|||
+*n|der Toaster|Toaster|toaster|ပေါင်မုန့်ကင်စက်|Mein Toaster funktioniert nicht mehr.|||
+*n|das Reiseziel|Reiseziele|destination|ခရီးပန်းတိုင်|Was ist dein Reiseziel?|||
+*n|das Kinderbuch|Kinderbücher|children's book|ကလေးစာအုပ်|Das Kinderbuch ist lustig.|||
+*n|die Teilnehmerzahl|Teilnehmerzahlen|number of participants|ပါဝင်သူ အရေအတွက်|Die Teilnehmerzahl ist maximal acht.|||
+*n|das Gartenhaus|Gartenhäuser|garden shed|ဥယျာဉ်ထဲက အိမ်ငယ်|Wir sitzen im Gartenhaus.|||
+*n|das Ladegerät|Ladegeräte|charger|အားသွင်းကြိုး|Bring dein Ladegerät mit.|||
+*n|der Cappuccino|Cappuccinos|cappuccino|ကာပူချီနို|Ich trinke einen Cappuccino.|||
+*n|der Konjunktiv|Konjunktive|subjunctive|Konjunktiv (ဆန္ဒပြပုံစံ)|„Ich würde gern …“ ist Konjunktiv II.|||
+*adj|indisch||Indian|အိန္ဒိယ|Ich koche gern indisch.|||
+*n|der Traumjob|Traumjobs|dream job|အိပ်မက်အလုပ်|Das ist mein Traumjob!|||
+*n|das Regenwetter|Sg.|rainy weather|မိုးရာသီဥတု|Was machen wir bei Regenwetter?|||
+*n|der Berufswunsch|Berufswünsche|career aspiration|လုပ်ချင်တဲ့ အလုပ်အကိုင်|Was ist dein Berufswunsch?|||
+*n|der Tanzkurs|Tanzkurse|dance class|အကသင်တန်း|Unser Tanzkurs ist super.|||
+*n|das Lernziel|Lernziele|learning goal|သင်ယူမှု ပန်းတိုင်|Was ist Ihr Lernziel?|||
+*v|planen|plant, hat geplant|to plan|စီစဉ်တယ်|Mit der App kann man einen Weg planen.|||

@@ -82,19 +82,18 @@ adj|vegetarisch||vegetarian|သက်သတ်လွတ်|Ich esse vegetarisch.
 +n|die Speisekarte|Speisekarten|menu|မီနူး|Die Speisekarte, bitte.|Speise (အစား) + Karte|die Speise|bestellen
 
 # --- Aus Texten & Übungen dieser Lektion (nicht im Lernwortschatz) ---
-*adv|dafür||for it; instead|အဲဒါအတွက်||||
-*n|der Typ|Typen|type; guy|အမျိုးအစား၊ (အပြော) ကောင်||||
-*adv|total||totally|လုံးဝ||||
-*n|die Kategorie|Kategorien|category|အမျိုးအစား||||
-*n|die Summe|Summen|sum, total|စုစုပေါင်း||||
-*v|kontrollieren|kontrolliert, hat kontrolliert|to check|စစ်ဆေးတယ်||||
-*n|der Plural|Plurale|plural|အများကိန်း||||
-*n|die Ananas|Ananas|pineapple|နာနတ်သီး||||
-*v|würfeln|würfelt, hat gewürfelt|to roll the dice|အံစာတုံး ပစ်တယ်||||
-*adj|blitzschnell||lightning fast|လျှပ်စီးလို မြန်တယ်||||
-*n|der Kartoffelsalat|Kartoffelsalate|potato salad|အာလူးသုပ်||||
-*n|die Kartoffelsuppe|Kartoffelsuppen|potato soup|အာလူးဟင်းချို||||
-*n|der Eistee|Eistees|iced tea|ရေခဲလက်ဖက်ရည်||||
-*n|der Cheeseburger|Cheeseburger|cheeseburger|ချိစ်ဘာဂါ||||
-*n|der Milchkaffee|Milchkaffees|milky coffee|နို့ကော်ဖီ||||
-*n|der Obstsalat|Obstsalate|fruit salad|သစ်သီးသုပ်||||
+*adv|dafür||for it; instead|အဲဒါအတွက်|Ich habe keine Milch, dafür habe ich Saft.|||
+*n|der Typ|Typen|type; guy|အမျိုးအစား၊ (အပြော) ကောင်|Was für ein Frühstückstyp bist du?|||
+*adv|total||totally|လုံးဝ|Das ist total lecker!|||
+*n|die Kategorie|Kategorien|category|အမျိုးအစား|Sortieren Sie die Lebensmittel nach Kategorien.|||
+*n|die Summe|Summen|sum, total|စုစုပေါင်း|Die Summe ist 12 Euro.|||
+*v|kontrollieren|kontrolliert, hat kontrolliert|to check|စစ်ဆေးတယ်|Kontrollieren Sie die Rechnung.|||
+*n|der Plural|Plurale|plural|အများကိန်း|Der Plural von „Apfel“ ist „Äpfel“.|||
+*n|die Ananas|Ananas|pineapple|နာနတ်သီး|Die Ananas kostet zwei Euro.|||
+*adj|blitzschnell||lightning fast|လျှပ်စီးလို မြန်တယ်|Er antwortet blitzschnell.|||
+*n|der Kartoffelsalat|Kartoffelsalate|potato salad|အာလူးသုပ်|Zum Grillen gibt es Kartoffelsalat.|||
+*n|die Kartoffelsuppe|Kartoffelsuppen|potato soup|အာလူးဟင်းချို|Die Kartoffelsuppe ist heiß.|||
+*n|der Eistee|Eistees|iced tea|ရေခဲလက်ဖက်ရည်|Im Sommer trinke ich Eistee.|||
+*n|der Cheeseburger|Cheeseburger|cheeseburger|ချိစ်ဘာဂါ|Ich nehme einen Cheeseburger und Pommes.|||
+*n|der Milchkaffee|Milchkaffees|milky coffee|နို့ကော်ဖီ|Einen Milchkaffee, bitte.|||
+*n|der Obstsalat|Obstsalate|fruit salad|သစ်သီးသုပ်|Zum Nachtisch gibt es Obstsalat.|||

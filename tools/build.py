@@ -312,9 +312,9 @@ if os.path.exists('data/book_tokens.json'):
         for alt in re.split(r'[/,]', e['lemma']):
             toks = [fold(t) for t in re.findall(r"[A-Za-zÄÖÜäöüß]+", alt) if t.lower() not in STOP and len(t) > 1]
             if toks: alts.append(toks)
-        m = re.match(r'^(?:\(sich\) )?(\w+)·(\w+)$', e['de'])
-        if m: alts.append([fold(m.group(1)), fold(m.group(2))])  # separable verb split in the sentence: "rufe … an"
         e['seen'] = [n for n, keys in sorted(BT.items()) if any(all(t in keys for t in a) for a in alts)]
+        if e['src'] == 'text' and e['ch'] not in e['seen']:
+            e['seen'] = sorted(e['seen'] + [e['ch']])  # picked from this lesson's pages by hand
 
 # global frequency rank
 for rank, e in enumerate(sorted(final, key=lambda e: -e['z']), 1):

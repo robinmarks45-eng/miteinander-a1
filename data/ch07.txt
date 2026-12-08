@@ -76,41 +76,39 @@ pron|man||one / you (general)|လူတွေ (အထွေထွေ)|Im Kurs te
 +adj|sonnig||sunny|နေသာ|Heute ist es sonnig.|Sonne + -ig|die Sonne|bewölkt
 
 # --- Aus Texten & Übungen dieser Lektion (nicht im Lernwortschatz) ---
-*pron|jemand||someone|တစ်စုံတစ်ယောက်||||
-*adv|darüber||about it; above it|အဲဒီအကြောင်း||||
-*n|die Folge|Folgen|episode; consequence|အပိုင်း (ဇာတ်လမ်းတွဲ)၊ အကျိုးဆက်||||
-*adv|nämlich||namely, you see|ဘာလို့လဲဆိုတော့||||
-*n|die Region|Regionen|region|ဒေသ||||
-*adj|aktuell||current, latest|လက်ရှိ၊ နောက်ဆုံးရ||||
-*n|der Teilnehmer|Teilnehmer|participant|ပါဝင်သူ||||
-*v|hängen|hängt, hat gehangen/gehängt|to hang|ချိတ်တယ်၊ ချိတ်ထားတယ်||||
-*intj|tja||well …|ကဲ … ဘယ်လိုပြောရမလဲ||||
-*n|der Papa|Papas|dad|ဖေဖေ||||
-*n|die Wolle|Sg.|wool|သိုးမွေး||||
-*n|der Dialog|Dialoge|dialogue|အပြန်အလှန်စကားပြော||||
-*n|die Fähigkeit|Fähigkeiten|ability|စွမ်းရည်||||
-*n|die Behauptung|Behauptungen|claim, statement|ပြောဆိုချက်||||
-*adj|zeitlich||in terms of time|အချိန်အရ||||
-*v|an·geben|gibt an, hat angegeben|to state, to give (info)|ဖော်ပြတယ်||||
-*v|bewerten|bewertet, hat bewertet|to rate, to assess|အဆင့်သတ်မှတ်တယ်||||
-*n|der Reporter|Reporter|reporter|သတင်းထောက်||||
-*n|die Jahreszeit|Jahreszeiten|season|ရာသီ||||
-*n|die Zeichnung|Zeichnungen|drawing|ပုံ (ဆွဲထားတဲ့)||||
-*v|an·wenden|wendet an, hat angewendet|to apply, to use|အသုံးချတယ်||||
-*n|der Applaus|Sg.|applause|လက်ခုပ်သံ||||
-*n|das Menü|Menüs|set menu; menu|ထမင်းဟင်း အစုံ၊ မီနူး||||
-*n|der Rollstuhl|Rollstühle|wheelchair|ဘီးတပ်ကုလားထိုင်||||
-*v|benennen|benennt, hat benannt|to name|အမည်တပ်တယ်||||
-*n|die Marmelade|Marmeladen|jam|ယို||||
-*n|das Zertifikat|Zertifikate|certificate|လက်မှတ် (အောင်လက်မှတ်)||||
-*n|das Diagramm|Diagramme|chart, diagram|ဂရပ်၊ ပုံကြမ်း||||
-*n|der Zeitungsartikel|Zeitungsartikel|newspaper article|သတင်းစာ ဆောင်းပါး||||
-*n|der Wetterbericht|Wetterberichte|weather report|မိုးလေဝသ သတင်း||||
-*adj|-jährig||… years old (e.g. 30-jährig)|… နှစ်အရွယ်||||
-*n|die Karotte|Karotten|carrot|မုန်လာဥနီ||||
-*n|die Pinnwand|Pinnwände|pinboard|ကြော်ငြာဘုတ်||||
-*n|der Traumberuf|Traumberufe|dream job|အိပ်မက်အလုပ်||||
-*n|der Milchreis|Sg.|rice pudding|နို့ထမင်း||||
-*n|die Rosine|Rosinen|raisin|စပျစ်သီးခြောက်||||
-*n|der Wochenplan|Wochenpläne|weekly plan|အပတ်စဉ် အစီအစဉ်||||
-*n|Vietnam|Sg.|Vietnam|ဗီယက်နမ်||||
+*pron|jemand||someone|တစ်စုံတစ်ယောက်|Ist jemand zu Hause?|||
+*adv|darüber||about it; above it|အဲဒီအကြောင်း|Wir sprechen darüber.|||
+*n|die Folge|Folgen|episode; consequence|အပိုင်း (ဇာတ်လမ်းတွဲ)၊ အကျိုးဆက်|Ich sehe die neue Folge heute Abend.|||
+*adv|nämlich||namely, you see|ဘာလို့လဲဆိုတော့|Ich bleibe zu Hause, es regnet nämlich.|||
+*n|die Region|Regionen|region|ဒေသ|In der Region regnet es viel.|||
+*adj|aktuell||current, latest|လက်ရှိ၊ နောက်ဆုံးရ|Hier ist das aktuelle Wetter.|||
+*n|der Teilnehmer|Teilnehmer|participant|ပါဝင်သူ|Der Kurs hat zwölf Teilnehmer.|||
+*intj|tja||well …|ကဲ … ဘယ်လိုပြောရမလဲ|Tja, das Wetter ist schlecht.|||
+*n|der Papa|Papas|dad|ဖေဖေ|Mein Papa kocht heute.|||
+*n|der Dialog|Dialoge|dialogue|အပြန်အလှန်စကားပြော|Hören Sie den Dialog.|||
+*n|die Fähigkeit|Fähigkeiten|ability|စွမ်းရည်|Welche Fähigkeiten hast du?|||
+*n|die Behauptung|Behauptungen|claim, statement|ပြောဆိုချက်|Ist die Behauptung richtig oder falsch?|||
+*adj|zeitlich||in terms of time|အချိန်အရ|Zeitlich geht es leider nicht.|||
+*v|an·geben|gibt an, hat angegeben|to state, to give (info)|ဖော်ပြတယ်|Geben Sie Ihren Namen an.|||
+*v|bewerten|bewertet, hat bewertet|to rate, to assess|အဆင့်သတ်မှတ်တယ်|Bewerten Sie das Hotel.|||
+*n|der Reporter|Reporter|reporter|သတင်းထောက်|Der Reporter spricht mit Hoa.|||
+*n|die Jahreszeit|Jahreszeiten|season|ရာသီ|Welche Jahreszeit magst du?|||
+*n|die Zeichnung|Zeichnungen|drawing|ပုံ (ဆွဲထားတဲ့)|Die Zeichnung ist schön.|||
+*v|an·wenden|wendet an, hat angewendet|to apply, to use|အသုံးချတယ်|Wenden Sie die Regel an.|||
+*n|der Applaus|Sg.|applause|လက်ခုပ်သံ|Applaus für Hoa!|||
+*n|das Menü|Menüs|set menu; menu|ထမင်းဟင်း အစုံ၊ မီနူး|Das Menü kostet 9,50 Euro.|||
+*n|der Rollstuhl|Rollstühle|wheelchair|ဘီးတပ်ကုလားထိုင်|Mein Opa sitzt im Rollstuhl.|||
+*v|benennen|benennt, hat benannt|to name|အမည်တပ်တယ်|Benennen Sie die Bilder.|||
+*n|die Marmelade|Marmeladen|jam|ယို|Ich esse Brot mit Marmelade.|||
+*n|das Zertifikat|Zertifikate|certificate|လက်မှတ် (အောင်လက်မှတ်)|Am Ende bekommen Sie ein Zertifikat.|||
+*n|das Diagramm|Diagramme|chart, diagram|ဂရပ်၊ ပုံကြမ်း|Das Diagramm zeigt das Wetter.|||
+*n|der Zeitungsartikel|Zeitungsartikel|newspaper article|သတင်းစာ ဆောင်းပါး|Lesen Sie den Zeitungsartikel.|||
+*n|der Wetterbericht|Wetterberichte|weather report|မိုးလေဝသ သတင်း|Hörst du den Wetterbericht?|||
+*adj|-jährig||… years old (e.g. 30-jährig)|… နှစ်အရွယ်|Der 30-jährige Mann ist Koch.|||
+*n|die Karotte|Karotten|carrot|မုန်လာဥနီ|Kaninchen essen gern Karotten.|||
+*n|die Pinnwand|Pinnwände|pinboard|ကြော်ငြာဘုတ်|Der Zettel hängt an der Pinnwand.|||
+*n|der Traumberuf|Traumberufe|dream job|အိပ်မက်အလုပ်|Mein Traumberuf ist Pilotin.|||
+*n|der Milchreis|Sg.|rice pudding|နို့ထမင်း|Die Kinder essen gern Milchreis.|||
+*n|die Rosine|Rosinen|raisin|စပျစ်သီးခြောက်|Im Kuchen sind Rosinen.|||
+*n|der Wochenplan|Wochenpläne|weekly plan|အပတ်စဉ် အစီအစဉ်|Schreib den Termin in den Wochenplan.|||
+*n|Vietnam|Sg.|Vietnam|ဗီယက်နမ်|Hoa kommt aus Vietnam.|||

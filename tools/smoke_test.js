@@ -17,7 +17,7 @@ let fail = 0; const ok = (c, m) => { console.log((c ? 'PASS ' : 'FAIL ') + m); i
   const $ = s => w.document.querySelector(s), $$ = s => [...w.document.querySelectorAll(s)];
   const click = el => el.dispatchEvent(new w.MouseEvent('click', { bubbles: true }));
   const tick = () => new Promise(r => setTimeout(r, 30));
-  ok(/1815 words/.test($('#sub').textContent) && /Text\/Übung 564/.test($('#sub').textContent), 'loads 1815 words (564 from lesson texts)');
+  ok(/1791 words/.test($('#sub').textContent) && /Text\/Übung 540/.test($('#sub').textContent), 'loads 1791 words (540 from lesson texts)');
   ok($$('.row').length === 60, 'list renders 60 rows');
   // search umlaut-insensitive
   const q = $('#q'); const search = v => { q.value = v; q.dispatchEvent(new w.Event('input', { bubbles: true })) };

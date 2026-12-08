@@ -53,23 +53,22 @@ adj|verwitwet||widowed|မုဆိုးဖို/မ|Bruno ist verwitwet.|Witw
 +n|der/die Bekannte|Bekannten|acquaintance|အသိ|Er ist ein Bekannter von mir.|bekannt (သိ) → Bekannte|kennen, bekannt|Adjektiv-Nomen
 
 # --- Aus Texten & Übungen dieser Lektion (nicht im Lernwortschatz) ---
-*n|die Liebe|Sg.|love|အချစ်||||
-*adj|deutlich||clear|ရှင်းရှင်းလင်းလင်း||||
-*adv|jeweils||each, respectively|တစ်ခုချင်းစီ||||
-*adj|cool||cool|မိုက်တယ်||||
-*n|der Unterschied|Unterschiede|difference|ကွာခြားချက်||||
-*n|die Mama|Mamas|mum|မေမေ||||
-*adj|gefährlich||dangerous|အန္တရာယ်များတယ်||||
-*n|das Geheimnis|Geheimnisse|secret|လျှို့ဝှက်ချက်||||
-*adj|negativ||negative|အနုတ်လက္ခဏာ||||
-*n|der Gegenstand|Gegenstände|object, thing|ပစ္စည်း||||
-*q|worüber||about what|ဘာအကြောင်း||||
-*v|betonen|betont, hat betont|to stress, to emphasise|အလေးပေး (အသံ) ပြောတယ်||||
-*n|das Tattoo|Tattoos|tattoo|တက်တူး||||
-*n|das Piercing|Piercings|piercing|ဖောက်ထားတဲ့ နားကပ် စသည်||||
-*n|der Stammbaum|Stammbäume|family tree|မျိုးရိုးပင်||||
-*v|nicken|nickt, hat genickt|to nod|ခေါင်းညိတ်တယ်||||
-*n|die Silbe|Silben|syllable|ဝဏ္ဏ||||
-*n|der Genitiv|Genitive|genitive|Genitiv (သမ္ဗန္ဓ)||||
-*n|Belgien|Sg.|Belgium|ဘယ်လ်ဂျီယံ||||
-*n|Äthiopien|Sg.|Ethiopia|အီသီယိုးပီးယား||||
+*n|die Liebe|Sg.|love|အချစ်|Liebe Grüße, deine Luna.|||
+*adj|deutlich||clear|ရှင်းရှင်းလင်းလင်း|Sprechen Sie bitte deutlich.|||
+*adv|jeweils||each, respectively|တစ်ခုချင်းစီ|Jeweils zwei Personen arbeiten zusammen.|||
+*adj|cool||cool|မိုက်တယ်|Dein Tattoo ist cool!|||
+*n|der Unterschied|Unterschiede|difference|ကွာခြားချက်|Was ist der Unterschied?|||
+*n|die Mama|Mamas|mum|မေမေ|Meine Mama heißt Mona.|||
+*adj|gefährlich||dangerous|အန္တရာယ်များတယ်|Das ist nicht gefährlich.|||
+*n|das Geheimnis|Geheimnisse|secret|လျှို့ဝှက်ချက်|Das ist ein Geheimnis!|||
+*adj|negativ||negative|အနုတ်လက္ခဏာ|Die Antwort ist negativ.|||
+*n|der Gegenstand|Gegenstände|object, thing|ပစ္စည်း|Welcher Gegenstand ist das?|||
+*q|worüber||about what|ဘာအကြောင်း|Worüber sprecht ihr?|||
+*v|betonen|betont, hat betont|to stress, to emphasise|အလေးပေး (အသံ) ပြောတယ်|Betonen Sie das Wort richtig.|||
+*n|das Tattoo|Tattoos|tattoo|တက်တူး|Samir hat ein Tattoo.|||
+*n|das Piercing|Piercings|piercing|ဖောက်ထားတဲ့ နားကပ် စသည်|Meine Schwester hat ein Piercing.|||
+*n|der Stammbaum|Stammbäume|family tree|မျိုးရိုးပင်|Zeichnen Sie Ihren Stammbaum.|||
+*n|die Silbe|Silben|syllable|ဝဏ္ဏ|„Fa-mi-lie“ hat drei Silben.|||
+*n|der Genitiv|Genitive|genitive|Genitiv (သမ္ဗန္ဓ)|„Samirs Bruder“ ist Genitiv.|||
+*n|Belgien|Sg.|Belgium|ဘယ်လ်ဂျီယံ|Brüssel ist in Belgien.|||
+*n|Äthiopien|Sg.|Ethiopia|အီသီယိုးပီးယား|Meine Familie lebt in Äthiopien.|||

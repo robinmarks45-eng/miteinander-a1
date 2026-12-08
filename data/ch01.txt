@@ -47,54 +47,54 @@ n|Europa|Sg. (das)|Europe|ဥရောပ|Er kommt aus Europa.|English Europe|de
 +n|das Land|Länder|country / land|နိုင်ငံ၊ ကျေးလက်|Aus welchem Land kommen Sie?|"land" နဲ့ တူ|Deutschland, das Herkunftsland, das Ausland|↔ die Stadt
 
 # --- Aus Texten & Übungen dieser Lektion (nicht im Lernwortschatz) ---
-*pron|jeder, jede, jedes||every, each|… တိုင်း၊ … တိုင်း||||
-*intj|ach||oh, ah|အော်||||
-*v|wählen|wählt, hat gewählt|to choose; to dial|ရွေးတယ်၊ (ဖုန်းနံပါတ်) နှိပ်တယ်||||
-*n|das Programm|Programme|programme|အစီအစဉ်၊ ပရိုဂရမ်||||
-*adj|regelmäßig||regular|ပုံမှန်၊ မှန်မှန်||||
-*n|das Interview|Interviews|interview|အင်တာဗျူး||||
-*n|die Position|Positionen|position|နေရာ||||
-*n|das Radio|Radios|radio|ရေဒီယို||||
-*v|werfen|wirft, hat geworfen|to throw|ပစ်တယ်၊ ပစ်ပေါက်တယ်||||
-*v|lösen|löst, hat gelöst|to solve|ဖြေရှင်းတယ်||||
-*n|die Herkunft|Sg.|origin|မူလဇာတိ||||
-*n|die Tabelle|Tabellen|table, chart|ဇယား||||
-*v|vergleichen|vergleicht, hat verglichen|to compare|နှိုင်းယှဉ်တယ်||||
-*v|zeichnen|zeichnet, hat gezeichnet|to draw|ပုံဆွဲတယ်||||
-*v|raten|rät, hat geraten|to guess; to advise|ခန့်မှန်းတယ်၊ အကြံပေးတယ်||||
-*v|präsentieren|präsentiert, hat präsentiert|to present|တင်ပြတယ်||||
-*n|die Maus|Mäuse|mouse|ကြွက်၊ (ကွန်ပျူတာ) မောက်စ်||||
-*v|vermuten|vermutet, hat vermutet|to suppose, to guess|ထင်တယ်၊ ခန့်မှန်းတယ်||||
-*n|das Rätsel|Rätsel|puzzle, riddle|ပဟေဠိ||||
-*intj|aha||aha, I see|အော် ဟုတ်လား||||
-*n|der Podcast|Podcasts|podcast|ပေါ့ဒ်ကာစ်||||
-*v|zu·stimmen|stimmt zu, hat zugestimmt|to agree|သဘောတူတယ်||||
-*n|die Grammatik|Grammatiken|grammar|သဒ္ဒါ||||
-*n|die Rückseite|Rückseiten|back (side)|နောက်ကျော ဘက်||||
-*n|die Münze|Münzen|coin|အကြွေစေ့||||
-*v|mischen|mischt, hat gemischt|to mix, to shuffle|ရောတယ်၊ (ကတ်) ဖဲချတယ်||||
-*v|korrigieren|korrigiert, hat korrigiert|to correct|အမှားပြင်တယ်||||
-*n|das Plakat|Plakate|poster|ပိုစတာ||||
-*n|der Kontinent|Kontinente|continent|တိုက်||||
-*v|übersetzen|übersetzt, hat übersetzt|to translate|ဘာသာပြန်တယ်||||
-*n|die Aussprache|Aussprachen|pronunciation|အသံထွက်||||
-*n|die Begrüßung|Begrüßungen|greeting|နှုတ်ဆက်ခြင်း||||
-*n|die Verabschiedung|Verabschiedungen|saying goodbye|နှုတ်ဆက်ထွက်ခွာခြင်း||||
-*n|das Verb|Verben|verb|ကြိယာ||||
-*n|die Präposition|Präpositionen|preposition|ဝိဘတ် (Präposition)||||
-*n|die Konjugation|Konjugationen|conjugation|ကြိယာပုံစံပြောင်းခြင်း||||
-*v|variieren|variiert, hat variiert|to vary|ပြောင်းလဲ သုံးတယ်||||
-*n|die Mediathek|Mediatheken|media library (online)|မီဒီယာ စာကြည့်တိုက် (online)||||
-*n|die Playlist|Playlists|playlist|သီချင်းစာရင်း||||
-*n|der Livestream|Livestreams|livestream|တိုက်ရိုက်ထုတ်လွှင့်မှု||||
-*n|der Smiley|Smileys|smiley|ပြုံးမျက်နှာ သင်္ကေတ||||
-*n|die Lieblingsfarbe|Lieblingsfarben|favourite colour|အကြိုက်ဆုံး အရောင်||||
-*n|Afrika|Sg.|Africa|အာဖရိက||||
-*n|Amerika|Sg.|America|အမေရိက||||
-*n|Asien|Sg.|Asia|အာရှ||||
-*n|Südamerika|Sg.|South America|တောင်အမေရိက||||
-*n|Nordamerika|Sg.|North America|မြောက်အမေရိက||||
-*n|Griechenland|Sg.|Greece|ဂရိ||||
-*n|Brasilien|Sg.|Brazil|ဘရာဇီး||||
-*n|Israel|Sg.|Israel|အစ္စရေး||||
-*n|der Iran|Sg.|Iran|အီရန်||||
+*pron|jeder, jede, jedes||every, each|… တိုင်း၊ … တိုင်း|Jeder im Kurs sagt seinen Namen.|||
+*intj|ach||oh, ah|အော်|Ach so, jetzt verstehe ich.|||
+*v|wählen|wählt, hat gewählt|to choose; to dial|ရွေးတယ်၊ (ဖုန်းနံပါတ်) နှိပ်တယ်|Wählen Sie eine Person.|||
+*n|das Programm|Programme|programme|အစီအစဉ်၊ ပရိုဂရမ်|Was ist heute im Programm?|||
+*adj|regelmäßig||regular|ပုံမှန်၊ မှန်မှန်|Ich lerne regelmäßig Deutsch.|||
+*n|das Interview|Interviews|interview|အင်တာဗျူး|Machen Sie ein Interview im Kurs.|||
+*n|die Position|Positionen|position|နေရာ|Die Position ist richtig.|||
+*n|das Radio|Radios|radio|ရေဒီယို|Ich höre gern Radio.|||
+*v|werfen|wirft, hat geworfen|to throw|ပစ်တယ်၊ ပစ်ပေါက်တယ်|Werfen Sie den Ball.|||
+*v|lösen|löst, hat gelöst|to solve|ဖြေရှင်းတယ်|Kannst du das Rätsel lösen?|||
+*n|die Herkunft|Sg.|origin|မူလဇာတိ|Fragen Sie nach Name und Herkunft.|||
+*n|die Tabelle|Tabellen|table, chart|ဇယား|Ergänzen Sie die Tabelle.|||
+*v|vergleichen|vergleicht, hat verglichen|to compare|နှိုင်းယှဉ်တယ်|Vergleichen Sie im Kurs.|||
+*v|zeichnen|zeichnet, hat gezeichnet|to draw|ပုံဆွဲတယ်|Zeichnen Sie ein Bild.|||
+*v|raten|rät, hat geraten|to guess; to advise|ခန့်မှန်းတယ်၊ အကြံပေးတယ်|Rate mal: Wer ist das?|||
+*v|präsentieren|präsentiert, hat präsentiert|to present|တင်ပြတယ်|Präsentieren Sie Ihr Plakat.|||
+*v|vermuten|vermutet, hat vermutet|to suppose, to guess|ထင်တယ်၊ ခန့်မှန်းတယ်|Ich vermute, er kommt aus Italien.|||
+*n|das Rätsel|Rätsel|puzzle, riddle|ပဟေဠိ|Das Rätsel ist leicht.|||
+*intj|aha||aha, I see|အော် ဟုတ်လား|Aha, du kommst aus Wien!|||
+*n|der Podcast|Podcasts|podcast|ပေါ့ဒ်ကာစ်|Ich höre einen Podcast auf Deutsch.|||
+*v|zu·stimmen|stimmt zu, hat zugestimmt|to agree|သဘောတူတယ်|Ich stimme dir zu.|||
+*n|die Grammatik|Grammatiken|grammar|သဒ္ဒါ|Die Grammatik ist nicht schwer.|||
+*n|die Rückseite|Rückseiten|back (side)|နောက်ကျော ဘက်|Schreiben Sie die Antwort auf die Rückseite.|||
+*n|die Münze|Münzen|coin|အကြွေစေ့|Ich habe eine Münze: zwei Euro.|||
+*v|mischen|mischt, hat gemischt|to mix, to shuffle|ရောတယ်၊ (ကတ်) ဖဲချတယ်|Mischen Sie die Kärtchen.|||
+*v|korrigieren|korrigiert, hat korrigiert|to correct|အမှားပြင်တယ်|Die Lehrerin korrigiert den Text.|||
+*n|das Plakat|Plakate|poster|ပိုစတာ|Wir machen ein Plakat.|||
+*n|der Kontinent|Kontinente|continent|တိုက်|Afrika ist ein Kontinent.|||
+*v|übersetzen|übersetzt, hat übersetzt|to translate|ဘာသာပြန်တယ်|Übersetzen Sie das Wort.|||
+*n|die Aussprache|Aussprachen|pronunciation|အသံထွက်|Die Aussprache ist wichtig.|||
+*n|die Begrüßung|Begrüßungen|greeting|နှုတ်ဆက်ခြင်း|„Guten Tag“ ist eine Begrüßung.|||
+*n|die Verabschiedung|Verabschiedungen|saying goodbye|နှုတ်ဆက်ထွက်ခွာခြင်း|„Tschüss“ ist eine Verabschiedung.|||
+*n|das Verb|Verben|verb|ကြိယာ|„Kommen“ ist ein Verb.|||
+*n|die Präposition|Präpositionen|preposition|ဝိဘတ် (Präposition)|„Aus“ ist eine Präposition.|||
+*n|die Konjugation|Konjugationen|conjugation|ကြိယာပုံစံပြောင်းခြင်း|Lernen Sie die Konjugation von „sein“.|||
+*v|variieren|variiert, hat variiert|to vary|ပြောင်းလဲ သုံးတယ်|Variieren Sie den Dialog.|||
+*n|die Mediathek|Mediatheken|media library (online)|မီဒီယာ စာကြည့်တိုက် (online)|Den Film gibt es in der Mediathek.|||
+*n|die Playlist|Playlists|playlist|သီချင်းစာရင်း|Das ist meine Playlist.|||
+*n|der Livestream|Livestreams|livestream|တိုက်ရိုက်ထုတ်လွှင့်မှု|Ich sehe das Konzert im Livestream.|||
+*n|der Smiley|Smileys|smiley|ပြုံးမျက်နှာ သင်္ကေတ|Sie schreibt einen Smiley in die Nachricht.|||
+*n|die Lieblingsfarbe|Lieblingsfarben|favourite colour|အကြိုက်ဆုံး အရောင်|Meine Lieblingsfarbe ist Blau.|||
+*n|Afrika|Sg.|Africa|အာဖရိက|Amadou kommt aus Afrika.|||
+*n|Amerika|Sg.|America|အမေရိက|Mein Bruder lebt in Amerika.|||
+*n|Asien|Sg.|Asia|အာရှ|Vietnam ist in Asien.|||
+*n|Südamerika|Sg.|South America|တောင်အမေရိက|Brasilien ist in Südamerika.|||
+*n|Nordamerika|Sg.|North America|မြောက်အမေရိက|Kanada ist in Nordamerika.|||
+*n|Griechenland|Sg.|Greece|ဂရိ|Ich komme aus Griechenland.|||
+*n|Brasilien|Sg.|Brazil|ဘရာဇီး|Luis kommt aus Brasilien.|||
+*n|Israel|Sg.|Israel|အစ္စရေး|Sie wohnt in Israel.|||
+*n|der Iran|Sg.|Iran|အီရန်|Er kommt aus dem Iran.|||
+*v|hängen|hängt, hat gehangen/gehängt|to hang|ချိတ်တယ်၊ ချိတ်ထားတယ်|Hängen Sie Ihr Plakat an die Wand.|||

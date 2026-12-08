@@ -69,33 +69,34 @@ n|die Antwort|Antworten|answer|အဖြေ|Die Antwort ist: Ja.|ant- + Wort (�
 +adv|morgen||tomorrow|မနက်ဖြန်|Bis morgen!|der Morgen (မနက်) → နောက်မနက် = မနက်ဖြန်|übermorgen|heute, gestern
 
 # --- Aus Texten & Übungen dieser Lektion (nicht im Lernwortschatz) ---
-*prep|beim (= bei dem)||at the|(bei + dem) …မှာ၊ …လုပ်နေတုန်း||||
-*prep|ins (= in das)||into the|(in + das) …ထဲကို||||
-*adv|sonst||otherwise; else|မဟုတ်ရင်၊ တခြား||||
-*n|das Stück|Stücke|piece|အပိုင်း၊ အတုံး||||
-*n|die Linie|Linien|line|မျဉ်း၊ (ဘတ်စ်) လိုင်း||||
-*intj|hey||hey|ဟေး||||
-*intj|wow||wow|ဝိုး||||
-*n|die Sekunde|Sekunden|second|စက္ကန့်||||
-*n|die Reihenfolge|Reihenfolgen|order, sequence|အစီအစဉ်||||
-*n|die Uhrzeit|Uhrzeiten|time (of day)|အချိန် (နာရီ)||||
-*n|die Aktivität|Aktivitäten|activity|လုပ်ဆောင်ချက်||||
-*v|vor·schlagen|schlägt vor, hat vorgeschlagen|to suggest|အကြံပြုတယ်||||
-*pron|manch-||some, many a|တချို့||||
-*n|die Vorliebe|Vorlieben|preference|နှစ်သက်မှု||||
-*n|der Fragebogen|Fragebogen|questionnaire|မေးခွန်းလွှာ||||
-*n|die Notiz|Notizen|note|မှတ်စု||||
-*intj|juhu||yay!|ဟေး ပျော်လိုက်တာ||||
-*intj|oje||oh dear|အို ဒုက္ခ||||
-*n|die Tageszeit|Tageszeiten|time of day|နေ့၏ အချိန်ပိုင်း (မနက်/ညနေ)||||
-*n|der Samstagabend|Samstagabende|Saturday evening (Wochentag + Tageszeit)|စနေ ညနေ (နေ့ + အချိန်ပိုင်း ပေါင်း)||||
-*v|(sich) verabreden|verabredet sich, hat sich verabredet|to arrange to meet|ချိန်းတယ်||||
-*n|der Vokal|Vokale|vowel|သရ||||
-*n|der Apfelsaft|Apfelsäfte|apple juice|ပန်းသီးဖျော်ရည်||||
-*n|der Wochentag|Wochentage|day of the week|ရက်သတ္တပတ်ထဲက နေ့||||
-*n|das Häkchen|Häkchen|tick (✓)|အမှန်ခြစ် (✓)||||
-*n|der Ruhetag|Ruhetage|closing day|ပိတ်ရက်||||
-*n|die Einkaufsliste|Einkaufslisten|shopping list|ဈေးဝယ်စာရင်း||||
-*n|der Blumenladen|Blumenläden|flower shop|ပန်းဆိုင်||||
-*n|die Tomatensuppe|Tomatensuppen|tomato soup|ခရမ်းချဉ်သီး ဟင်းချို||||
-*n|das Lieblingsgetränk|Lieblingsgetränke|favourite drink|အကြိုက်ဆုံး အချိုရည်/သောက်စရာ||||
+*prep|beim (= bei dem)||at the|(bei + dem) …မှာ၊ …လုပ်နေတုန်း|Ich bin beim Arzt.|||
+*prep|ins (= in das)||into the|(in + das) …ထဲကို|Gehen wir ins Kino?|||
+*adv|sonst||otherwise; else|မဟုတ်ရင်၊ တခြား|Hast du sonst noch Fragen?|||
+*n|das Stück|Stücke|piece|အပိုင်း၊ အတုံး|Ich möchte ein Stück Kuchen.|||
+*n|die Linie|Linien|line|မျဉ်း၊ (ဘတ်စ်) လိုင်း|Zeichnen Sie die Linien nach.|||
+*intj|hey||hey|ဟေး|Hey, wie geht's?|||
+*intj|wow||wow|ဝိုး|Wow, das ist toll!|||
+*n|die Sekunde|Sekunden|second|စက္ကန့်|Moment, eine Sekunde!|||
+*n|die Reihenfolge|Reihenfolgen|order, sequence|အစီအစဉ်|Hören Sie und notieren Sie die Reihenfolge.|||
+*n|die Uhrzeit|Uhrzeiten|time (of day)|အချိန် (နာရီ)|Wie ist die Uhrzeit?|||
+*n|die Aktivität|Aktivitäten|activity|လုပ်ဆောင်ချက်|Welche Aktivität machst du am Wochenende?|||
+*v|vor·schlagen|schlägt vor, hat vorgeschlagen|to suggest|အကြံပြုတယ်|Ich schlage Samstag vor.|||
+*pron|manch-||some, many a|တချို့|Manche Leute arbeiten am Sonntag.|||
+*n|die Vorliebe|Vorlieben|preference|နှစ်သက်မှု|Was sind Ihre Vorlieben?|||
+*n|der Fragebogen|Fragebogen|questionnaire|မေးခွန်းလွှာ|Füllen Sie den Fragebogen aus.|||
+*n|die Notiz|Notizen|note|မှတ်စု|Machen Sie Notizen.|||
+*intj|juhu||yay!|ဟေး ပျော်လိုက်တာ|Juhu, morgen ist Samstag!|||
+*intj|oje||oh dear|အို ဒုက္ခ|Oje, ich habe keine Zeit.|||
+*n|die Tageszeit|Tageszeiten|time of day|နေ့၏ အချိန်ပိုင်း (မနက်/ညနေ)|Morgen, Mittag, Abend: Das sind Tageszeiten.|||
+*n|der Samstagabend|Samstagabende|Saturday evening (Wochentag + Tageszeit)|စနေ ညနေ (နေ့ + အချိန်ပိုင်း ပေါင်း)|Am Samstagabend gehe ich tanzen.|||
+*v|(sich) verabreden|verabredet sich, hat sich verabredet|to arrange to meet|ချိန်းတယ်|Wir verabreden uns für Freitag.|||
+*n|der Vokal|Vokale|vowel|သရ|A, e, i, o und u sind Vokale.|||
+*n|der Apfelsaft|Apfelsäfte|apple juice|ပန်းသီးဖျော်ရည်|Ich trinke einen Apfelsaft.|||
+*n|der Wochentag|Wochentage|day of the week|ရက်သတ္တပတ်ထဲက နေ့|Montag ist ein Wochentag.|||
+*n|das Häkchen|Häkchen|tick (✓)|အမှန်ခြစ် (✓)|Machen Sie ein Häkchen.|||
+*n|der Ruhetag|Ruhetage|closing day|ပိတ်ရက်|Montag ist Ruhetag.|||
+*n|die Einkaufsliste|Einkaufslisten|shopping list|ဈေးဝယ်စာရင်း|Ich schreibe eine Einkaufsliste.|||
+*n|der Blumenladen|Blumenläden|flower shop|ပန်းဆိုင်|Der Blumenladen ist um die Ecke.|||
+*n|die Tomatensuppe|Tomatensuppen|tomato soup|ခရမ်းချဉ်သီး ဟင်းချို|Die Tomatensuppe ist lecker.|||
+*n|das Lieblingsgetränk|Lieblingsgetränke|favourite drink|အကြိုက်ဆုံး အချိုရည်/သောက်စရာ|Mein Lieblingsgetränk ist Tee.|||
+*v|unterstreichen|unterstreicht, hat unterstrichen|to underline|မျဉ်းသားတယ်|Unterstreichen Sie die Zahlen.|||

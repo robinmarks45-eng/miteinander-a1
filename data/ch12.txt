@@ -76,30 +76,29 @@ n|der Ort|Orte|place|နေရာ|Ort und Datum|"ort" — spot|der Wohnort, der 
 +v|überweisen|überweist, hat überwiesen|to transfer (money)|ငွေလွှဲတယ်|Ich überweise die Miete.|über (ကျော်) + weisen|die Überweisung|
 
 # --- Aus Texten & Übungen dieser Lektion (nicht im Lernwortschatz) ---
-*adv|eigentlich||actually|တကယ်တော့||||
-*adv|sogar||even|တောင်မှ||||
-*adv|daran||on it, of it|အဲဒါကို၊ အဲဒါမှာ||||
-*conj|nachdem||after|…ပြီးနောက်||||
-*n|die Regel|Regeln|rule|စည်းမျဉ်း||||
-*adv|innen||inside|အတွင်း||||
-*n|der Vorschlag|Vorschläge|suggestion|အကြံပြုချက်||||
-*adv|nachts||at night|ညဘက်||||
-*n|das Verbot|Verbote|ban|တားမြစ်ချက်||||
-*adv|nachher||afterwards|ပြီးမှ||||
-*v|beenden|beendet, hat beendet|to end, to finish|အဆုံးသတ်တယ်||||
-*n|die Erlaubnis|Erlaubnisse|permission|ခွင့်ပြုချက်||||
-*n|der Helm|Helme|helmet|ဦးထုပ်အမာ||||
-*n|der Spanier|Spanier|Spaniard|စပိန်လူမျိုး||||
-*n|die Spanierin|Spanierinnen|Spaniard (f)|စပိန်အမျိုးသမီး||||
-*n|die Türkin|Türkinnen|Turkish woman|တူရကီ အမျိုးသမီး||||
-*v|aus·sprechen|spricht aus, hat ausgesprochen|to pronounce|အသံထွက်တယ်||||
-*v|(sich) irren|irrt sich, hat sich geirrt|to be mistaken|မှားယွင်းတယ်||||
-*n|die Haustür|Haustüren|front door|အိမ်ရှေ့တံခါး||||
-*n|die Gewohnheit|Gewohnheiten|habit|အကျင့်||||
-*n|das Autofahren|Sg.|driving|ကားမောင်းခြင်း||||
-*n|das Fahrradfahren|Sg.|cycling|စက်ဘီးစီးခြင်း||||
-*n|das Memo|Memos|memo|မှတ်စု||||
-*v|verdecken|verdeckt, hat verdeckt|to cover (up)|ဖုံးထားတယ်||||
-*n|der Sprachkurs|Sprachkurse|language course|ဘာသာစကား သင်တန်း||||
-*n|der Hausbewohner|Hausbewohner|resident of a building|အိမ်ခန်းနေထိုင်သူ||||
-*n|die Hitliste|Hitlisten|chart, top list|ထိပ်တန်းစာရင်း||||
+*adv|eigentlich||actually|တကယ်တော့|Wie heißt du eigentlich?|||
+*adv|sogar||even|တောင်မှ|Du darfst sogar zwei Bücher nehmen.|||
+*adv|daran||on it, of it|အဲဒါကို၊ အဲဒါမှာ|Denk bitte daran!|||
+*conj|nachdem||after|…ပြီးနောက်|Nachdem ich gegessen habe, gehe ich spazieren.|||
+*n|die Regel|Regeln|rule|စည်းမျဉ်း|Hier sind die Regeln im Haus.|||
+*adv|innen||inside|အတွင်း|Die Tür ist innen offen.|||
+*n|der Vorschlag|Vorschläge|suggestion|အကြံပြုချက်|Hast du einen Vorschlag?|||
+*adv|nachts||at night|ညဘက်|Nachts muss die Haustür zu sein.|||
+*n|das Verbot|Verbote|ban|တားမြစ်ချက်|Hier gilt ein Rauchverbot.|||
+*adv|nachher||afterwards|ပြီးမှ|Bis nachher!|||
+*v|beenden|beendet, hat beendet|to end, to finish|အဆုံးသတ်တယ်|Wie beenden Sie das Telefonat?|||
+*n|die Erlaubnis|Erlaubnisse|permission|ခွင့်ပြုချက်|Ich brauche eine Erlaubnis.|||
+*n|der Helm|Helme|helmet|ဦးထုပ်အမာ|Beim Fahrradfahren trägt man einen Helm.|||
+*n|der Spanier|Spanier|Spaniard|စပိန်လူမျိုး|Der Spanier wohnt im zweiten Stock.|||
+*n|die Spanierin|Spanierinnen|Spaniard (f)|စပိန်အမျိုးသမီး|Sie ist Spanierin.|||
+*n|die Türkin|Türkinnen|Turkish woman|တူရကီ အမျိုးသမီး|Meine Nachbarin ist Türkin.|||
+*v|aus·sprechen|spricht aus, hat ausgesprochen|to pronounce|အသံထွက်တယ်|Wie spricht man das aus?|||
+*n|die Haustür|Haustüren|front door|အိမ်ရှေ့တံခါး|Bitte schließen Sie die Haustür.|||
+*n|die Gewohnheit|Gewohnheiten|habit|အကျင့်|Das ist eine alte Gewohnheit.|||
+*n|das Autofahren|Sg.|driving|ကားမောင်းခြင်း|Autofahren macht mir Spaß.|||
+*n|das Fahrradfahren|Sg.|cycling|စက်ဘီးစီးခြင်း|Beim Fahrradfahren trage ich einen Helm.|||
+*n|das Memo|Memos|memo|မှတ်စု|Ich schreibe ein Memo.|||
+*v|verdecken|verdeckt, hat verdeckt|to cover (up)|ဖုံးထားတယ်|Legen Sie die Kärtchen verdeckt auf den Tisch.|||
+*n|der Sprachkurs|Sprachkurse|language course|ဘာသာစကား သင်တန်း|Ich möchte einen Sprachkurs machen.|||
+*n|der Hausbewohner|Hausbewohner|resident of a building|အိမ်ခန်းနေထိုင်သူ|Liebe Hausbewohner, bitte seid leise.|||
+*n|die Hitliste|Hitlisten|chart, top list|ထိပ်တန်းစာရင်း|Das ist meine Hitliste: Pizza, Pasta, Reis.|||

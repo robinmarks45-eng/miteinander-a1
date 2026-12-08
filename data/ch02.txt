@@ -60,33 +60,31 @@ n|der Punkt|Punkte|dot / point / full stop|အစက်|orhan punkt guel at …|
 +phr|Freut mich!||nice to meet you|တွေ့ရတာ ဝမ်းသာပါတယ်|Ich bin Samir. – Freut mich!|freuen = ဝမ်းသာ|die Freude, sich freuen|Angenehm.
 
 # --- Aus Texten & Übungen dieser Lektion (nicht im Lernwortschatz) ---
-*n|der Vergleich|Vergleiche|comparison|နှိုင်းယှဉ်ချက်||||
-*n|die Reihe|Reihen|row; series|အတန်း၊ အစဉ်||||
-*v|nennen|nennt, hat genannt|to name, to call|အမည်ပေးတယ်၊ ပြောပြတယ်||||
-*n|der Zettel|Zettel|slip of paper, note|စက္ကူစ||||
-*n|die Wiederholung|Wiederholungen|repetition, revision|ပြန်လေ့ကျင့်ခြင်း||||
-*n|das Kfz-Kennzeichen|Kfz-Kennzeichen|number plate|ကားနံပါတ်ပြား||||
-*n|die Hauptstraße|Hauptstraßen|main street|လမ်းမကြီး||||
-*intj|stopp||stop!|ရပ်!||||
-*adj|eigen-||own|ကိုယ်ပိုင်||||
-*n|das Lotto|Lottos|lottery|ထီ||||
-*n|der Lottoschein|Lottoscheine|lottery ticket|ထီလက်မှတ်||||
-*n|der Anwohner|Anwohner|resident|အနီးအနားနေသူ||||
-*n|die Anwohnerin|Anwohnerinnen|resident (f)|အနီးအနားနေသူ (အမျိုးသမီး)||||
-*n|die Stadtverwaltung|Stadtverwaltungen|city administration|မြို့တော်စည်ပင်||||
-*v|aus·wählen|wählt aus, hat ausgewählt|to select|ရွေးချယ်တယ်||||
-*n|der Würfel|Würfel|dice|အံစာတုံး||||
-*n|das Würfelspiel|Würfelspiele|dice game|အံစာတုံးကစားနည်း||||
-*v|unterstreichen|unterstreicht, hat unterstrichen|to underline|မျဉ်းသားတယ်||||
-*n|der Unterstrich|Unterstriche|underscore (_)|အောက်မျဉ်း ( _ )||||
-*v|e-mailen|e-mailt, hat ge-e-mailt|to email|အီးမေးလ် ပို့တယ်||||
-*v|achten (auf)|achtet, hat geachtet|to pay attention (to)|ဂရုစိုက်တယ်၊ သတိထားတယ်||||
-*n|das Russisch|Sg.|Russian (language)|ရုရှားဘာသာ||||
-*n|das Italienisch|Sg.|Italian (language)|အီတလီဘာသာ||||
-*n|das Polnisch|Sg.|Polish (language)|ပိုလန်ဘာသာ||||
-*n|das Portugiesisch|Sg.|Portuguese (language)|ပေါ်တူဂီဘာသာ||||
-*n|das Rumänisch|Sg.|Romanian (language)|ရိုမေးနီးယားဘာသာ||||
-*n|das Bulgarisch|Sg.|Bulgarian (language)|ဘူလ်ဂေးရီးယားဘာသာ||||
-*n|das Serbisch|Sg.|Serbian (language)|ဆားဘီးယားဘာသာ||||
-*n|Russland|Sg.|Russia|ရုရှား||||
-*n|Frankreich|Sg.|France|ပြင်သစ်||||
+*n|der Vergleich|Vergleiche|comparison|နှိုင်းယှဉ်ချက်|Machen Sie einen Vergleich.|||
+*n|die Reihe|Reihen|row; series|အတန်း၊ အစဉ်|Jetzt bist du an der Reihe.|||
+*v|nennen|nennt, hat genannt|to name, to call|အမည်ပေးတယ်၊ ပြောပြတယ်|Nennen Sie drei Zahlen.|||
+*n|der Zettel|Zettel|slip of paper, note|စက္ကူစ|Schreiben Sie die Nummer auf einen Zettel.|||
+*n|die Wiederholung|Wiederholungen|repetition, revision|ပြန်လေ့ကျင့်ခြင်း|Heute machen wir eine Wiederholung.|||
+*n|das Kfz-Kennzeichen|Kfz-Kennzeichen|number plate|ကားနံပါတ်ပြား|Das Kfz-Kennzeichen ist F-AB 123.|||
+*n|die Hauptstraße|Hauptstraßen|main street|လမ်းမကြီး|Ich wohne in der Hauptstraße.|||
+*intj|stopp||stop!|ရပ်!|Stopp! Das ist falsch.|||
+*adj|eigen-||own|ကိုယ်ပိုင်|Schreiben Sie einen eigenen Dialog.|||
+*n|der Lottoschein|Lottoscheine|lottery ticket|ထီလက်မှတ်|Hier ist mein Lottoschein.|||
+*n|der Anwohner|Anwohner|resident|အနီးအနားနေသူ|Die Anwohner parken hier.|||
+*n|die Anwohnerin|Anwohnerinnen|resident (f)|အနီးအနားနေသူ (အမျိုးသမီး)|Eine Anwohnerin ruft das Taxi.|||
+*n|die Stadtverwaltung|Stadtverwaltungen|city administration|မြို့တော်စည်ပင်|Die Stadtverwaltung ist im Rathaus.|||
+*n|der Würfel|Würfel|dice|အံစာတုံး|Wir brauchen einen Würfel.|||
+*n|das Würfelspiel|Würfelspiele|dice game|အံစာတုံးကစားနည်း|Spielen Sie das Würfelspiel zu zweit.|||
+*n|der Unterstrich|Unterstriche|underscore (_)|အောက်မျဉ်း ( _ )|Meine E-Mail ist anna_lee@mail.de, mit Unterstrich.|||
+*v|e-mailen|e-mailt, hat ge-e-mailt|to email|အီးမေးလ် ပို့တယ်|Ich e-maile dir die Adresse.|||
+*n|das Russisch|Sg.|Russian (language)|ရုရှားဘာသာ|Olga spricht Russisch.|||
+*n|das Italienisch|Sg.|Italian (language)|အီတလီဘာသာ|Ich lerne Italienisch.|||
+*n|das Polnisch|Sg.|Polish (language)|ပိုလန်ဘာသာ|Zofia spricht Polnisch.|||
+*n|das Portugiesisch|Sg.|Portuguese (language)|ပေါ်တူဂီဘာသာ|In Brasilien spricht man Portugiesisch.|||
+*n|das Rumänisch|Sg.|Romanian (language)|ရိုမေးနီးယားဘာသာ|Sprechen Sie Rumänisch?|||
+*n|das Bulgarisch|Sg.|Bulgarian (language)|ဘူလ်ဂေးရီးယားဘာသာ|Mein Mann spricht Bulgarisch.|||
+*n|das Serbisch|Sg.|Serbian (language)|ဆားဘီးယားဘာသာ|Er spricht Serbisch und Deutsch.|||
+*n|Russland|Sg.|Russia|ရုရှား|Olga kommt aus Russland.|||
+*n|Frankreich|Sg.|France|ပြင်သစ်|Paris ist in Frankreich.|||
+*v|würfeln|würfelt, hat gewürfelt|to roll the dice|အံစာတုံး ပစ်တယ်|Würfeln Sie zweimal.|||
+*q|wie viel||how much|ဘယ်လောက်|Wie viel kostet das?|||

@@ -69,51 +69,47 @@ n|die Stelle|Stellen|job position / place|ရာထူး၊ နေရာ|Er hat
 +n|das Studium|Studien|university studies|ဘွဲ့သင်တန်း|Mein Studium dauert sechs Jahre.|studieren|der Student|die Ausbildung
 
 # --- Aus Texten & Übungen dieser Lektion (nicht im Lernwortschatz) ---
-*adv|wieder||again|ထပ်ပြီး||||
-*prep|vom (= von dem)||from the|(von + dem) …ကနေ||||
-*pron|ein paar||a few|နည်းနည်း၊ အနည်းငယ်||||
-*n|die Geschichte|Geschichten|story; history|ပုံပြင်၊ သမိုင်း||||
-*adv|ziemlich||quite, fairly|တော်တော်||||
-*n|das Ziel|Ziele|goal, destination|ပန်းတိုင်||||
-*n|das Interesse|Interessen|interest|စိတ်ဝင်စားမှု||||
-*adv|dran (= daran)||on it; (ich bin dran) my turn|(ich bin dran) ကိုယ့်အလှည့်||||
-*n|der Schritt|Schritte|step|ခြေလှမ်း||||
-*v|berichten|berichtet, hat berichtet|to report|သတင်းပို့တယ်၊ ပြောပြတယ်||||
-*n|die Stimmung|Stimmungen|mood, atmosphere|စိတ်အခြေအနေ၊ လေထု||||
-*n|der Ton|Töne|sound, tone|အသံ||||
-*n|die Uni|Unis|uni(versity)|တက္ကသိုလ်||||
-*n|der Alltag|Sg.|everyday life|နေ့စဉ်ဘဝ||||
-*n|der Fokus|Fokusse|focus|အာရုံစိုက်ရာ||||
-*n|die Ware|Waren|goods|ကုန်ပစ္စည်း||||
-*adj|passend||suitable, matching|သင့်တော်တဲ့||||
-*n|der Tourismus|Sg.|tourism|ခရီးသွားလုပ်ငန်း||||
-*n|der Marathon|Marathons|marathon|မာရသွန်||||
-*v|heben|hebt, hat gehoben|to lift|မ တယ်||||
-*v|parken|parkt, hat geparkt|to park|ကားရပ်တယ်||||
-*v|falten|faltet, hat gefaltet|to fold|ခေါက်တယ်||||
-*v|erarbeiten|erarbeitet, hat erarbeitet|to work out|ကြိုးစားပြီး ထုတ်ယူတယ်||||
-*n|das Radfahren|Sg.|cycling|စက်ဘီးစီးခြင်း||||
-*n|die Elektrotechnik|Sg.|electrical engineering|လျှပ်စစ်အင်ဂျင်နီယာ||||
-*n|der Schulabschluss|Schulabschlüsse|school-leaving qualification|ကျောင်းပြီးအောင်လက်မှတ်||||
-*n|die Bushaltestelle|Bushaltestellen|bus stop|ဘတ်စ်ကားမှတ်တိုင်||||
-*adj|unregelmäßig||irregular|ပုံမှန်မဟုတ်||||
-*n|das Stadtzentrum|Stadtzentren|city centre|မြို့လယ်||||
-*n|die Stadtmitte|Sg.|town centre|မြို့လယ်||||
-*n|der Kürbis|Kürbisse|pumpkin|ရွှေဖရုံ||||
-*n|die Kürbissuppe|Kürbissuppen|pumpkin soup|ရွှေဖရုံ ဟင်းချို||||
-*n|der Schokoladenkuchen|Schokoladenkuchen|chocolate cake|ချောကလက်ကိတ်||||
-*n|die Matura|Sg.|school-leaving exam (Austria)|အထက်တန်းအောင် စာမေးပွဲ (ဩစတြီးယား)||||
-*n|das Adjektiv|Adjektive|adjective|နာမဝိသေသန||||
-*n|das Erstaunen|Sg.|astonishment|အံ့သြခြင်း||||
-*n|der Fahrgast|Fahrgäste|passenger|ခရီးသည်||||
-*v|signalisieren|signalisiert, hat signalisiert|to signal|အချက်ပြတယ်||||
-*n|der Smalltalk|Sg.|small talk|အပေါ်ယံ စကားစမြည်||||
-*n|die Jahreszahl|Jahreszahlen|year (number)|ခုနှစ်||||
-*n|die Geburtstagsparty|Geburtstagspartys|birthday party|မွေးနေ့ပါတီ||||
-*n|der Hilfsarbeiter|Hilfsarbeiter|unskilled worker|လက်လုပ်လုပ်သား||||
-*n|die Hilfskraft|Hilfskräfte|assistant, helper|အကူ||||
-*n|das Satzzeichen|Satzzeichen|punctuation mark|ပုဒ်ဖြတ်သင်္ကေတ||||
-*n|das Kaffeetrinken|Sg.|coffee (and cake) time|ကော်ဖီသောက်ချိန်||||
-*n|das Präteritum|Sg.|simple past|Präteritum (အတိတ်ကာလ)||||
-*n|der Taxistand|Taxistände|taxi rank|တက္ကစီဂိတ်||||
-*n|die U-Bahn-Station|U-Bahn-Stationen|underground station|မြေအောက်ရထားဘူတာ||||
+*adv|wieder||again|ထပ်ပြီး|Morgen arbeite ich wieder.|||
+*prep|vom (= von dem)||from the|(von + dem) …ကနေ|Ich komme gerade vom Arzt.|||
+*pron|ein paar||a few|နည်းနည်း၊ အနည်းငယ်|Ich habe ein paar Fragen.|||
+*n|die Geschichte|Geschichten|story; history|ပုံပြင်၊ သမိုင်း|Erzähl mal eine Geschichte!|||
+*adv|ziemlich||quite, fairly|တော်တော်|Der Tag war ziemlich lang.|||
+*n|das Ziel|Ziele|goal, destination|ပန်းတိုင်|Mein Ziel ist B1.|||
+*n|das Interesse|Interessen|interest|စိတ်ဝင်စားမှု|Ich habe Interesse an Musik.|||
+*adv|dran (= daran)||on it; (ich bin dran) my turn|(ich bin dran) ကိုယ့်အလှည့်|Wer ist dran? – Ich bin dran.|||
+*n|der Schritt|Schritte|step|ခြေလှမ်း|Schritt für Schritt lerne ich Deutsch.|||
+*v|berichten|berichtet, hat berichtet|to report|သတင်းပို့တယ်၊ ပြောပြတယ်|Berichten Sie von Ihrem Tag.|||
+*n|die Stimmung|Stimmungen|mood, atmosphere|စိတ်အခြေအနေ၊ လေထု|Die Stimmung auf der Party war super.|||
+*n|die Uni|Unis|uni(versity)|တက္ကသိုလ်|Mein Bruder geht zur Uni.|||
+*n|der Alltag|Sg.|everyday life|နေ့စဉ်ဘဝ|Wie war Ihr Alltag in Ihrem Land?|||
+*n|der Fokus|Fokusse|focus|အာရုံစိုက်ရာ|Der Fokus ist heute das Präteritum.|||
+*adj|passend||suitable, matching|သင့်တော်တဲ့|Ergänzen Sie die passenden Wörter.|||
+*n|der Tourismus|Sg.|tourism|ခရီးသွားလုပ်ငန်း|Ich arbeite im Tourismus.|||
+*n|der Marathon|Marathons|marathon|မာရသွန်|Er läuft einen Marathon.|||
+*v|parken|parkt, hat geparkt|to park|ကားရပ်တယ်|Hier kann man nicht parken.|||
+*v|erarbeiten|erarbeitet, hat erarbeitet|to work out|ကြိုးစားပြီး ထုတ်ယူတယ်|Erarbeiten Sie die Regel.|||
+*n|das Radfahren|Sg.|cycling|စက်ဘီးစီးခြင်း|Radfahren macht Spaß.|||
+*n|die Elektrotechnik|Sg.|electrical engineering|လျှပ်စစ်အင်ဂျင်နီယာ|Er war Ingenieur für Elektrotechnik.|||
+*n|der Schulabschluss|Schulabschlüsse|school-leaving qualification|ကျောင်းပြီးအောင်လက်မှတ်|Ich habe meinen Schulabschluss in Syrien gemacht.|||
+*n|die Bushaltestelle|Bushaltestellen|bus stop|ဘတ်စ်ကားမှတ်တိုင်|Die Bushaltestelle ist vor dem Haus.|||
+*adj|unregelmäßig||irregular|ပုံမှန်မဟုတ်|„Sein“ ist ein unregelmäßiges Verb.|||
+*n|das Stadtzentrum|Stadtzentren|city centre|မြို့လယ်|Das Café ist im Stadtzentrum.|||
+*n|die Stadtmitte|Sg.|town centre|မြို့လယ်|Wir treffen uns in der Stadtmitte.|||
+*n|der Kürbis|Kürbisse|pumpkin|ရွှေဖရုံ|Der Kürbis ist orange.|||
+*n|die Kürbissuppe|Kürbissuppen|pumpkin soup|ရွှေဖရုံ ဟင်းချို|Im Herbst koche ich Kürbissuppe.|||
+*n|der Schokoladenkuchen|Schokoladenkuchen|chocolate cake|ချောကလက်ကိတ်|Der Schokoladenkuchen war lecker.|||
+*n|die Matura|Sg.|school-leaving exam (Austria)|အထက်တန်းအောင် စာမေးပွဲ (ဩစတြီးယား)|In Österreich macht man die Matura.|||
+*n|das Adjektiv|Adjektive|adjective|နာမဝိသေသန|„Schön“ ist ein Adjektiv.|||
+*n|das Erstaunen|Sg.|astonishment|အံ့သြခြင်း|Zum Erstaunen aller war er pünktlich.|||
+*n|der Fahrgast|Fahrgäste|passenger|ခရီးသည်|Ahmet fährt die Fahrgäste zum Bahnhof.|||
+*v|signalisieren|signalisiert, hat signalisiert|to signal|အချက်ပြတယ်|Er signalisiert: Stopp!|||
+*n|der Smalltalk|Sg.|small talk|အပေါ်ယံ စကားစမြည်|Im Taxi machen wir Smalltalk.|||
+*n|die Jahreszahl|Jahreszahlen|year (number)|ခုနှစ်|Lesen Sie die Jahreszahlen: 1990, 2015.|||
+*n|die Geburtstagsparty|Geburtstagspartys|birthday party|မွေးနေ့ပါတီ|Die Geburtstagsparty war toll.|||
+*n|der Hilfsarbeiter|Hilfsarbeiter|unskilled worker|လက်လုပ်လုပ်သား|Er war Hilfsarbeiter auf dem Bau.|||
+*n|die Hilfskraft|Hilfskräfte|assistant, helper|အကူ|Sie arbeitet als Hilfskraft im Hotel.|||
+*n|das Satzzeichen|Satzzeichen|punctuation mark|ပုဒ်ဖြတ်သင်္ကေတ|Der Punkt ist ein Satzzeichen.|||
+*n|das Kaffeetrinken|Sg.|coffee (and cake) time|ကော်ဖီသောက်ချိန်|Am Sonntag gibt es Kaffeetrinken bei Oma.|||
+*n|das Präteritum|Sg.|simple past|Präteritum (အတိတ်ကာလ)|„War“ ist Präteritum von „sein“.|||
+*n|der Taxistand|Taxistände|taxi rank|တက္ကစီဂိတ်|Der Taxistand ist am Bahnhof.|||
+*n|die U-Bahn-Station|U-Bahn-Stationen|underground station|မြေအောက်ရထားဘူတာ|Wo ist die nächste U-Bahn-Station?|||
