@@ -83,43 +83,36 @@ n|das Land|Länder|country|နိုင်ငံ|Menschen in vielen Ländern mac
 +n|das Gesicht|Gesichter|face|မျက်နှာ|Wasch dein Gesicht!|sehen → Gesicht|sehen|
 
 # --- Aus Texten & Übungen dieser Lektion (nicht im Lernwortschatz) ---
-*conj|wenn||if; when(ever)|…ရင်၊ …တိုင်း||||
-*adv|hin||there (away from speaker)|ဟိုဘက်ကို (ပြောသူထံမှ ဝေး)||||
-*v|setzen|setzt, hat gesetzt|to put; (sich) to sit down|ထားတယ်၊ (sich) ထိုင်တယ်||||
-*adv|dagegen||against it|ဆန့်ကျင်၊ ကန့်ကွက်||||
-*prep|per||by, via|…ဖြင့်||||
-*v|passieren|passiert, ist passiert|to happen|ဖြစ်ပျက်တယ်||||
-*adv|abends||in the evening|ညနေတိုင်း||||
-*adv|morgens||in the morning|မနက်တိုင်း||||
-*n|die Krankheit|Krankheiten|illness|ရောဂါ||||
-*n|die Medizin|Sg.|medicine|ဆေးပညာ၊ ဆေး||||
-*n|der Ruf|Rufe|call; reputation|ခေါ်သံ၊ ဂုဏ်သတင်း||||
-*n|der Mist|Sg.|rubbish; (Mist!) damn!|အမှိုက်၊ (Mist!) ဒုက္ခပဲ||||
-*n|der Brauch|Bräuche|custom|ဓလေ့||||
-*n|die Konzentration|Sg.|concentration|အာရုံစူးစိုက်မှု||||
-*v|klingen|klingt, hat geklungen|to sound|အသံထွက်တယ်၊ …လို ကြားရတယ်||||
-*n|die Warnung|Warnungen|warning|သတိပေးချက်||||
-*adj|schriftlich||written, in writing|စာဖြင့်||||
-*n|die Kuh|Kühe|cow|နွားမ||||
-*n|die Aufforderung|Aufforderungen|request, demand|တောင်းဆိုချက်||||
-*n|die Anweisung|Anweisungen|instruction|ညွှန်ကြားချက်||||
-*n|das Mitgefühl|Sg.|sympathy|ကိုယ်ချင်းစာမှု||||
-*v|formulieren|formuliert, hat formuliert|to formulate, to word|စကားလုံးဖွဲ့တယ်||||
-*v|wiegen|wiegt, hat gewogen|to weigh|ချိန်တယ်||||
-*n|die Meditation|Meditationen|meditation|တရားထိုင်ခြင်း||||
-*n|der Hausarzt|Hausärzte|family doctor|မိသားစုဆရာဝန်||||
-*n|die Expertin|Expertinnen|expert (f)|ကျွမ်းကျင်သူ (အမျိုးသမီး)||||
-*n|der Ratschlag|Ratschläge|piece of advice|အကြံဉာဏ်||||
-*n|die Gymnastik|Sg.|gymnastics, exercises|ကိုယ်လက်လှုပ်ရှားမှု||||
-*n|die Bescheinigung|Bescheinigungen|certificate (e.g. doctor's note)|ထောက်ခံစာ (ဆရာဝန်)||||
-*v|auf·tragen|trägt auf, hat aufgetragen|to apply (cream)|(ခရင်မ်) လိမ်းတယ်||||
-*n|das Tai-Chi|Sg.|tai chi|တိုက်ချီ||||
-*n|der Kampfsport|Kampfsportarten|martial art|သိုင်းပညာ||||
-*n|der Imperativ|Imperative|imperative|Imperativ (အမိန့်ပုံစံ)||||
-*n|der Körperteil|Körperteile|body part|ခန္ဓာကိုယ်အစိတ်အပိုင်း||||
-*v|stressen|stresst, hat gestresst|to stress|စိတ်ဖိစီးစေတယ်||||
-*n|die Pantomime|Pantomimen|mime|အသံမဲ့ ဟန်ပြပြဇာတ်||||
-*n|die Radiosendung|Radiosendungen|radio programme|ရေဒီယို အစီအစဉ်||||
-*n|das Händewaschen|Sg.|hand washing|လက်ဆေးခြင်း||||
-*n|die Liege|Liegen|couch, lounger|လှဲစရာ ခုတင်||||
-*n|China|Sg.|China|တရုတ်||||
+*conj|wenn||if; when(ever)|…ရင်၊ …တိုင်း|Wenn du krank bist, bleib zu Hause.|||
+*adv|hin||there (away from speaker)|ဟိုဘက်ကို (ပြောသူထံမှ ဝေး)|Das kriegen wir hin!|||
+*adv|dagegen||against it|ဆန့်ကျင်၊ ကန့်ကွက်|Was kann man dagegen tun?|||
+*v|passieren|passiert, ist passiert|to happen|ဖြစ်ပျက်တယ်|Was ist passiert?|||
+*adv|abends||in the evening|ညနေတိုင်း|Abends mache ich Sport.|||
+*adv|morgens||in the morning|မနက်တိုင်း|Morgens trinke ich Tee.|||
+*n|die Krankheit|Krankheiten|illness|ရောဂါ|Erkältung ist eine Krankheit.|||
+*n|die Medizin|Sg.|medicine|ဆေးပညာ၊ ဆေး|Hast du Medizin gegen Husten?|||
+*n|der Mist|Sg.|rubbish; (Mist!) damn!|အမှိုက်၊ (Mist!) ဒုက္ခပဲ|So ein Mist! Ich bin krank.|||
+*n|die Konzentration|Sg.|concentration|အာရုံစူးစိုက်မှု|Tai-Chi ist gut für die Konzentration.|||
+*v|klingen|klingt, hat geklungen|to sound|အသံထွက်တယ်၊ …လို ကြားရတယ်|Das klingt gut!|||
+*n|die Warnung|Warnungen|warning|သတိပေးချက်|„Vorsicht!“ ist eine Warnung.|||
+*adj|schriftlich||written, in writing|စာဖြင့်|Melden Sie sich schriftlich krank.|||
+*n|die Aufforderung|Aufforderungen|request, demand|တောင်းဆိုချက်|„Komm bitte!“ ist eine Aufforderung.|||
+*n|die Anweisung|Anweisungen|instruction|ညွှန်ကြားချက်|Schreiben Sie drei Anweisungen.|||
+*n|das Mitgefühl|Sg.|sympathy|ကိုယ်ချင်းစာမှု|„Oh, das tut mir leid“ zeigt Mitgefühl.|||
+*v|formulieren|formuliert, hat formuliert|to formulate, to word|စကားလုံးဖွဲ့တယ်|Formulieren Sie Tipps.|||
+*v|wiegen|wiegt, hat gewogen|to weigh|ချိန်တယ်|Das Baby wiegt drei Kilo.|||
+*n|die Meditation|Meditationen|meditation|တရားထိုင်ခြင်း|Meditation ist gut gegen Stress.|||
+*n|der Hausarzt|Hausärzte|family doctor|မိသားစုဆရာဝန်|Ich gehe zu meinem Hausarzt.|||
+*n|die Expertin|Expertinnen|expert (f)|ကျွမ်းကျင်သူ (အမျိုးသမီး)|Die Expertin gibt Tipps.|||
+*n|der Ratschlag|Ratschläge|piece of advice|အကြံဉာဏ်|Danke für den Ratschlag!|||
+*n|die Gymnastik|Sg.|gymnastics, exercises|ကိုယ်လက်လှုပ်ရှားမှု|Ich mache jeden Morgen Gymnastik.|||
+*n|die Bescheinigung|Bescheinigungen|certificate (e.g. doctor's note)|ထောက်ခံစာ (ဆရာဝန်)|Ich brauche eine Bescheinigung vom Arzt.|||
+*v|auf·tragen|trägt auf, hat aufgetragen|to apply (cream)|(ခရင်မ်) လိမ်းတယ်|Tragen Sie die Creme dreimal am Tag auf.|||
+*n|das Tai-Chi|Sg.|tai chi|တိုက်ချီ|Tai-Chi kommt aus China.|||
+*n|der Kampfsport|Kampfsportarten|martial art|သိုင်းပညာ|Karate ist ein Kampfsport.|||
+*n|der Imperativ|Imperative|imperative|Imperativ (အမိန့်ပုံစံ)|„Komm!“ ist Imperativ.|||
+*n|der Körperteil|Körperteile|body part|ခန္ဓာကိုယ်အစိတ်အပိုင်း|Ordnen Sie die Körperteile zu.|||
+*v|stressen|stresst, hat gestresst|to stress|စိတ်ဖိစီးစေတယ်|Die Arbeit stresst mich.|||
+*n|die Radiosendung|Radiosendungen|radio programme|ရေဒီယို အစီအစဉ်|Hören Sie die Radiosendung.|||
+*n|das Händewaschen|Sg.|hand washing|လက်ဆေးခြင်း|Händewaschen ist wichtig.|||
+*n|China|Sg.|China|တရုတ်|Lin kommt aus China.|||

@@ -86,34 +86,31 @@ n|die Minute|Minuten|minute|မိနစ်|Die U3 kommt 10 Minuten später.|Eng
 +n|die Brücke|Brücken|bridge|တံတား|Gehen Sie über die Brücke.|bridge ≈ Brücke||
 
 # --- Aus Texten & Übungen dieser Lektion (nicht im Lernwortschatz) ---
-*adv|nun||now; well|အခု၊ ကဲ||||
-*adv|dazu||to it, in addition|အဲဒါအပြင်၊ အဲဒီအတွက်||||
-*n|die Wahl|Wahlen|choice; election|ရွေးချယ်မှု၊ ရွေးကောက်ပွဲ||||
-*n|das Team|Teams|team|အဖွဲ့||||
-*n|das Projekt|Projekte|project|စီမံကိန်း||||
-*n|die Situation|Situationen|situation|အခြေအနေ||||
-*v|nutzen|nutzt, hat genutzt|to use|အသုံးချတယ်||||
-*n|die Verbindung|Verbindungen|connection|ဆက်သွယ်မှု၊ (ရထား) လိုင်း||||
-*n|die Ruhe|Sg.|calm, quiet|ငြိမ်သက်မှု||||
-*v|erfahren|erfährt, hat erfahren|to find out|သိရှိတယ်||||
-*n|die Strecke|Strecken|route, distance|ခရီးလမ်း||||
-*n|der Besucher|Besucher|visitor|ဧည့်သည်||||
-*n|die Staffel|Staffeln|season (TV series)|(ဇာတ်လမ်းတွဲ) ရာသီ||||
-*n|das Gegenteil|Gegenteile|opposite|ဆန့်ကျင်ဘက်||||
-*n|der Fan|Fans|fan|ပရိသတ်၊ ဖန်||||
-*n|der Fußballfan|Fußballfans|football fan|ဘောလုံးပရိသတ်||||
-*q|womit||with what|ဘာနဲ့||||
-*n|die S-Bahn-Station|S-Bahn-Stationen|suburban train station|S-Bahn ဘူတာ||||
-*adj|bequem||comfortable|သက်တောင့်သက်သာ||||
-*n|die Fotografie|Fotografien|photography|ဓာတ်ပုံပညာ||||
-*n|der Tiger|Tiger|tiger|ကျား||||
-*n|der Elefant|Elefanten|elephant|ဆင်||||
-*n|die Funktion|Funktionen|function|လုပ်ဆောင်ချက်||||
-*n|der Stapel|Stapel|pile, stack|အထပ်လိုက်||||
-*n|die Matte|Matten|mat|ဖျာ၊ ကော်ဇော||||
-*n|das Rollenspiel|Rollenspiele|role play|ဇာတ်ရုပ်ဝင် လေ့ကျင့်ခန်း||||
-*n|der Stadtplan|Stadtpläne|city map|မြို့မြေပုံ||||
-*v|mit·arbeiten|arbeitet mit, hat mitgearbeitet|to work with, to take part|ပူးပေါင်းလုပ်ကိုင်တယ်||||
-*n|der Getränkemarkt|Getränkemärkte|drinks store|အဖျော်ယမကာ ဆိုင်||||
-*n|der Kochtopf|Kochtöpfe|cooking pot|ဟင်းအိုး||||
-*n|die Sprachnachricht|Sprachnachrichten|voice message|အသံမက်ဆေ့ချ်||||
+*adv|nun||now; well|အခု၊ ကဲ|Nun, was machen wir jetzt?|||
+*adv|dazu||to it, in addition|အဲဒါအပြင်၊ အဲဒီအတွက်|Ich trinke Tee und esse Kuchen dazu.|||
+*n|das Team|Teams|team|အဖွဲ့|Wir sind ein gutes Team.|||
+*n|das Projekt|Projekte|project|စီမံကိန်း|Das Projekt ist fertig.|||
+*n|die Situation|Situationen|situation|အခြေအနေ|Was sagen Sie in der Situation?|||
+*v|nutzen|nutzt, hat genutzt|to use|အသုံးချတယ်|Ich nutze die App jeden Tag.|||
+*n|die Verbindung|Verbindungen|connection|ဆက်သွယ်မှု၊ (ရထား) လိုင်း|Gibt es eine Verbindung nach Köln?|||
+*n|die Ruhe|Sg.|calm, quiet|ငြိမ်သက်မှု|Ich brauche Ruhe.|||
+*v|erfahren|erfährt, hat erfahren|to find out|သိရှိတယ်|Wie hast du das erfahren?|||
+*n|die Strecke|Strecken|route, distance|ခရီးလမ်း|Die Strecke ist lang.|||
+*n|der Besucher|Besucher|visitor|ဧည့်သည်|Das Museum hat viele Besucher.|||
+*n|die Staffel|Staffeln|season (TV series)|(ဇာတ်လမ်းတွဲ) ရာသီ|Die zweite Staffel ist super.|||
+*n|das Gegenteil|Gegenteile|opposite|ဆန့်ကျင်ဘက်|Das Gegenteil von „groß“ ist „klein“.|||
+*n|der Fan|Fans|fan|ပရိသတ်၊ ဖန်|Ich bin ein Fan von dieser Band.|||
+*n|der Fußballfan|Fußballfans|football fan|ဘောလုံးပရိသတ်|Mein Mann ist Fußballfan.|||
+*q|womit||with what|ဘာနဲ့|Womit fährst du zur Arbeit?|||
+*n|die S-Bahn-Station|S-Bahn-Stationen|suburban train station|S-Bahn ဘူတာ|Die S-Bahn-Station ist nicht weit.|||
+*adj|bequem||comfortable|သက်တောင့်သက်သာ|Das Sofa ist bequem.|||
+*n|die Fotografie|Fotografien|photography|ဓာတ်ပုံပညာ|Zofia liebt die Fotografie.|||
+*n|der Tiger|Tiger|tiger|ကျား|Im Zoo gibt es Tiger.|||
+*n|der Elefant|Elefanten|elephant|ဆင်|Der Elefant ist groß.|||
+*n|die Funktion|Funktionen|function|လုပ်ဆောင်ချက်|Die App hat eine neue Funktion.|||
+*n|der Stapel|Stapel|pile, stack|အထပ်လိုက်|Auf dem Tisch liegt ein Stapel Bücher.|||
+*n|das Rollenspiel|Rollenspiele|role play|ဇာတ်ရုပ်ဝင် လေ့ကျင့်ခန်း|Machen Sie ein Rollenspiel.|||
+*n|der Stadtplan|Stadtpläne|city map|မြို့မြေပုံ|Hast du einen Stadtplan?|||
+*n|der Getränkemarkt|Getränkemärkte|drinks store|အဖျော်ယမကာ ဆိုင်|Ich kaufe Wasser im Getränkemarkt.|||
+*n|der Kochtopf|Kochtöpfe|cooking pot|ဟင်းအိုး|Der Kochtopf ist auf dem Herd.|||
+*n|die Sprachnachricht|Sprachnachrichten|voice message|အသံမက်ဆေ့ချ်|Ich schicke dir eine Sprachnachricht.|||

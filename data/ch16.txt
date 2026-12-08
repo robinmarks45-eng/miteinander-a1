@@ -43,23 +43,21 @@ adj|persönlich||personal(ly)|ကိုယ်တိုင်|Ich persönlich den
 +conj|dass||that (conj.)|… ဆိုတာ|Ich hoffe, dass du kommst.|that ≈ dass|das (≠)|Nebensatz
 
 # --- Aus Texten & Übungen dieser Lektion (nicht im Lernwortschatz) ---
-*adv|eben||just; simply|ပဲ၊ အခုလေးတင်||||
-*n|der Grund|Gründe|reason|အကြောင်းရင်း||||
-*adj|extrem||extreme|အလွန်အမင်း||||
-*adj|sozial||social|လူမှုရေး||||
-*adj|heimlich||secret(ly)|တိတ်တဆိတ်||||
-*v|leihen|leiht, hat geliehen|to lend; to borrow|ငှားတယ်၊ ချေးတယ်||||
-*intj|hurra||hooray|ဟေး||||
-*n|die Absprache|Absprachen|arrangement, agreement|သဘောတူညီချက်||||
-*n|der Dirigent|Dirigenten|conductor (music)|ဂီတ ဦးဆောင်သူ||||
-*n|die Dirigentin|Dirigentinnen|conductor (f)|ဂီတ ဦးဆောင်သူ (အမျိုးသမီး)||||
-*adj|blond||blond|ဆံပင်ရွှေရောင်||||
-*v|verschlafen|verschläft, hat verschlafen|to oversleep|အိပ်ရာ နောက်ကျတယ်||||
-*v|rudern|rudert, ist gerudert|to row|လှေလှော်တယ်||||
-*adj|unfreundlich||unfriendly|မဖော်ရွေဘူး||||
-*n|die Pünktlichkeit|Sg.|punctuality|အချိန်တိကျမှု||||
-*n|der Orangensaft|Orangensäfte|orange juice|လိမ္မော်ရည်||||
-*n|der Nachtdienst|Nachtdienste|night shift|ညဂျူတီ||||
-*n|die Konjunktion|Konjunktionen|conjunction|သမ္ဗန္ဓ (Konjunktion)||||
-*n|das Gastgeschenk|Gastgeschenke|gift for the host|ဧည့်သည် လက်ဆောင်||||
-*n|der Abiball|Abibälle|school-leavers' ball|ကျောင်းပြီး ကပွဲ||||
+*adv|eben||just; simply|ပဲ၊ အခုလေးတင်|Das ist eben so.|||
+*n|der Grund|Gründe|reason|အကြောင်းရင်း|Schreiben Sie auch einen Grund.|||
+*adj|extrem||extreme|အလွန်အမင်း|Pünktlichkeit ist extrem wichtig.|||
+*adj|sozial||social|လူမှုရေး|Bist du in den sozialen Medien?|||
+*adj|heimlich||secret(ly)|တိတ်တဆိတ်|Wählen Sie heimlich eine Person.|||
+*intj|hurra||hooray|ဟေး|Hurra, wir wohnen jetzt zusammen!|||
+*n|die Absprache|Absprachen|arrangement, agreement|သဘောတူညီချက်|Wir treffen eine Absprache.|||
+*n|der Dirigent|Dirigenten|conductor (music)|ဂီတ ဦးဆောင်သူ|Der Dirigent hebt die Hand.|||
+*n|die Dirigentin|Dirigentinnen|conductor (f)|ဂီတ ဦးဆောင်သူ (အမျိုးသမီး)|Eine Dirigentin zeigt die Zahlen.|||
+*adj|blond||blond|ဆံပင်ရွှေရောင်|Ihre Haare sind blond.|||
+*v|verschlafen|verschläft, hat verschlafen|to oversleep|အိပ်ရာ နောက်ကျတယ်|Entschuldigung, ich habe verschlafen.|||
+*adj|unfreundlich||unfriendly|မဖော်ရွေဘူး|Die Antwort war unfreundlich.|||
+*n|die Pünktlichkeit|Sg.|punctuality|အချိန်တိကျမှု|Pünktlichkeit ist in Deutschland wichtig.|||
+*n|der Orangensaft|Orangensäfte|orange juice|လိမ္မော်ရည်|Möchtest du ein Glas Orangensaft?|||
+*n|der Nachtdienst|Nachtdienste|night shift|ညဂျူတီ|Ich habe heute Nachtdienst.|||
+*n|die Konjunktion|Konjunktionen|conjunction|သမ္ဗန္ဓ (Konjunktion)|„Denn“ ist eine Konjunktion.|||
+*n|das Gastgeschenk|Gastgeschenke|gift for the host|ဧည့်သည် လက်ဆောင်|Blumen sind ein gutes Gastgeschenk.|||
+*n|der Abiball|Abibälle|school-leavers' ball|ကျောင်းပြီး ကပွဲ|Der Abiball war super.|||

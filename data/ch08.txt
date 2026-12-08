@@ -59,52 +59,53 @@ n|der Film|Filme|film|ရုပ်ရှင်|Mein Lieblingsfilm ist Rocky.|Eng
 +v|verlieren|verliert, hat verloren|to lose|ရှုံးတယ်၊ ပျောက်တယ်|Wir haben das Spiel verloren.|"lose" — ver-lieren|der Verlierer|↔ gewinnen
 
 # --- Aus Texten & Übungen dieser Lektion (nicht im Lernwortschatz) ---
-*adv|dabei||with it; at the same time|တစ်ပြိုင်နက်၊ ပါတယ်||||
-*n|der Fall|Fälle|case|အမှု၊ ကိစ္စ၊ (သဒ္ဒါ) Kasus||||
-*adv|besonders||especially|အထူးသဖြင့်||||
-*n|die Zukunft|Sg.|future|အနာဂတ်||||
-*v|schaffen|schafft, hat geschafft|to manage, to make it|လုပ်နိုင်တယ်၊ အောင်မြင်တယ်||||
-*n|der Kreis|Kreise|circle|စက်ဝိုင်း||||
-*n|der Sieg|Siege|victory|အောင်ပွဲ||||
-*n|die Runde|Runden|round|အကျော့၊ အဝိုင်း||||
-*n|das Tor|Tore|goal; gate|ဂိုး၊ ဂိတ်||||
-*adj|positiv||positive|အပေါင်းလက္ခဏာ||||
-*pron|euer, eure||your (pl.)|မင်းတို့ရဲ့||||
-*n|das Publikum|Sg.|audience|ပရိသတ်||||
-*n|das Feld|Felder|field|ကွင်း၊ လယ်||||
-*n|der Ausdruck|Ausdrücke|expression|အသုံးအနှုန်း||||
-*n|die Variante|Varianten|variant|ပုံစံကွဲ||||
-*v|schießen|schießt, hat geschossen|to shoot|ပစ်တယ်၊ (ဘော) ကန်သွင်းတယ်||||
-*n|das Rathaus|Rathäuser|town hall|မြို့တော်ခန်းမ||||
-*adv|dreimal||three times|သုံးကြိမ်||||
-*n|der Basketball|Sg.|basketball|ဘတ်စကက်ဘော||||
-*n|der Comic|Comics|comic|ကာတွန်းစာအုပ်||||
-*n|das Schach|Sg.|chess|စစ်တုရင်||||
-*n|die Zeile|Zeilen|line (of text)|စာကြောင်း||||
-*n|das Dankeschön|Sg.|thank-you|ကျေးဇူးတင်စကား||||
-*n|der Faden|Fäden|thread|ချည်||||
-*n|der Anfänger|Anfänger|beginner|စလေ့လာသူ||||
-*v|basteln|bastelt, hat gebastelt|to do crafts, to make|လက်မှုပစ္စည်း လုပ်တယ်||||
-*v|mit·spielen|spielt mit, hat mitgespielt|to play along, to join in|ဝင်ကစားတယ်||||
-*n|die Allee|Alleen|avenue|သစ်ပင်တန်းလမ်း||||
-*n|das Gewinnspiel|Gewinnspiele|prize draw, competition|ဆုကံစမ်းပွဲ||||
-*n|der Spezialist|Spezialisten|specialist|ကျွမ်းကျင်သူ||||
-*n|das Bingo|Sg.|bingo|ဘင်ဂို||||
-*n|der Fahrplan|Fahrpläne|timetable|ကားချိန်ဇယား||||
-*adj|senkrecht||vertical|ဒေါင်လိုက်||||
-*adj|waagerecht||horizontal|အလျားလိုက်||||
-*adj|diagonal||diagonal|ထောင့်ဖြတ်||||
-*n|der Sportverein|Sportvereine|sports club|အားကစားအသင်း||||
-*n|der Fußballverein|Fußballvereine|football club|ဘောလုံးအသင်း||||
-*n|der Fußballprofi|Fußballprofis|professional footballer|ကြေးစား ဘောလုံးသမား||||
-*n|die Strophe|Strophen|verse, stanza|(သီချင်း) အပိုဒ်||||
-*n|die Musikerin|Musikerinnen|musician (f)|ဂီတပညာရှင် (အမျိုးသမီး)||||
-*n|das Karaoke|Sg.|karaoke|ကာရာအိုကေ||||
-*n|das Brettspiel|Brettspiele|board game|ဘုတ်ကစားနည်း||||
-*n|der Lieblingsfilm|Lieblingsfilme|favourite film|အကြိုက်ဆုံး ရုပ်ရှင်||||
-*n|der Schlittschuh|Schlittschuhe|ice skate|ရေခဲပြင်စကိတ်ဖိနပ်||||
-*n|der Schneeregen|Sg.|sleet|နှင်းရောမိုး||||
-*n|der Kamillentee|Kamillentees|camomile tea|ကမိုမိုင်းလ် လက်ဖက်ရည်||||
-*n|der Zwiebelkuchen|Zwiebelkuchen|onion tart|ကြက်သွန်နီ မုန့်||||
-*n|Kanada|Sg.|Canada|ကနေဒါ||||
-*n|der Senegal|Sg.|Senegal|ဆီနီဂေါ||||
+*adv|dabei||with it; at the same time|တစ်ပြိုင်နက်၊ ပါတယ်|Ich höre Musik und koche dabei.|||
+*n|der Fall|Fälle|case (auf jeden Fall = definitely)|ကိစ္စ၊ (auf jeden Fall) သေချာပေါက်|Auf jeden Fall komme ich!|||
+*adv|besonders||especially|အထူးသဖြင့်|Ich mag besonders Fußball.|||
+*n|die Zukunft|Sg.|future|အနာဂတ်|Was machst du in der Zukunft?|||
+*v|schaffen|schafft, hat geschafft|to manage, to make it|လုပ်နိုင်တယ်၊ အောင်မြင်တယ်|Wir schaffen das!|||
+*n|der Kreis|Kreise|circle|စက်ဝိုင်း|Stellen Sie sich in einen Kreis.|||
+*n|der Sieg|Siege|victory|အောင်ပွဲ|Der Sieg ist super!|||
+*n|die Runde|Runden|round|အကျော့၊ အဝိုင်း|Wir spielen noch eine Runde.|||
+*n|das Tor|Tore|goal; gate|ဂိုး၊ ဂိတ်|Amadou schießt ein Tor.|||
+*adj|positiv||positive|အပေါင်းလက္ခဏာ|Das ist positiv!|||
+*pron|euer, eure||your (pl.)|မင်းတို့ရဲ့|Ist das euer Ball?|||
+*n|das Publikum|Sg.|audience|ပရိသတ်|Das Publikum klatscht.|||
+*n|das Feld|Felder|square (on a game board); field|(ဘုတ်ကစားနည်း) အကွက်၊ ကွင်း|Gehen Sie zwei Felder vor.|||
+*n|der Ausdruck|Ausdrücke|expression|အသုံးအနှုန်း|Lernen Sie die Ausdrücke.|||
+*n|die Variante|Varianten|variant|ပုံစံကွဲ|Spielen Sie eine Variante.|||
+*v|schießen|schießt, hat geschossen|to shoot|ပစ်တယ်၊ (ဘော) ကန်သွင်းတယ်|Er schießt den Ball ins Tor.|||
+*n|das Rathaus|Rathäuser|town hall|မြို့တော်ခန်းမ|Das Rathaus ist am Marktplatz.|||
+*adv|dreimal||three times|သုံးကြိမ်|Ich spiele dreimal pro Woche Fußball.|||
+*n|der Basketball|Sg.|basketball|ဘတ်စကက်ဘော|Spielst du gern Basketball?|||
+*n|der Comic|Comics|comic|ကာတွန်းစာအုပ်|Mein Sohn liest gern Comics.|||
+*n|das Schach|Sg.|chess|စစ်တုရင်|Spielst du Schach?|||
+*n|die Zeile|Zeilen|line (of text)|စာကြောင်း|Lesen Sie die erste Zeile.|||
+*n|das Dankeschön|Sg.|thank-you|ကျေးဇူးတင်စကား|Ein großes Dankeschön an alle!|||
+*n|der Faden|Fäden|thread|ချည်|Ich brauche Nadel und Faden.|||
+*n|der Anfänger|Anfänger|beginner|စလေ့လာသူ|Der Kurs ist für Anfänger.|||
+*v|basteln|bastelt, hat gebastelt|to do crafts, to make|လက်မှုပစ္စည်း လုပ်တယ်|Die Kinder basteln gern.|||
+*v|mit·spielen|spielt mit, hat mitgespielt|to play along, to join in|ဝင်ကစားတယ်|Spielst du mit?|||
+*n|die Allee|Alleen|avenue|သစ်ပင်တန်းလမ်း|Wir gehen die Allee entlang.|||
+*n|das Gewinnspiel|Gewinnspiele|prize draw, competition|ဆုကံစမ်းပွဲ|Machen Sie mit beim Gewinnspiel!|||
+*n|der Spezialist|Spezialisten|specialist|ကျွမ်းကျင်သူ|Er ist Spezialist für Computer.|||
+*n|das Bingo|Sg.|bingo|ဘင်ဂို|Bingo! Ich habe gewonnen!|||
+*n|der Fahrplan|Fahrpläne|timetable|ကားချိန်ဇယား|Wann fährt der Bus? Schau mal auf den Fahrplan.|||
+*adj|senkrecht||vertical|ဒေါင်လိုက်|Schreiben Sie das Wort senkrecht.|||
+*adj|waagerecht||horizontal|အလျားလိုက်|Lesen Sie waagerecht.|||
+*adj|diagonal||diagonal|ထောင့်ဖြတ်|Die Linie geht diagonal.|||
+*n|der Sportverein|Sportvereine|sports club|အားကစားအသင်း|Ich bin im Sportverein.|||
+*n|der Fußballverein|Fußballvereine|football club|ဘောလုံးအသင်း|Amadou spielt im Fußballverein.|||
+*n|der Fußballprofi|Fußballprofis|professional footballer|ကြေးစား ဘောလုံးသမား|Er möchte Fußballprofi werden.|||
+*n|die Strophe|Strophen|verse, stanza|(သီချင်း) အပိုဒ်|Singen Sie die erste Strophe.|||
+*n|die Musikerin|Musikerinnen|musician (f)|ဂီတပညာရှင် (အမျိုးသမီး)|Die Musikerin spielt Gitarre.|||
+*n|das Karaoke|Sg.|karaoke|ကာရာအိုကေ|Am Freitag singen wir Karaoke.|||
+*n|das Brettspiel|Brettspiele|board game|ဘုတ်ကစားနည်း|Wir spielen ein Brettspiel.|||
+*n|der Lieblingsfilm|Lieblingsfilme|favourite film|အကြိုက်ဆုံး ရုပ်ရှင်|Was ist dein Lieblingsfilm?|||
+*n|der Schlittschuh|Schlittschuhe|ice skate|ရေခဲပြင်စကိတ်ဖိနပ်|Im Winter fahre ich Schlittschuh.|||
+*n|der Schneeregen|Sg.|sleet|နှင်းရောမိုး|Heute gibt es Schneeregen.|||
+*n|der Kamillentee|Kamillentees|camomile tea|ကမိုမိုင်းလ် လက်ဖက်ရည်|Ich trinke einen Kamillentee.|||
+*n|der Zwiebelkuchen|Zwiebelkuchen|onion tart|ကြက်သွန်နီ မုန့်|Im Herbst essen wir Zwiebelkuchen.|||
+*n|Kanada|Sg.|Canada|ကနေဒါ|Kanada ist sehr groß.|||
+*n|der Senegal|Sg.|Senegal|ဆီနီဂေါ|Amadou kommt aus dem Senegal.|||
+*v|falten|faltet, hat gefaltet|to fold|ခေါက်တယ်|Falten Sie den Zettel.|||

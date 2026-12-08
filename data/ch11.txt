@@ -94,38 +94,37 @@ n|der Flohmarkt|Flohmärkte|flea market|ပစ္စည်းဟောင်း�
 adj|billig||cheap|ဈေးပေါတယ်|Sind die Sachen auf dem Flohmarkt teuer oder billig?|"bill" သေးသေး → ဈေးပေါ|günstig, die Billigflüge|↔ teuer
 
 # --- Aus Texten & Übungen dieser Lektion (nicht im Lernwortschatz) ---
-*n|die Rolle|Rollen|role|အခန်းကဏ္ဍ||||
-*v|verlassen|verlässt, hat verlassen|to leave|ထွက်ခွာတယ်||||
-*v|bauen|baut, hat gebaut|to build|ဆောက်တယ်||||
-*intj|naja||well …|အင်း … ဆိုပါတော့||||
-*adv|rum (= herum)||around|ပတ်ပတ်လည်||||
-*n|die Einrichtung|Einrichtungen|furnishings; facility|ပရိဘောဂ အပြင်အဆင်||||
-*n|die Tätigkeit|Tätigkeiten|activity, task|လုပ်ငန်း||||
-*n|das Produkt|Produkte|product|ထုတ်ကုန်||||
-*n|die Info|Infos|info|သတင်းအချက်အလက်||||
-*v|überprüfen|überprüft, hat überprüft|to check|ပြန်စစ်တယ်||||
-*adv|hiermit||herewith|ဤစာဖြင့်||||
-*adj|grob||rough|ကြမ်းတမ်း၊ အကြမ်းဖျင်း||||
-*n|das Gedicht|Gedichte|poem|ကဗျာ||||
-*n|der Marktplatz|Marktplätze|market square|ဈေးကွက်ရင်ပြင်||||
-*n|der Topf|Töpfe|pot|အိုး||||
-*n|der Teller|Teller|plate|ပန်းကန်ပြား||||
-*n|das Erdgeschoss|Erdgeschosse|ground floor|မြေညီထပ်||||
-*n|der Kasten|Kästen|box, crate|သေတ္တာ၊ ပုံး||||
-*n|der/die Studierende|Studierende|student|ကျောင်းသား/ကျောင်းသူ||||
-*n|der Flyer|Flyer|flyer|လက်ကမ်းစာစောင်||||
-*n|das Wohnhaus|Wohnhäuser|residential building|လူနေအိမ်||||
-*adj|telefonisch||by phone|ဖုန်းဖြင့်||||
-*n|der Makler|Makler|estate agent|အိမ်ခြံမြေ ပွဲစား||||
-*n|die Matratze|Matratzen|mattress|မွေ့ရာ||||
-*adj|formell||formal|တရားဝင် ပုံစံ||||
-*n|das Telefonat|Telefonate|phone call|ဖုန်းခေါ်ဆိုမှု||||
-*n|das Kleidungsstück|Kleidungsstücke|item of clothing|အဝတ်အစား တစ်ထည်||||
-*n|das Möbelstück|Möbelstücke|piece of furniture|ပရိဘောဂ တစ်ခု||||
-*n|das Missfallen|Sg.|displeasure|မကျေနပ်မှု||||
-*v|erfragen|erfragt, hat erfragt|to ask for (information)|မေးမြန်းတယ်||||
-*n|der Stadtwald|Stadtwälder|city forest|မြို့တော် သစ်တော||||
-*n|der Kopfschmerz|Kopfschmerzen|headache|ခေါင်းကိုက်ခြင်း||||
-*n|das Wohngeld|Sg.|housing benefit|အိမ်ငှားခ ထောက်ပံ့ကြေး||||
-*n|das Gruppenbild|Gruppenbilder|group photo|အုပ်စု ဓာတ်ပုံ||||
-*n|die Schreibtischlampe|Schreibtischlampen|desk lamp|စားပွဲတင်မီးအိမ်||||
+*n|die Rolle|Rollen|role|အခန်းကဏ္ဍ|Spielen Sie die Rollen.|||
+*v|verlassen|verlässt, hat verlassen|to leave|ထွက်ခွာတယ်|Er verlässt um acht das Haus.|||
+*v|bauen|baut, hat gebaut|to build|ဆောက်တယ်|Hier baut man ein neues Haus.|||
+*intj|naja||well …|အင်း … ဆိုပါတော့|Naja, das Zimmer ist klein.|||
+*adv|rum (= herum)||around|ပတ်ပတ်လည်|Wir sitzen um den Tisch rum.|||
+*n|die Einrichtung|Einrichtungen|furnishings; facility|ပရိဘောဂ အပြင်အဆင်|Die Einrichtung ist modern.|||
+*n|die Tätigkeit|Tätigkeiten|activity, task|လုပ်ငန်း|Welche Tätigkeiten machen Sie im Haushalt?|||
+*n|das Produkt|Produkte|product|ထုတ်ကုန်|Das Produkt ist neu.|||
+*n|die Info|Infos|info|သတင်းအချက်အလက်|Danke für die Info!|||
+*v|überprüfen|überprüft, hat überprüft|to check|ပြန်စစ်တယ်|Überprüfen Sie Ihre Antworten.|||
+*adv|hiermit||herewith|ဤစာဖြင့်|Hiermit melde ich mich an.|||
+*n|das Gedicht|Gedichte|poem|ကဗျာ|Lesen Sie das Gedicht.|||
+*n|der Marktplatz|Marktplätze|market square|ဈေးကွက်ရင်ပြင်|Wir treffen uns am Marktplatz.|||
+*n|der Topf|Töpfe|pot|အိုး|Der Topf ist im Schrank.|||
+*n|der Teller|Teller|plate|ပန်းကန်ပြား|Stell die Teller auf den Tisch.|||
+*n|das Erdgeschoss|Erdgeschosse|ground floor|မြေညီထပ်|Die Wohnung ist im Erdgeschoss.|||
+*n|der Kasten|Kästen|box (in exercises); crate|(လေ့ကျင့်ခန်းထဲက) အကွက်၊ ပုံး|Verwenden Sie die Wörter im Kasten.|||
+*n|der/die Studierende|Studierende|student|ကျောင်းသား/ကျောင်းသူ|Die WG ist für Studierende.|||
+*n|der Flyer|Flyer|flyer|လက်ကမ်းစာစောင်|Ich lese den Flyer.|||
+*n|das Wohnhaus|Wohnhäuser|residential building|လူနေအိမ်|Das Wohnhaus hat fünf Etagen.|||
+*adj|telefonisch||by phone|ဖုန်းဖြင့်|Sie können uns telefonisch erreichen.|||
+*n|der Makler|Makler|estate agent|အိမ်ခြံမြေ ပွဲစား|Der Makler zeigt die Wohnung.|||
+*n|die Matratze|Matratzen|mattress|မွေ့ရာ|Die Matratze ist zu hart.|||
+*adj|formell||formal|တရားဝင် ပုံစံ|Das ist eine formelle E-Mail.|||
+*n|das Telefonat|Telefonate|phone call|ဖုန်းခေါ်ဆိုမှု|Das Telefonat war kurz.|||
+*n|das Kleidungsstück|Kleidungsstücke|item of clothing|အဝတ်အစား တစ်ထည်|Welches Kleidungsstück ist das?|||
+*n|das Möbelstück|Möbelstücke|piece of furniture|ပရိဘောဂ တစ်ခု|Der Schrank ist ein Möbelstück.|||
+*n|das Missfallen|Sg.|displeasure|မကျေနပ်မှု|Wie zeigen Sie Missfallen?|||
+*v|erfragen|erfragt, hat erfragt|to ask for (information)|မေးမြန်းတယ်|Erfragen Sie die Miete.|||
+*n|der Stadtwald|Stadtwälder|city forest|မြို့တော် သစ်တော|Am Sonntag gehen wir im Stadtwald spazieren.|||
+*n|der Kopfschmerz|Kopfschmerzen|headache|ခေါင်းကိုက်ခြင်း|Ich habe Kopfschmerzen.|||
+*n|das Wohngeld|Sg.|housing benefit|အိမ်ငှားခ ထောက်ပံ့ကြေး|Sie bekommt Wohngeld.|||
+*n|das Gruppenbild|Gruppenbilder|group photo|အုပ်စု ဓာတ်ပုံ|Wir machen ein Gruppenbild.|||
+*n|die Schreibtischlampe|Schreibtischlampen|desk lamp|စားပွဲတင်မီးအိမ်|Die Schreibtischlampe ist neu.|||
