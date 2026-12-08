@@ -51,3 +51,25 @@ adj|verwitwet||widowed|မုဆိုးဖို/မ|Bruno ist verwitwet.|Witw
 +n|die Ehefrau|Ehefrauen|wife|ဇနီး|Meine Ehefrau arbeitet in Deutschland.|Ehe + Frau|die Ehe, der Ehemann|
 +n|der/die Verwandte|Verwandten|relative|ဆွေမျိုး|Wir besuchen unsere Verwandten.|ver- + wenden → သွေးတော်စပ်|verwandt|Adjektiv-Nomen
 +n|der/die Bekannte|Bekannten|acquaintance|အသိ|Er ist ein Bekannter von mir.|bekannt (သိ) → Bekannte|kennen, bekannt|Adjektiv-Nomen
+
+# --- Aus Texten & Übungen dieser Lektion (nicht im Lernwortschatz) ---
+*n|die Liebe|Sg.|love|အချစ်||||
+*adj|deutlich||clear|ရှင်းရှင်းလင်းလင်း||||
+*adv|jeweils||each, respectively|တစ်ခုချင်းစီ||||
+*adj|cool||cool|မိုက်တယ်||||
+*n|der Unterschied|Unterschiede|difference|ကွာခြားချက်||||
+*n|die Mama|Mamas|mum|မေမေ||||
+*adj|gefährlich||dangerous|အန္တရာယ်များတယ်||||
+*n|das Geheimnis|Geheimnisse|secret|လျှို့ဝှက်ချက်||||
+*adj|negativ||negative|အနုတ်လက္ခဏာ||||
+*n|der Gegenstand|Gegenstände|object, thing|ပစ္စည်း||||
+*q|worüber||about what|ဘာအကြောင်း||||
+*v|betonen|betont, hat betont|to stress, to emphasise|အလေးပေး (အသံ) ပြောတယ်||||
+*n|das Tattoo|Tattoos|tattoo|တက်တူး||||
+*n|das Piercing|Piercings|piercing|ဖောက်ထားတဲ့ နားကပ် စသည်||||
+*n|der Stammbaum|Stammbäume|family tree|မျိုးရိုးပင်||||
+*v|nicken|nickt, hat genickt|to nod|ခေါင်းညိတ်တယ်||||
+*n|die Silbe|Silben|syllable|ဝဏ္ဏ||||
+*n|der Genitiv|Genitive|genitive|Genitiv (သမ္ဗန္ဓ)||||
+*n|Belgien|Sg.|Belgium|ဘယ်လ်ဂျီယံ||||
+*n|Äthiopien|Sg.|Ethiopia|အီသီယိုးပီးယား||||

@@ -66,3 +66,32 @@ adj|rosa||pink|ပန်းရောင်|Das Kleid ist rosa.|rose (နှင�
 adj|lila||purple|ခရမ်းရောင်|Meine Lieblingsfarbe ist Lila.|lilac ပန်း → ခရမ်း|violett|rosa, blau
 +n|das Alphabet|Sg.|alphabet|အက္ခရာ|Das Alphabet hat 26 Buchstaben.|A-B (alpha-beta)|der Buchstabe, buchstabieren|ABC
 +n|der Buchstabe|Buchstaben|letter (of alphabet)|စာလုံး၊ အက္ခရာ|Wie viele Buchstaben hat Ihr Name?|Buch (စာအုပ်) + Stab (တုတ်) → စာလုံးတုတ်|buchstabieren, das Alphabet|n-Deklination: den Buchstaben
+
+# --- Aus Texten & Übungen dieser Lektion (nicht im Lernwortschatz) ---
+*prep|zur (= zu der)||to the (fem.)|(zu + der) …ဆီ၊ …ကို||||
+*conj|sowie||as well as|…နှင့်အတူ၊ …လည်း||||
+*n|die Form|Formen|form, shape|ပုံစံ||||
+*n|die W-Frage|W-Fragen|wh-question (wer, was, wo …)|W-မေးခွန်း (wer/was/wo နဲ့ စတဲ့ မေးခွန်း)||||
+*v|bilden|bildet, hat gebildet|to form, to build (sentences)|(ဝါကျ) ဖွဲ့တယ်၊ တည်ဆောက်တယ်||||
+*v|verwenden|verwendet, hat verwendet|to use|သုံးတယ်||||
+*v|sammeln|sammelt, hat gesammelt|to collect|စုတယ်၊ စုဆောင်းတယ်||||
+*n|die Kommunikation|Sg.|communication|ဆက်သွယ်ပြောဆိုခြင်း||||
+*n|das Kreuz|Kreuze|cross (✗)|ကြက်ခြေခတ် (✗)||||
+*v|reagieren|reagiert, hat reagiert|to react, to respond|တုံ့ပြန်တယ်||||
+*v|trennen|trennt, hat getrennt|to separate|ခွဲတယ်||||
+*v|verbinden|verbindet, hat verbunden|to connect, to match|ဆက်တယ်၊ တွဲပေးတယ်||||
+*v|tauschen|tauscht, hat getauscht|to swap, to exchange|လဲတယ်၊ ဖလှယ်တယ်||||
+*v|ergänzen|ergänzt, hat ergänzt|to complete, to fill in|ဖြည့်တယ် (ကွက်လပ်)||||
+*v|markieren|markiert, hat markiert|to mark, to highlight|အမှတ်အသားလုပ်တယ်||||
+*v|sortieren|sortiert, hat sortiert|to sort|စီတယ်၊ အမျိုးအစားခွဲတယ်||||
+*v|ordnen|ordnet, hat geordnet|to put in order|အစီအစဉ်တကျ စီတယ်||||
+*v|umkreisen|umkreist, hat umkreist|to circle|ဝိုင်းပတ်တယ် (အဖြေကို)||||
+*n|die Visitenkarte|Visitenkarten|business card|လိပ်စာကတ်||||
+*n|das Kärtchen|Kärtchen|small card|ကတ်ပြားလေး||||
+*n|das Anmeldeformular|Anmeldeformulare|registration form|စာရင်းသွင်းဖောင်||||
+*n|das Spanisch|Sg.|Spanish (language)|စပိန်ဘာသာ||||
+*n|das Türkisch|Sg.|Turkish (language)|တူရကီဘာသာ||||
+*n|das Arabisch|Sg.|Arabic (language)|အာရပ်ဘာသာ||||
+*n|England|Sg.|England|အင်္ဂလန်||||
+*n|Afghanistan|Sg.|Afghanistan|အာဖဂန်နစ္စတန်||||
+*n|Australien|Sg.|Australia|ဩစတြေးလျ||||

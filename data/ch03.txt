@@ -75,3 +75,38 @@ n|die Elektronikerin|Elektronikerinnen|electronics technician (f)|လျှပ�
 +n|die Firma|Firmen|company / firm|ကုမ္ပဏီ|Ich arbeite bei einer Firma.|firm နဲ့ တူ|der Betrieb|der Chef
 +adj|selbstständig||self-employed|ကိုယ်ပိုင်လုပ်ငန်း|Er ist selbstständig.|selbst (ကိုယ်တိုင်) + ständig (ရပ်)|selbst|angestellt
 +n|das Praktikum|Praktika|internship|အလုပ်သင်|Ich mache ein Praktikum.|practical|der Praktikant|die Ausbildung
+
+# --- Aus Texten & Übungen dieser Lektion (nicht im Lernwortschatz) ---
+*adv|mal||(softener) just; once|(ပြောဆိုမှုကို ပျော့စေ) …ကြည့်ပါ||||
+*n|der Artikel|Artikel|article|ဆောင်းပါး၊ (သဒ္ဒါ) article||||
+*n|der Beitrag|Beiträge|contribution, post|ပို့စ်၊ ဆောင်းပါး||||
+*n|die Veranstaltung|Veranstaltungen|event|ပွဲ၊ အစီအစဉ်||||
+*n|der Blog|Blogs|blog|ဘလော့ဂ်||||
+*n|die Umfrage|Umfragen|survey|စစ်တမ်း||||
+*v|beantworten|beantwortet, hat beantwortet|to answer (sth)|(မေးခွန်းကို) ဖြေတယ်||||
+*n|die Pizza|Pizzas|pizza|ပီဇာ||||
+*n|die Pasta|Sg.|pasta|ခေါက်ဆွဲ (အီတလီ)||||
+*n|die Tafel|Tafeln|board (classroom)|သင်ပုန်း||||
+*v|widersprechen|widerspricht, hat widersprochen|to contradict|ငြင်းဆိုတယ်||||
+*n|der Rhythmus|Rhythmen|rhythm|စည်းချက်||||
+*n|das Wörterbuch|Wörterbücher|dictionary|အဘိဓာန်||||
+*v|notieren|notiert, hat notiert|to note down|မှတ်စုရေးတယ်||||
+*v|wischen|wischt, hat gewischt|to wipe|သုတ်တယ်||||
+*n|das Familienmitglied|Familienmitglieder|family member|မိသားစုဝင်||||
+*n|das Nomen|Nomen|noun|နာမ်||||
+*n|der Singular|Singulare|singular|အနည်းကိန်း||||
+*n|die Endung|Endungen|ending|နောက်ဆက်||||
+*n|das Tschechisch|Sg.|Czech (language)|ချက်ဘာသာ||||
+*n|das Kreuzworträtsel|Kreuzworträtsel|crossword|စကားလုံးဆက် ပဟေဠိ||||
+*n|der Steckbrief|Steckbriefe|profile (short fact sheet)|ကိုယ်ရေးအကျဉ်း||||
+*n|die Pflegerin|Pflegerinnen|carer, nurse (f)|သူနာပြု၊ ပြုစုစောင့်ရှောက်သူ (အမျိုးသမီး)||||
+*n|der Nominativ|Nominative|nominative|Nominativ (ကတ္တား)||||
+*n|die Negation|Negationen|negation|အငြင်း||||
+*n|das Personalpronomen|Personalpronomen|personal pronoun|ပုဂ္ဂိုလ်နာမ်စား||||
+*n|der Herkunftsort|Herkunftsorte|place of origin|မွေးရပ်||||
+*n|das Ratespiel|Ratespiele|guessing game|ခန့်မှန်းကစားနည်း||||
+*n|die Wortbildung|Wortbildungen|word formation|စကားလုံးဖွဲ့ပုံ||||
+*n|Mexiko|Sg.|Mexico|မက္ကဆီကို||||
+*n|Ägypten|Sg.|Egypt|အီဂျစ်||||
+*n|Kroatien|Sg.|Croatia|ခရိုအေးရှား||||
+*n|Marokko|Sg.|Morocco|မော်ရိုကို||||

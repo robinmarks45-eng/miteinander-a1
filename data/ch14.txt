@@ -67,3 +67,28 @@ adj|zweit-||second|ဒုတိယ|der zweite Termin|zwei → zweit|zwei|
 +v|verkaufen|verkauft, hat verkauft|to sell|ရောင်းတယ်|Er verkauft Kleidung.|ver- + kaufen|der Verkäufer|↔ kaufen
 +n|die Kreditkarte|Kreditkarten|credit card|အကြွေးကတ်|Kann ich mit Kreditkarte zahlen?|credit card|die Karte|bar zahlen
 +v|an·probieren|probiert an, hat anprobiert|to try on|ဝတ်ကြည့်တယ်|Kann ich die Hose anprobieren?|an + probieren (try)|probieren|
+
+# --- Aus Texten & Übungen dieser Lektion (nicht im Lernwortschatz) ---
+*n|die GmbH|GmbHs|limited company (Ltd.)|ကုမ္ပဏီလီမိတက်||||
+*n|der Wunsch|Wünsche|wish|ဆန္ဒ||||
+*n|der Ball|Bälle|ball|ဘောလုံး||||
+*v|ersetzen|ersetzt, hat ersetzt|to replace|အစားထိုးတယ်||||
+*v|planen|plant, hat geplant|to plan|စီစဉ်တယ်||||
+*v|äußern|äußert, hat geäußert|to express|ထုတ်ဖော်ပြောတယ်||||
+*q|wie viel||how much|ဘယ်လောက်||||
+*n|das Heimspiel|Heimspiele|home game|အိမ်ကွင်းပွဲ||||
+*n|das Auswärtsspiel|Auswärtsspiele|away game|အဝေးကွင်းပွဲ||||
+*n|das Ballspiel|Ballspiele|ball game|ဘောလုံးကစားနည်း||||
+*n|der Treffpunkt|Treffpunkte|meeting point|တွေ့ဆုံရာနေရာ||||
+*v|begründen|begründet, hat begründet|to give reasons|အကြောင်းပြချက်ပေးတယ်||||
+*intj|aua||ouch|အား နာလိုက်တာ||||
+*n|die Wichtigkeit|Sg.|importance|အရေးကြီးမှု||||
+*n|der Terminkalender|Terminkalender|diary, appointment book|ချိန်းဆိုမှု ပြက္ခဒိန်||||
+*n|die Geburtstagsfeier|Geburtstagsfeiern|birthday celebration|မွေးနေ့ပွဲ||||
+*adj|festlich||festive|ပွဲလမ်းသဘင်ဆန်တယ်||||
+*adj|hellblau||light blue|အပြာနု||||
+*adj|dunkelblau||dark blue|အပြာရင့်||||
+*n|das Standbild|Standbilder|freeze frame (tableau)|ငြိမ်နေပုံ (ဟန်ပြ)||||
+*n|die Schneiderin|Schneiderinnen|tailor (f)|အပ်ချုပ်သမ||||
+*n|der Superlativ|Superlative|superlative|အသာလွန်ဆုံးပုံစံ||||
+*n|die Hantel|Hanteln|dumbbell|အလေးတုံး||||

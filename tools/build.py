@@ -16,9 +16,10 @@ for f in sorted(glob.glob('data/ch*.txt')):
         if len(p) < 9:
             p += [''] * (9 - len(p))
         pos, de, forms, en, my, ex, mn, fam, assoc = [x.strip() for x in p[:9]]
-        supp = pos.startswith('+')
-        rows.append(dict(ch=ch, pos=pos.lstrip('+'), de=de, forms=forms, en=en, my=my, ex=ex,
-                         mn=mn, fam=fam, assoc=assoc, src='supp' if supp else 'book'))
+        # '+' = Ergänzung (not in the book), '*' = in the lesson's texts/exercises but not in its Lernwortschatz
+        src = 'supp' if pos.startswith('+') else 'text' if pos.startswith('*') else 'book'
+        rows.append(dict(ch=ch, pos=pos.lstrip('+*'), de=de, forms=forms, en=en, my=my, ex=ex,
+                         mn=mn, fam=fam, assoc=assoc, src=src))
 
 def lemma(de):
     s = re.sub(r'^(der/die|der|die|das)\s+', '', de)
@@ -28,11 +29,11 @@ def lemma(de):
 # dedupe: book entries win over supplement; same lemma+similar meaning collapses
 seen = {}
 out = []
-for r in sorted(rows, key=lambda r: (r['src'] != 'book', r['ch'])):
+for r in sorted(rows, key=lambda r: (('book', 'supp', 'text').index(r['src']), r['ch'])):
     k = lemma(r['de']).lower()
     if k in seen:
         prev = seen[k]
-        if prev['en'][:5].lower() == r['en'][:5].lower() or r['src'] == 'supp':
+        if prev['en'][:5].lower() == r['en'][:5].lower() or r['src'] in ('supp', 'text'):
             continue
     seen.setdefault(k, r)
     out.append(r)
@@ -300,6 +301,20 @@ for i, r in enumerate(out):
              ipa=fix_ipa(ipa_lines[i]) if i < len(ipa_lines) else OLD_IPA.get(r['de'], ''), z=freq(r), gr=grammar(r, c))
     if c: e['conj'] = c
     final.append(e)
+
+# seen: chapters whose texts/exercises use the word (data/book_tokens.json from tools/book_index.py)
+if os.path.exists('data/book_tokens.json'):
+    BT = {int(k): set(v) for k, v in json.load(open('data/book_tokens.json', encoding='utf-8')).items()}
+    STOP = {'der', 'die', 'das', 'sich', 'etw', 'jdn', 'jdm', 'etwas', 'ein', 'eine', 'jemand', 'jemandem', 'jemanden'}
+    fold = lambda t: t.lower().replace('ä', 'a').replace('ö', 'o').replace('ü', 'u').replace('ß', 'ss')
+    for e in final:
+        alts = []
+        for alt in re.split(r'[/,]', e['lemma']):
+            toks = [fold(t) for t in re.findall(r"[A-Za-zÄÖÜäöüß]+", alt) if t.lower() not in STOP and len(t) > 1]
+            if toks: alts.append(toks)
+        m = re.match(r'^(?:\(sich\) )?(\w+)·(\w+)$', e['de'])
+        if m: alts.append([fold(m.group(1)), fold(m.group(2))])  # separable verb split in the sentence: "rufe … an"
+        e['seen'] = [n for n, keys in sorted(BT.items()) if any(all(t in keys for t in a) for a in alts)]
 
 # global frequency rank
 for rank, e in enumerate(sorted(final, key=lambda e: -e['z']), 1):
