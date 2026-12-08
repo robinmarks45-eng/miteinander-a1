@@ -74,3 +74,32 @@ n|der Ort|Orte|place|နေရာ|Ort und Datum|"ort" — spot|der Wohnort, der 
 +n|die Bank|Banken|bank|ဘဏ်|Ich gehe zur Bank.|bank|das Konto|die Bank (Pl. Bänke) = ခုံ
 +n|das Konto|Konten|bank account|ဘဏ်စာရင်း|Ich habe ein Konto bei der Bank.|account|die Bank|
 +v|überweisen|überweist, hat überwiesen|to transfer (money)|ငွေလွှဲတယ်|Ich überweise die Miete.|über (ကျော်) + weisen|die Überweisung|
+
+# --- Aus Texten & Übungen dieser Lektion (nicht im Lernwortschatz) ---
+*adv|eigentlich||actually|တကယ်တော့||||
+*adv|sogar||even|တောင်မှ||||
+*adv|daran||on it, of it|အဲဒါကို၊ အဲဒါမှာ||||
+*conj|nachdem||after|…ပြီးနောက်||||
+*n|die Regel|Regeln|rule|စည်းမျဉ်း||||
+*adv|innen||inside|အတွင်း||||
+*n|der Vorschlag|Vorschläge|suggestion|အကြံပြုချက်||||
+*adv|nachts||at night|ညဘက်||||
+*n|das Verbot|Verbote|ban|တားမြစ်ချက်||||
+*adv|nachher||afterwards|ပြီးမှ||||
+*v|beenden|beendet, hat beendet|to end, to finish|အဆုံးသတ်တယ်||||
+*n|die Erlaubnis|Erlaubnisse|permission|ခွင့်ပြုချက်||||
+*n|der Helm|Helme|helmet|ဦးထုပ်အမာ||||
+*n|der Spanier|Spanier|Spaniard|စပိန်လူမျိုး||||
+*n|die Spanierin|Spanierinnen|Spaniard (f)|စပိန်အမျိုးသမီး||||
+*n|die Türkin|Türkinnen|Turkish woman|တူရကီ အမျိုးသမီး||||
+*v|aus·sprechen|spricht aus, hat ausgesprochen|to pronounce|အသံထွက်တယ်||||
+*v|(sich) irren|irrt sich, hat sich geirrt|to be mistaken|မှားယွင်းတယ်||||
+*n|die Haustür|Haustüren|front door|အိမ်ရှေ့တံခါး||||
+*n|die Gewohnheit|Gewohnheiten|habit|အကျင့်||||
+*n|das Autofahren|Sg.|driving|ကားမောင်းခြင်း||||
+*n|das Fahrradfahren|Sg.|cycling|စက်ဘီးစီးခြင်း||||
+*n|das Memo|Memos|memo|မှတ်စု||||
+*v|verdecken|verdeckt, hat verdeckt|to cover (up)|ဖုံးထားတယ်||||
+*n|der Sprachkurs|Sprachkurse|language course|ဘာသာစကား သင်တန်း||||
+*n|der Hausbewohner|Hausbewohner|resident of a building|အိမ်ခန်းနေထိုင်သူ||||
+*n|die Hitliste|Hitlisten|chart, top list|ထိပ်တန်းစာရင်း||||

@@ -1,4 +1,4 @@
-/* Miteinander A1 Wortschatz — v3.5 (Schreiben / spelling lab) */
+/* Miteinander A1 Wortschatz — v3.6 (book texts & per-lesson review) */
 {
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -18,7 +18,7 @@ let S = Object.assign({ voice: '', rate: 0.9, auto: false, font: 17, ipa: true, 
 let NEWD = load('mwa1-new', {});              // yyyy-mm-dd -> new cards introduced in Karten
 const U = Object.assign({ ch: 'all', tab: 'list' }, load('mwa1-ui', {}));
 if (!['list', 'fc', 'drill', 'prog', 'set'].includes(U.tab)) U.tab = 'list';
-const save = () => { store('mwa1-progress', P); store('mwa1-log', LOG); store('mwa1-new', NEWD); store('mwa1-errs', ERR); store('mwa1-settings', S); store('mwa1-ui', { ch: U.ch, tab: U.tab, fcDir: U.fcDir }) };
+const save = () => { store('mwa1-progress', P); store('mwa1-log', LOG); store('mwa1-new', NEWD); store('mwa1-errs', ERR); store('mwa1-settings', S); store('mwa1-ui', { ch: U.ch, tab: U.tab, fcDir: U.fcDir, rev: U.rev }) };
 /* spelling track (separate from recognition so a der/die/das click or a flashcard never counts as "can spell it") */
 const spBox = id => P[id]?.sb ?? -1;
 const spDue = id => spBox(id) >= 0 && P[id].sd <= Date.now();
@@ -33,7 +33,7 @@ const logRev = () => { const d = today(); LOG[d] = (LOG[d] || 0) + 1 };
 
 let W = [], CH = {}, BYID = {};
 let ui = { limit: 60, fcQueue: [], fcIdx: 0, fcFlip: false, undo: null, ctx: [], di: -1, drill: null };
-const POSN = { n:'Nomen', v:'Verb', adj:'Adjektiv', adv:'Adverb', prep:'Präposition', phr:'Ausdruck', pron:'Pronomen', num:'Zahl', q:'Fragewort', art:'Artikelwort', conj:'Konjunktion', pre:'Präfix' };
+const POSN = { n:'Nomen', v:'Verb', adj:'Adjektiv', adv:'Adverb', prep:'Präposition', phr:'Ausdruck', pron:'Pronomen', num:'Zahl', q:'Fragewort', art:'Artikelwort', conj:'Konjunktion', pre:'Präfix', intj:'Ausruf' };
 
 /* ---------- speech ---------- */
 const TTS = {
@@ -60,16 +60,24 @@ const HAY = new Map();
 const hay = w => { let h = HAY.get(w.id); if (!h) { h = (w.de + ' ' + w.lemma + ' ' + w.en + ' ' + w.my + ' ' + w.fam).toLowerCase(); h += ' ' + base(h); HAY.set(w.id, h) } const n = P[w.id]?.n; return n ? h + ' ' + n.toLowerCase() + ' ' + base(n.toLowerCase()) : h };
 function filtered(opts = {}) {
   const q = $('#q').value.trim().toLowerCase(), qs = q ? [...new Set([q, base(q), base(q.replace(/ae/g, 'a').replace(/oe/g, 'o').replace(/ue/g, 'u'))])] : [], pos = $('#pos').value, art = $('#art').value, src = $('#src').value, st = opts.ignoreStatus ? '' : $('#st').value;
-  let a = W.filter(w => (U.ch === 'all' || w.ch == U.ch) && (!src || w.src === src) &&
+  const rev = U.ch !== 'all' && U.rev, cn = +U.ch;
+  // rev: also show words from earlier lessons that this lesson's texts/exercises use again
+  let a = W.filter(w => (U.ch === 'all' || w.ch == U.ch || (rev && w.ch < cn && w.seen && w.seen.includes(cn))) && (!src || w.src === src) &&
     (!pos || (pos === 'other' ? !['n','v','adj','adv','prep','phr'].includes(w.pos) : w.pos === pos)) &&
     (!art || w.g === art) &&
     (!st || (st === 'star' ? P[w.id]?.s : st === 'weak' ? isWeak(w.id) : st === 'spdue' ? spDue(w.id) : st === 'spweak' ? spWeak(w.id) : st === 'artweak' ? artWeak(w.id) : status(w.id) === st)) &&
     (!q || qs.some(x => hay(w).includes(x))));
   const s = $('#sort').value;
   if (s === 'freq') a.sort((x, y) => y.z - x.z); else if (s === 'az') a.sort((x, y) => x.lemma.localeCompare(y.lemma, 'de')); else a.sort((x, y) => x.ch - y.ch || (x.o ?? x.id) - (y.o ?? y.id));
+  // lesson's own words first, then the earlier ones it uses again
+  if (rev) a = a.filter(w => w.ch === cn).concat(a.filter(w => w.ch !== cn));
   return a;
 }
 const gcls = w => w.g.includes('/') ? '' : w.g;
+const chName = c => c == 0 ? 'Start' : 'L' + c;
+const srcTag = w => w.src === 'supp' ? '<span class="tag s" title="Ergänzung — Miteinander စာအုပ်ထဲ မပါ">+</span>' : w.src === 'text' ? '<span class="tag t" title="Lektion ရဲ့ text / exercise ထဲက — Lernwortschatz မှာ မပါ">📖</span>' : '';
+const revTag = w => U.ch !== 'all' && U.rev && w.ch != U.ch ? `<span class="tag r" title="${esc(chName(w.ch))} မှာ စသင်ခဲ့တဲ့ စကားလုံး">↩ ${chName(w.ch)}</span>` : '';
+const SRCN = { book: 'Miteinander Lernwortschatz', supp: 'Ergänzung', text: 'Lektion text / Übung ထဲက (Lernwortschatz မှာ မပါ)' };
 const head = w => { const m = w.de.match(/^(der\/die|der|die|das)\s+(.*)$/); return m ? `<span class="art">${esc(m[1])}</span> ${esc(m[2])}` : esc(w.de) };
 const plural = w => w.pos === 'n' ? (w.forms === 'Sg.' ? 'nur Sg.' : w.forms === 'Pl.' ? 'nur Pl.' : w.forms ? 'die ' + w.forms : '') : w.forms;
 const stTag = id => { const s = status(id); return (P[id]?.w ? '<span class="tag wk">weak</span>' : s === 'known' ? '<span class="tag k">✓</span>' : s === 'learn' ? '<span class="tag l">…</span>' : '') + (spWeak(id) ? '<span class="tag wk" title="Spelling mistakes">✍!</span>' : spSure(id) ? '<span class="tag k" title="Spelling sicher">✍</span>' : '') };
@@ -85,7 +93,7 @@ function renderList() {
   if (!a.length) { $('#view').innerHTML = h + '<p class="empty">ဒီ filter နဲ့ စကားလုံး မတွေ့ပါ။</p>'; return }
   h += a.slice(0, ui.limit).map((w, i) => `<div class="row ${gcls(w)}">
     <button class="rmain" data-open="${i}" aria-label="${esc(w.de)} — details">
-      <div class="w">${head(w)}${w.pos === 'n' && w.forms ? ` <span class="pl">· ${esc(plural(w))}</span>` : ''}${w.src === 'supp' ? '<span class="tag s" title="Ergänzung — Miteinander စာအုပ်ထဲ မပါ">+</span>' : ''}${stTag(w.id)}</div>
+      <div class="w">${head(w)}${w.pos === 'n' && w.forms ? ` <span class="pl">· ${esc(plural(w))}</span>` : ''}${srcTag(w)}${revTag(w)}${stTag(w.id)}</div>
       <div class="mm my">${esc(w.my)} <span class="pl">· ${esc(w.en)}</span></div>
       ${S.view === 'full' ? `<div class="exl">${w.pos === 'v' ? esc(w.forms) + ' · ' : ''}${esc(w.ex)}${w.exen ? ' — ' + esc(w.exen) : ''}</div>` : ''}
     </button>
@@ -125,7 +133,8 @@ function renderDetail() {
   <div class="shead"><button class="btn" data-close>← Liste</button><span class="hint">${ui.di + 1} / ${ui.ctx.length}</span>
     <span><button class="ib ${p.s ? 'on' : ''}" data-star="${w.id}" aria-label="Star">${p.s ? '★' : '☆'}</button><button class="ib" data-close aria-label="Close">✕</button></span></div>
   <div class="sbody" id="sbody">
-    <div class="hint">${esc(CH[w.ch] || '')} · ${POSN[w.pos] || w.pos} · ${w.src === 'book' ? 'Miteinander Lernwortschatz' : 'Ergänzung'} · Frequency #${w.rank}</div>
+    <div class="hint">${esc(CH[w.ch] || '')} · ${POSN[w.pos] || w.pos} · ${SRCN[w.src] || w.src} · Frequency #${w.rank}</div>
+    ${w.seen && w.seen.length ? `<div class="hint">📖 စာအုပ်ထဲ တွေ့ရတဲ့ Lektion: ${w.seen.map(c => c == w.ch ? `<b>${chName(c)}</b>` : chName(c)).join(', ')}</div>` : ''}
     <div class="dword ${gcls(w)}">${head(w)}</div>
     <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap">${S.ipa ? `<span class="ipa">${esc(w.ipa)}</span>` : ''}<button class="btn" data-say="${esc(w.de)}">🔊 Listen</button><button class="btn" data-slow="${esc(w.de)}">🐢 Slow</button></div>
     <div><div class="my" style="font-size:20px">${esc(w.my)}</div><div>${esc(w.en)}</div></div>
@@ -693,7 +702,9 @@ function render() {
   document.querySelectorAll('#rail button').forEach(b => b.setAttribute('aria-pressed', b.dataset.ch == U.ch));
   $('#filters').hidden = U.tab === 'prog' || U.tab === 'set' || (U.tab === 'drill' && (ui.drill || ui.wr));
   $('#art').hidden = $('#pos').value !== 'n';
-  $('#cht').textContent = U.ch === 'all' ? 'Alle Kapitel · အခန်းအားလုံး' : CH[U.ch];
+  if (U.ch === 'all') $('#cht').textContent = 'Alle Kapitel · အခန်းအားလုံး';
+  else { const cn = +U.ch, nRev = W.filter(w => w.ch < cn && w.seen && w.seen.includes(cn)).length;
+    $('#cht').innerHTML = `${esc(CH[U.ch])}${nRev ? ` <button class="chip" data-rev aria-pressed="${!!U.rev}" title="ဒီ Lektion ရဲ့ text/exercise ထဲမှာ ထပ်ပါတဲ့ ရှေ့ Lektion စကားလုံးတွေ">↩ ရှေ့ Lektion က စကားလုံး ${nRev} ခု ${U.rev ? 'ပြနေ' : 'ပါ ပြမယ်'}</button>` : ''}` }
   ({ list: renderList, fc: renderFC, drill: renderDrill, prog: renderProg, set: renderSet })[U.tab]();
   renderDue();
 }
@@ -711,6 +722,7 @@ document.addEventListener('click', e => {
   if (d.next !== undefined) { step(1); return }
   if (d.mark) { mark(ui.ctx[ui.di], d.mark); renderDetail(); return }
   if (d.ch !== undefined) { U.ch = d.ch; ui.drill = null; save(); reset(); return }
+  if (d.rev !== undefined) { U.rev = !U.rev; ui.drill = null; save(); reset(); return }
   if (d.tab) { U.tab = d.tab; save(); reset(); window.scrollTo(0, 0); return }
   if (d.view) { S.view = d.view; save(); renderList(); return }
   if (d.font) { S.font = Math.max(14, Math.min(23, S.font + +d.font)); save(); applyS(); toast('စာလုံးအရွယ် ' + S.font + 'px'); return }
@@ -800,8 +812,8 @@ applyS();
 fetch('words.json').then(r => r.json()).then(d => {
   W = d.words; CH = d.chapters; W.forEach(w => BYID[w.id] = w);
   $('#rail').innerHTML = `<button class="chip" data-ch="all">Alle</button>` + Object.keys(CH).map(k => `<button class="chip" data-ch="${esc(k)}" title="${esc(CH[k])}">${k == 0 ? 'Start' : 'L' + k}</button>`).join('');
-  const nb = W.filter(w => w.src === 'book').length;
-  $('#sub').textContent = `${W.length} words · Miteinander ${nb} + Ergänzung ${W.length - nb} · 🔊 · IPA · မြန်မာ / English`;
+  const nb = W.filter(w => w.src === 'book').length, nt = W.filter(w => w.src === 'text').length;
+  $('#sub').textContent = `${W.length} words · Lernwortschatz ${nb} + 📖 Text/Übung ${nt} + Ergänzung ${W.length - nb - nt} · 🔊 · မြန်မာ / English`;
   render();
   if (needsBackup() && load('mwa1-bkrem', '') !== today()) { store('mwa1-bkrem', today()); setTimeout(() => toast('⚠ Progress backup မလုပ်ရသေးပါ — Settings → Backup'), 1200) }
 }).catch(() => { $('#sub').textContent = 'words.json ဖွင့်လို့ မရပါ — internet စစ်ပြီး reload လုပ်ပါ။' });

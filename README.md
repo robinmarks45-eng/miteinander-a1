@@ -7,6 +7,13 @@ Vocabulary web app built on **Miteinander! A1.1 + A1.2 (Lektion 1–16)** Lernwo
 - Each word: article (colour-coded der/die/das), plural / verb forms, full Präsens table + Perfekt, IPA (espeak-ng), 🔊 TTS, Burmese + English meaning, book example sentence, auto grammar rules, mnemonic, word family, associations
 - Modes: **Liste**, **Karteikarten** (Leitner spaced repetition, progress in localStorage), **der · die · das** article drill
 
+### v3.6 — words from the lesson texts & exercises, per-lesson review
+- **564 new words (📖)** that the lessons use in their texts, dialogues and exercise instructions but that are not in the Lernwortschatz (e.g. ergänzen, markieren, der Zettel, die Aussprache, nämlich, eigentlich). Each one sits in the lesson where it first appears; filter them with *Quelle → 📖 Lektion text / Übung*. They have German, plural/verb forms, English and Burmese; no example sentence or IPA yet.
+- **↩ Earlier words in this lesson:** pick a lesson and press *↩ ရှေ့ Lektion က စကားလုံး N ခု* to list, after the lesson's own words, every word from earlier lessons that this lesson's pages use again, tagged with where it was first taught (↩ L3). Flashcards and drills use the same list.
+- The word sheet shows every lesson whose pages use the word (📖 L1, L4, L9 …).
+- `tools/book_index.py BOOKDIR` builds `data/book_tokens.json` (word list per lesson, no book text) from `pdftotext -layout` output of the chapter PDFs; `build.py` turns it into `seen`. Lines starting with `*` in `data/chNN.txt` are text/exercise words (`src: text`).
+- Limits: L9–16 PDFs are OCR scans, so a few words there can be missed or mis-matched; proper names, city names and transparent number/day compounds (zweihundert, Montagabend) were left out on purpose.
+
 ### v3.5 — sentences, Goethe Schreiben, two-device sync
 - **Üben → 🧩 Sätze** (built from the 1,250 book/example sentences, no new data needed):
   - **Satzbau** — tap the word tiles into the right order (Verb position 2, W-/Ja-Nein-Frage, Satzklammer); English + Burmese shown as the prompt; "my order is also right" override for valid alternatives

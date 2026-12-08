@@ -57,3 +57,54 @@ n|der Film|Filme|film|ရုပ်ရှင်|Mein Lieblingsfilm ist Rocky.|Eng
 +v|wandern|wandert, ist gewandert|to hike|တောင်တက်လမ်းလျှောက်တယ်|Am Wochenende wandern wir.|wander|die Wanderung|spazieren gehen
 +n|das Schwimmbad|Schwimmbäder|swimming pool|ရေကူးကန်|Ich gehe ins Schwimmbad.|schwimmen + Bad|schwimmen|
 +v|verlieren|verliert, hat verloren|to lose|ရှုံးတယ်၊ ပျောက်တယ်|Wir haben das Spiel verloren.|"lose" — ver-lieren|der Verlierer|↔ gewinnen
+
+# --- Aus Texten & Übungen dieser Lektion (nicht im Lernwortschatz) ---
+*adv|dabei||with it; at the same time|တစ်ပြိုင်နက်၊ ပါတယ်||||
+*n|der Fall|Fälle|case|အမှု၊ ကိစ္စ၊ (သဒ္ဒါ) Kasus||||
+*adv|besonders||especially|အထူးသဖြင့်||||
+*n|die Zukunft|Sg.|future|အနာဂတ်||||
+*v|schaffen|schafft, hat geschafft|to manage, to make it|လုပ်နိုင်တယ်၊ အောင်မြင်တယ်||||
+*n|der Kreis|Kreise|circle|စက်ဝိုင်း||||
+*n|der Sieg|Siege|victory|အောင်ပွဲ||||
+*n|die Runde|Runden|round|အကျော့၊ အဝိုင်း||||
+*n|das Tor|Tore|goal; gate|ဂိုး၊ ဂိတ်||||
+*adj|positiv||positive|အပေါင်းလက္ခဏာ||||
+*pron|euer, eure||your (pl.)|မင်းတို့ရဲ့||||
+*n|das Publikum|Sg.|audience|ပရိသတ်||||
+*n|das Feld|Felder|field|ကွင်း၊ လယ်||||
+*n|der Ausdruck|Ausdrücke|expression|အသုံးအနှုန်း||||
+*n|die Variante|Varianten|variant|ပုံစံကွဲ||||
+*v|schießen|schießt, hat geschossen|to shoot|ပစ်တယ်၊ (ဘော) ကန်သွင်းတယ်||||
+*n|das Rathaus|Rathäuser|town hall|မြို့တော်ခန်းမ||||
+*adv|dreimal||three times|သုံးကြိမ်||||
+*n|der Basketball|Sg.|basketball|ဘတ်စကက်ဘော||||
+*n|der Comic|Comics|comic|ကာတွန်းစာအုပ်||||
+*n|das Schach|Sg.|chess|စစ်တုရင်||||
+*n|die Zeile|Zeilen|line (of text)|စာကြောင်း||||
+*n|das Dankeschön|Sg.|thank-you|ကျေးဇူးတင်စကား||||
+*n|der Faden|Fäden|thread|ချည်||||
+*n|der Anfänger|Anfänger|beginner|စလေ့လာသူ||||
+*v|basteln|bastelt, hat gebastelt|to do crafts, to make|လက်မှုပစ္စည်း လုပ်တယ်||||
+*v|mit·spielen|spielt mit, hat mitgespielt|to play along, to join in|ဝင်ကစားတယ်||||
+*n|die Allee|Alleen|avenue|သစ်ပင်တန်းလမ်း||||
+*n|das Gewinnspiel|Gewinnspiele|prize draw, competition|ဆုကံစမ်းပွဲ||||
+*n|der Spezialist|Spezialisten|specialist|ကျွမ်းကျင်သူ||||
+*n|das Bingo|Sg.|bingo|ဘင်ဂို||||
+*n|der Fahrplan|Fahrpläne|timetable|ကားချိန်ဇယား||||
+*adj|senkrecht||vertical|ဒေါင်လိုက်||||
+*adj|waagerecht||horizontal|အလျားလိုက်||||
+*adj|diagonal||diagonal|ထောင့်ဖြတ်||||
+*n|der Sportverein|Sportvereine|sports club|အားကစားအသင်း||||
+*n|der Fußballverein|Fußballvereine|football club|ဘောလုံးအသင်း||||
+*n|der Fußballprofi|Fußballprofis|professional footballer|ကြေးစား ဘောလုံးသမား||||
+*n|die Strophe|Strophen|verse, stanza|(သီချင်း) အပိုဒ်||||
+*n|die Musikerin|Musikerinnen|musician (f)|ဂီတပညာရှင် (အမျိုးသမီး)||||
+*n|das Karaoke|Sg.|karaoke|ကာရာအိုကေ||||
+*n|das Brettspiel|Brettspiele|board game|ဘုတ်ကစားနည်း||||
+*n|der Lieblingsfilm|Lieblingsfilme|favourite film|အကြိုက်ဆုံး ရုပ်ရှင်||||
+*n|der Schlittschuh|Schlittschuhe|ice skate|ရေခဲပြင်စကိတ်ဖိနပ်||||
+*n|der Schneeregen|Sg.|sleet|နှင်းရောမိုး||||
+*n|der Kamillentee|Kamillentees|camomile tea|ကမိုမိုင်းလ် လက်ဖက်ရည်||||
+*n|der Zwiebelkuchen|Zwiebelkuchen|onion tart|ကြက်သွန်နီ မုန့်||||
+*n|Kanada|Sg.|Canada|ကနေဒါ||||
+*n|der Senegal|Sg.|Senegal|ဆီနီဂေါ||||

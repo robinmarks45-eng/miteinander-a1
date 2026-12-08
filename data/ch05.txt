@@ -67,3 +67,35 @@ n|die Antwort|Antworten|answer|အဖြေ|Die Antwort ist: Ja.|ant- + Wort (�
 +adj|spät|später, am spätesten|late|နောက်ကျ|Es ist schon spät.|"spät" — spade နဲ့ ညဘက်ထိ တူး|später, verspätet, die Verspätung|↔ früh
 +adv|heute||today|ဒီနေ့|Heute habe ich Zeit.|hoy-te → today|heutig|gestern, morgen
 +adv|morgen||tomorrow|မနက်ဖြန်|Bis morgen!|der Morgen (မနက်) → နောက်မနက် = မနက်ဖြန်|übermorgen|heute, gestern
+
+# --- Aus Texten & Übungen dieser Lektion (nicht im Lernwortschatz) ---
+*prep|beim (= bei dem)||at the|(bei + dem) …မှာ၊ …လုပ်နေတုန်း||||
+*prep|ins (= in das)||into the|(in + das) …ထဲကို||||
+*adv|sonst||otherwise; else|မဟုတ်ရင်၊ တခြား||||
+*n|das Stück|Stücke|piece|အပိုင်း၊ အတုံး||||
+*n|die Linie|Linien|line|မျဉ်း၊ (ဘတ်စ်) လိုင်း||||
+*intj|hey||hey|ဟေး||||
+*intj|wow||wow|ဝိုး||||
+*n|die Sekunde|Sekunden|second|စက္ကန့်||||
+*n|die Reihenfolge|Reihenfolgen|order, sequence|အစီအစဉ်||||
+*n|die Uhrzeit|Uhrzeiten|time (of day)|အချိန် (နာရီ)||||
+*n|die Aktivität|Aktivitäten|activity|လုပ်ဆောင်ချက်||||
+*v|vor·schlagen|schlägt vor, hat vorgeschlagen|to suggest|အကြံပြုတယ်||||
+*pron|manch-||some, many a|တချို့||||
+*n|die Vorliebe|Vorlieben|preference|နှစ်သက်မှု||||
+*n|der Fragebogen|Fragebogen|questionnaire|မေးခွန်းလွှာ||||
+*n|die Notiz|Notizen|note|မှတ်စု||||
+*intj|juhu||yay!|ဟေး ပျော်လိုက်တာ||||
+*intj|oje||oh dear|အို ဒုက္ခ||||
+*n|die Tageszeit|Tageszeiten|time of day|နေ့၏ အချိန်ပိုင်း (မနက်/ညနေ)||||
+*n|der Samstagabend|Samstagabende|Saturday evening (Wochentag + Tageszeit)|စနေ ညနေ (နေ့ + အချိန်ပိုင်း ပေါင်း)||||
+*v|(sich) verabreden|verabredet sich, hat sich verabredet|to arrange to meet|ချိန်းတယ်||||
+*n|der Vokal|Vokale|vowel|သရ||||
+*n|der Apfelsaft|Apfelsäfte|apple juice|ပန်းသီးဖျော်ရည်||||
+*n|der Wochentag|Wochentage|day of the week|ရက်သတ္တပတ်ထဲက နေ့||||
+*n|das Häkchen|Häkchen|tick (✓)|အမှန်ခြစ် (✓)||||
+*n|der Ruhetag|Ruhetage|closing day|ပိတ်ရက်||||
+*n|die Einkaufsliste|Einkaufslisten|shopping list|ဈေးဝယ်စာရင်း||||
+*n|der Blumenladen|Blumenläden|flower shop|ပန်းဆိုင်||||
+*n|die Tomatensuppe|Tomatensuppen|tomato soup|ခရမ်းချဉ်သီး ဟင်းချို||||
+*n|das Lieblingsgetränk|Lieblingsgetränke|favourite drink|အကြိုက်ဆုံး အချိုရည်/သောက်စရာ||||

@@ -84,3 +84,36 @@ n|die Minute|Minuten|minute|မိနစ်|Die U3 kommt 10 Minuten später.|Eng
 +adj|nah|näher, am nächsten|near|နီး|Der Bahnhof ist ganz nah.|near ≈ nah|die Nähe, nächst-|↔ weit
 +n|die Ecke|Ecken|corner|ထောင့်|Die Bank ist an der Ecke.|"edge" ≈ Ecke|eckig|
 +n|die Brücke|Brücken|bridge|တံတား|Gehen Sie über die Brücke.|bridge ≈ Brücke||
+
+# --- Aus Texten & Übungen dieser Lektion (nicht im Lernwortschatz) ---
+*adv|nun||now; well|အခု၊ ကဲ||||
+*adv|dazu||to it, in addition|အဲဒါအပြင်၊ အဲဒီအတွက်||||
+*n|die Wahl|Wahlen|choice; election|ရွေးချယ်မှု၊ ရွေးကောက်ပွဲ||||
+*n|das Team|Teams|team|အဖွဲ့||||
+*n|das Projekt|Projekte|project|စီမံကိန်း||||
+*n|die Situation|Situationen|situation|အခြေအနေ||||
+*v|nutzen|nutzt, hat genutzt|to use|အသုံးချတယ်||||
+*n|die Verbindung|Verbindungen|connection|ဆက်သွယ်မှု၊ (ရထား) လိုင်း||||
+*n|die Ruhe|Sg.|calm, quiet|ငြိမ်သက်မှု||||
+*v|erfahren|erfährt, hat erfahren|to find out|သိရှိတယ်||||
+*n|die Strecke|Strecken|route, distance|ခရီးလမ်း||||
+*n|der Besucher|Besucher|visitor|ဧည့်သည်||||
+*n|die Staffel|Staffeln|season (TV series)|(ဇာတ်လမ်းတွဲ) ရာသီ||||
+*n|das Gegenteil|Gegenteile|opposite|ဆန့်ကျင်ဘက်||||
+*n|der Fan|Fans|fan|ပရိသတ်၊ ဖန်||||
+*n|der Fußballfan|Fußballfans|football fan|ဘောလုံးပရိသတ်||||
+*q|womit||with what|ဘာနဲ့||||
+*n|die S-Bahn-Station|S-Bahn-Stationen|suburban train station|S-Bahn ဘူတာ||||
+*adj|bequem||comfortable|သက်တောင့်သက်သာ||||
+*n|die Fotografie|Fotografien|photography|ဓာတ်ပုံပညာ||||
+*n|der Tiger|Tiger|tiger|ကျား||||
+*n|der Elefant|Elefanten|elephant|ဆင်||||
+*n|die Funktion|Funktionen|function|လုပ်ဆောင်ချက်||||
+*n|der Stapel|Stapel|pile, stack|အထပ်လိုက်||||
+*n|die Matte|Matten|mat|ဖျာ၊ ကော်ဇော||||
+*n|das Rollenspiel|Rollenspiele|role play|ဇာတ်ရုပ်ဝင် လေ့ကျင့်ခန်း||||
+*n|der Stadtplan|Stadtpläne|city map|မြို့မြေပုံ||||
+*v|mit·arbeiten|arbeitet mit, hat mitgearbeitet|to work with, to take part|ပူးပေါင်းလုပ်ကိုင်တယ်||||
+*n|der Getränkemarkt|Getränkemärkte|drinks store|အဖျော်ယမကာ ဆိုင်||||
+*n|der Kochtopf|Kochtöpfe|cooking pot|ဟင်းအိုး||||
+*n|die Sprachnachricht|Sprachnachrichten|voice message|အသံမက်ဆေ့ချ်||||

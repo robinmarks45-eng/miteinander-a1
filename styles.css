@@ -55,7 +55,7 @@ nav.tabs .ic{font-size:17px}
 .ib:hover{background:var(--soft)}
 .ib.on{color:var(--star)}
 .tag{font-size:11px;border:1px solid var(--line);border-radius:6px;padding:0 5px;color:var(--mute);white-space:nowrap;margin-left:4px;vertical-align:middle;font-weight:500}
-.tag.s{border-style:dashed}.tag.k{color:var(--das);border-color:currentColor}.tag.wk{color:var(--die);border-color:currentColor}.tag.l{color:var(--der);border-color:currentColor}
+.tag.s{border-style:dashed}.tag.t{border-style:dotted}.tag.r{color:var(--das);border-color:currentColor}.tag.k{color:var(--das);border-color:currentColor}.tag.wk{color:var(--die);border-color:currentColor}.tag.l{color:var(--der);border-color:currentColor}
 .more{display:block;margin:14px auto;padding:10px 18px}
 .empty{color:var(--mute);padding:30px 0;text-align:center}
 /* detail sheet */
