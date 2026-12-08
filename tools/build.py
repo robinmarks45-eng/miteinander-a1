@@ -92,7 +92,13 @@ def conj(r):
         'möchten': ['möchte','möchtest','möchte','möchten','möchtet','möchten'],
         'tun': ['tue','tust','tut','tun','tut','tun'],
     }
-    if inf.startswith('war (') or inf.startswith('hatte (') or ' ' in inf.replace('·',''):
+    # Präteritum entries ("war (sein)", "hatte (haben)"): show the Präteritum table, not a fake Präsens
+    PRET = {'war': ['war','warst','war','waren','wart','waren'], 'hatte': ['hatte','hattest','hatte','hatten','hattet','hatten']}
+    if re.match(r'^(war|hatte) \(', de):
+        pron = ['ich','du','er/sie/es','wir','ihr','sie/Sie']
+        return dict(table=[[pron[i], f] for i, f in enumerate(PRET[inf])], perf='', pret='', sep=False, refl=False,
+                    inf=re.search(r'\((\w+)\)', de).group(1), tense='Präteritum')
+    if ' ' in inf.replace('·',''):
         return None
     prefix = ''
     base = inf
@@ -148,6 +154,9 @@ def conj(r):
 def verb_rules(r, c):
     rules = []
     if not c: return rules
+    if c.get('tense') == 'Präteritum':
+        return ['Präteritum (past): ' + c['inf'] + ' ကို ပြောတဲ့အခါ Perfekt ထက် Präteritum ပိုသုံး (ich ' + c['table'][0][1] + ', du ' + c['table'][1][1] + ')',
+                'ich နဲ့ er/sie/es ပုံစံ တူ (-t မပါ)']
     if c['sep']:
         p = r['de'].split('·')[0].replace('(sich) ','')
         rules.append(f'Trennbares Verb: prefix "{p}" က ဝါကျအဆုံးသွား → "{c["table"][0][1]} …" ; Perfekt မှာ ge က အလယ်ဝင် ({c["perf"]})')
@@ -169,9 +178,13 @@ def verb_rules(r, c):
         rules.append('Modalverb: ich/er/sie/es ပုံစံ တူ (-t မပါ); main verb (Infinitiv) ကို ဝါကျအဆုံးထား')
     if inf.endswith('ieren'):
         rules.append('-ieren verb: Perfekt မှာ ge- မထည့် (hat ' + inf[:-2] + 't)')
-    if re.match(r'^(be|ver|er|ent|zer|ge|emp|miss)', inf) and not c['sep']:
+    part = c['perf'].split()[-1] if c['perf'] else ''
+    pm = re.match(r'^(be|ver|er|ent|zer|ge|emp|miss)', inf)
+    # gehen/geben: "ge" is part of the stem, not a prefix (gegangen, gegeben)
+    if pm and not c['sep'] and inf not in ('gehen', 'geben') and part and not (pm.group(1) != 'ge' and part.startswith('ge')):
         rules.append('Untrennbares Präfix (be-/ver-/er-/ent-…): prefix မခွဲ၊ Perfekt မှာ ge- မထည့်')
-    if re.search(r'(t|d)en$', inf) and not inf.endswith('ieren'):
+    # only when the er-form really takes -et (not werden → wird, halten → hält, laden → lädt, möchten → möchte)
+    if re.search(r'(t|d)en$', inf) and not inf.endswith('ieren') and er.endswith('et'):
         rules.append('-ten/-den stem: du arbeitest, er arbeitet (-e- ထပ်ထည့်)')
     if 'Dativ' in r['assoc'] or 'Dat' in r['assoc']:
         rules.append('Dativ verb/structure: ' + r['assoc'])
@@ -214,10 +227,12 @@ def grammar(r, c):
     return rules
 
 # ---------- IPA via espeak ----------
+import shutil
+HAVE_ESPEAK = shutil.which('espeak-ng') is not None
 words = [re.sub(r'\s*\(.*?\)|[!?.…]|^\(sich\)\s*', '', r['de']).replace('·', '').replace('/', ' ').strip() for r in out]
 ipa_lines = []
 B = 200
-for i in range(0, len(words), B):
+for i in (range(0, len(words), B) if HAVE_ESPEAK else []):
     chunk = words[i:i+B]
     res = subprocess.run(['espeak-ng', '-v', 'de', '-q', '--ipa'],
                          input='\n'.join(w + '.' for w in chunk), capture_output=True, text=True)
@@ -249,9 +264,13 @@ EXEN = dict(l.rstrip('\n').split('\t', 1) for l in open('data/examples_en.tsv', 
 # stable ids: keep the id an entry had in the previous words.json (progress in localStorage is keyed by id)
 import os
 OLD = {}
+OLD_IPA = {}  # used when espeak-ng is not installed: keep the IPA already in words.json
 if os.path.exists('words.json'):
     for e in json.load(open('words.json', encoding='utf-8'))['words']:
         OLD[(e['ch'], e['de'])] = e['id']
+        OLD_IPA.setdefault(e['de'], e.get('ipa', ''))
+if not HAVE_ESPEAK:
+    print('espeak-ng not found: keeping IPA from the existing words.json (new words get no IPA)')
 next_id = max(OLD.values(), default=0) + 1
 # fallback by headword, so an entry moved to another chapter keeps its id (and its progress)
 from collections import Counter as _C
@@ -269,7 +288,7 @@ for i, r in enumerate(out):
     used.add(oid)
     e = dict(id=oid, o=i + 1, ch=r['ch'], pos=r['pos'], de=r['de'], g=gender(r['de']), lemma=lemma(r['de']), forms=r['forms'],
              en=r['en'], my=r['my'], ex=r['ex'], exen=EXEN.get(r['ex'], ''), mn=r['mn'], fam=r['fam'], assoc=r['assoc'], src=r['src'],
-             ipa=fix_ipa(ipa_lines[i]) if i < len(ipa_lines) else '', z=freq(r), gr=grammar(r, c))
+             ipa=fix_ipa(ipa_lines[i]) if i < len(ipa_lines) else OLD_IPA.get(r['de'], ''), z=freq(r), gr=grammar(r, c))
     if c: e['conj'] = c
     final.append(e)
 

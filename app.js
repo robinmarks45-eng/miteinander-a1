@@ -1,9 +1,12 @@
-/* Miteinander A1 Wortschatz — v3 (Schreiben / spelling lab) */
+/* Miteinander A1 Wortschatz — v3.3 (Schreiben / spelling lab) */
 {
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const DAY = 864e5;
-const today = () => new Date().toISOString().slice(0, 10);
+// local calendar day (not UTC): a review at 00:30 in Germany/Myanmar counts for that day, so streaks don't break
+const ymd = d => d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+const today = () => ymd(new Date());
+const daysAgo = i => { const d = new Date(); return ymd(new Date(d.getFullYear(), d.getMonth(), d.getDate() - i)) };
 
 /* ---------- storage ---------- */
 const load = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ?? d } catch (e) { return d } };
@@ -11,10 +14,11 @@ const store = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)) } cat
 let P = load('mwa1-progress', {});            // id -> {b, d, s(star), w(weak), n(note), st(studied)}
 let LOG = load('mwa1-log', {});               // yyyy-mm-dd -> reviews
 let ERR = load('mwa1-errs', {});              // spelling mistake type -> count
-let S = Object.assign({ voice: '', rate: 0.9, auto: false, font: 17, ipa: true, view: 'compact', theme: 'system', strictCase: true, strictUml: true, askArt: true, retry: true }, load('mwa1-settings', {}));
+let S = Object.assign({ voice: '', rate: 0.9, auto: false, font: 17, ipa: true, view: 'compact', theme: 'system', strictCase: true, strictUml: true, askArt: true, retry: true, newPerDay: 20, lastBackup: 0 }, load('mwa1-settings', {}));
+let NEWD = load('mwa1-new', {});              // yyyy-mm-dd -> new cards introduced in Karten
 const U = Object.assign({ ch: 'all', tab: 'list' }, load('mwa1-ui', {}));
 if (!['list', 'fc', 'drill', 'prog', 'set'].includes(U.tab)) U.tab = 'list';
-const save = () => { store('mwa1-progress', P); store('mwa1-log', LOG); store('mwa1-errs', ERR); store('mwa1-settings', S); store('mwa1-ui', { ch: U.ch, tab: U.tab, fcDir: U.fcDir }) };
+const save = () => { store('mwa1-progress', P); store('mwa1-log', LOG); store('mwa1-new', NEWD); store('mwa1-errs', ERR); store('mwa1-settings', S); store('mwa1-ui', { ch: U.ch, tab: U.tab, fcDir: U.fcDir }) };
 /* spelling track (separate from recognition so a der/die/das click or a flashcard never counts as "can spell it") */
 const spBox = id => P[id]?.sb ?? -1;
 const spDue = id => spBox(id) >= 0 && P[id].sd <= Date.now();
@@ -35,21 +39,32 @@ const POSN = { n:'Nomen', v:'Verb', adj:'Adjektiv', adv:'Adverb', prep:'Präposi
 const TTS = {
   v: null, list: [],
   load() { try { this.list = speechSynthesis.getVoices().filter(v => /^de/i.test(v.lang)); this.v = this.list.find(v => v.name === S.voice) || this.list.find(v => /de-DE/i.test(v.lang) && /Google|Anna|Petra|Helena|Katja|Markus|Yannick/i.test(v.name)) || this.list[0] || null } catch (e) {} },
-  say(t, slow) { try { speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(String(t).replace(/·/g, '').replace(/\(.*?\)/g, '')); u.lang = 'de-DE'; if (this.v) u.voice = this.v; u.rate = slow ? 0.55 : +S.rate || 0.9; speechSynthesis.speak(u) } catch (e) { toast('ဒီ browser မှာ အသံထွက်စနစ် မရှိပါ') } }
+  say(t, slow) {
+    try {
+      const busy = speechSynthesis.speaking || speechSynthesis.pending; speechSynthesis.cancel();
+      const u = new SpeechSynthesisUtterance(String(t).replace(/·/g, '').replace(/\(.*?\)/g, '').replace(/\s*\/\s*/g, ', ')); u.lang = 'de-DE'; if (this.v) u.voice = this.v; u.rate = slow ? 0.55 : +S.rate || 0.9;
+      // Chrome/Android can drop an utterance queued in the same tick as cancel()
+      if (busy) setTimeout(() => speechSynthesis.speak(u), 60); else speechSynthesis.speak(u);
+    } catch (e) { toast('ဒီ browser မှာ အသံထွက်စနစ် မရှိပါ') }
+  }
 };
 try { speechSynthesis.onvoiceschanged = () => { TTS.load(); if (U.tab === 'set') render() } } catch (e) {}
 
 let tt;
-function toast(m) { let t = $('.toast'); if (!t) { t = document.createElement('div'); t.className = 'toast'; t.setAttribute('role', 'status'); document.body.appendChild(t) } t.textContent = m; clearTimeout(tt); tt = setTimeout(() => t.remove(), 2200) }
+function toast(m) { let t = $('.toast'); if (!t) { t = document.createElement('div'); t.className = 'toast'; t.setAttribute('role', 'status'); document.body.appendChild(t) } t.textContent = m; clearTimeout(tt); tt = setTimeout(() => t.remove(), Math.max(2200, m.length * 70)) }
 
 /* ---------- filtering ---------- */
+// search ignores umlauts: "mude", "muede" and "müde" all find müde
+const base = s => s.replace(/[äàâ]/g, 'a').replace(/ö/g, 'o').replace(/ü/g, 'u').replace(/ß/g, 'ss').replace(/·/g, '');
+const HAY = new Map();
+const hay = w => { let h = HAY.get(w.id); if (!h) { h = (w.de + ' ' + w.lemma + ' ' + w.en + ' ' + w.my + ' ' + w.fam).toLowerCase(); h += ' ' + base(h); HAY.set(w.id, h) } const n = P[w.id]?.n; return n ? h + ' ' + n.toLowerCase() + ' ' + base(n.toLowerCase()) : h };
 function filtered(opts = {}) {
-  const q = $('#q').value.trim().toLowerCase(), pos = $('#pos').value, art = $('#art').value, src = $('#src').value, st = opts.ignoreStatus ? '' : $('#st').value;
+  const q = $('#q').value.trim().toLowerCase(), qs = q ? [...new Set([q, base(q), base(q.replace(/ae/g, 'a').replace(/oe/g, 'o').replace(/ue/g, 'u'))])] : [], pos = $('#pos').value, art = $('#art').value, src = $('#src').value, st = opts.ignoreStatus ? '' : $('#st').value;
   let a = W.filter(w => (U.ch === 'all' || w.ch == U.ch) && (!src || w.src === src) &&
     (!pos || (pos === 'other' ? !['n','v','adj','adv','prep','phr'].includes(w.pos) : w.pos === pos)) &&
     (!art || w.g === art) &&
     (!st || (st === 'star' ? P[w.id]?.s : st === 'weak' ? isWeak(w.id) : st === 'spdue' ? spDue(w.id) : st === 'spweak' ? spWeak(w.id) : st === 'artweak' ? artWeak(w.id) : status(w.id) === st)) &&
-    (!q || (w.de + ' ' + w.lemma + ' ' + w.en + ' ' + w.my + ' ' + w.fam + ' ' + (P[w.id]?.n || '')).toLowerCase().includes(q)));
+    (!q || qs.some(x => hay(w).includes(x))));
   const s = $('#sort').value;
   if (s === 'freq') a.sort((x, y) => y.z - x.z); else if (s === 'az') a.sort((x, y) => x.lemma.localeCompare(y.lemma, 'de')); else a.sort((x, y) => x.ch - y.ch || (x.o ?? x.id) - (y.o ?? y.id));
   return a;
@@ -81,14 +96,31 @@ function renderList() {
 }
 
 /* ---------- detail sheet with Back / Next ---------- */
-function openDetail(i, ctx) { if (ctx) ui.ctx = ctx; ui.di = i; renderDetail(); const w = BYID[ui.ctx[i]]; if (S.auto && w) TTS.say(w.de) }
-function closeDetail() { ui.di = -1; $('#sheet').innerHTML = ''; document.body.style.overflow = ''; if (U.tab === 'list') renderList(); else render() }
+// phone Back button / swipe-back closes the sheet (or leaves a drill) instead of leaving the app
+const pushNav = k => { try { if (history.state?.mwa !== k) history.pushState({ mwa: k }, '') } catch (e) {} };
+const popNav = k => { try { if (history.state?.mwa === k) history.back() } catch (e) {} };
+function openDetail(i, ctx) {
+  if (ctx) ui.ctx = ctx; ui.di = i; ui.retFocus = document.activeElement; pushNav('sheet'); renderDetail();
+  $('.sheet')?.focus({ preventScroll: true });
+  const w = BYID[ui.ctx[i]]; if (S.auto && w) TTS.say(w.de);
+}
+function closeDetail(fromPop) {
+  if (ui.di < 0) return;
+  const i = ui.di; ui.di = -1; $('#sheet').innerHTML = ''; document.body.style.overflow = '';
+  if (!fromPop) popNav('sheet');
+  if (U.tab === 'list') renderList(); else render();
+  const f = U.tab === 'list' ? $(`[data-open="${i}"]`) : ui.retFocus; if (f && document.contains(f)) f.focus({ preventScroll: true });
+}
+window.addEventListener('popstate', () => {
+  if (ui.di >= 0) { closeDetail(true); return }
+  if (U.tab === 'drill' && ui.drill) { ui.drill = null; render() }
+});
 function renderDetail() {
   const w = BYID[ui.ctx[ui.di]]; if (!w) return closeDetail();
   const p = P[w.id] || {}, c = w.conj, s = status(w.id);
   const statBtn = (k, l) => `<button data-mark="${k}" aria-pressed="${k === 'weak' ? !!p.w : (!p.w && s === k)}">${l}</button>`;
   document.body.style.overflow = 'hidden';
-  $('#sheet').innerHTML = `<div class="ov" id="ov"><section class="sheet" role="dialog" aria-modal="true" aria-label="${esc(w.de)}">
+  $('#sheet').innerHTML = `<div class="ov" id="ov"><section class="sheet" tabindex="-1" role="dialog" aria-modal="true" aria-label="${esc(w.de)}">
   <div class="shead"><button class="btn" data-close>← Liste</button><span class="hint">${ui.di + 1} / ${ui.ctx.length}</span>
     <span><button class="ib ${p.s ? 'on' : ''}" data-star="${w.id}" aria-label="Star">${p.s ? '★' : '☆'}</button><button class="ib" data-close aria-label="Close">✕</button></span></div>
   <div class="sbody" id="sbody">
@@ -97,7 +129,7 @@ function renderDetail() {
     <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap">${S.ipa ? `<span class="ipa">${esc(w.ipa)}</span>` : ''}<button class="btn" data-say="${esc(w.de)}">🔊 Listen</button><button class="btn" data-slow="${esc(w.de)}">🐢 Slow</button></div>
     <div><div class="my" style="font-size:20px">${esc(w.my)}</div><div>${esc(w.en)}</div></div>
     ${w.forms ? `<div class="sec"><h4>${w.pos === 'n' ? 'PLURAL' : w.pos === 'v' ? 'FORMEN (er/sie/es · Perfekt)' : 'FORMEN'}</h4>${esc(plural(w))}</div>` : ''}
-    ${c ? `<div class="sec"><h4>PRÄSENS${c.pret ? ' · Präteritum: ' + esc(c.pret) : ''}</h4><table class="cj">${c.table.map(r => `<tr><td>${esc(r[0])}</td><td>${esc(r[1])}</td></tr>`).join('')}${c.perf ? `<tr><td>Perfekt</td><td>${esc(c.perf)}</td></tr>` : ''}</table></div>` : ''}
+    ${c ? `<div class="sec"><h4>${c.tense ? esc(c.tense.toUpperCase()) + ' (' + esc(c.inf) + ')' : 'PRÄSENS'}${c.pret ? ' · Präteritum: ' + esc(c.pret) : ''}</h4><table class="cj">${c.table.map(r => `<tr><td>${esc(r[0])}</td><td>${esc(r[1])}</td></tr>`).join('')}${c.perf ? `<tr><td>Perfekt</td><td>${esc(c.perf)}</td></tr>` : ''}</table></div>` : ''}
     ${w.ex ? `<div class="sec"><h4>BEISPIEL</h4><div class="ex"><span>${esc(w.ex)}${w.exen ? `<br><span class="pl">${esc(w.exen)}</span>` : ''}</span><button class="ib" data-say="${esc(w.ex)}" aria-label="Beispiel vorlesen">🔊</button></div></div>` : ''}
     ${w.gr?.length ? `<div class="sec"><h4>GRAMMATIK</h4><ul class="gr my">${w.gr.map(g => `<li>${esc(g)}</li>`).join('')}</ul></div>` : ''}
     ${w.mn ? `<div class="sec"><h4>MNEMONIC · မှတ်ဉာဏ်ချိတ်</h4><div class="my">${esc(w.mn)}</div></div>` : ''}
@@ -125,15 +157,32 @@ function mark(id, k) {
 }
 
 /* ---------- flashcards ---------- */
-function buildQueue() { const a = filtered(), n = Date.now(); const due = a.filter(w => !P[w.id] || (P[w.id].b ?? -1) < 0 || P[w.id].d <= n); due.sort((x, y) => (isWeak(y.id) - isWeak(x.id)) || box(x.id) - box(y.id) || y.z - x.z); ui.fcQueue = (due.length ? due : a).map(w => w.id); ui.fcIdx = 0; ui.fcFlip = false }
+// daily cap on NEW cards, so reviews don't pile up (Leitner works only if due cards get done); 0 = no cap
+const newToday = () => NEWD[today()] || 0;
+const newLeft = () => { const cap = +S.newPerDay || 0; return cap ? Math.max(0, cap + (ui.extraNew || 0) - newToday()) : Infinity };
+const isNewCard = id => box(id) < 0;
+function buildQueue() {
+  const a = filtered(), n = Date.now();
+  const rev = a.filter(w => !isNewCard(w.id) && P[w.id].d <= n).sort((x, y) => (isWeak(y.id) - isWeak(x.id)) || box(x.id) - box(y.id) || y.z - x.z);
+  // new words keep the list's sort order (Frequency / Buch-Reihenfolge / A–Z), weak-marked first
+  const nw = a.filter(w => isNewCard(w.id)).sort((x, y) => isWeak(y.id) - isWeak(x.id)).slice(0, newLeft());
+  ui.fcQueue = [...rev, ...nw].map(w => w.id); ui.fcIdx = 0; ui.fcFlip = false; ui.fcBuilt = true;
+}
 function renderFC() {
-  if (!ui.fcQueue.length) buildQueue();
+  if (!ui.fcBuilt) buildQueue();
   const a = filtered(), known = a.filter(w => status(w.id) === 'known').length;
   const dir = U.fcDir || 'de';
   const w = BYID[ui.fcQueue[ui.fcIdx]];
-  let h = `<div class="bar2"><span class="meta">${ui.fcQueue.length - ui.fcIdx} cards left · ${known}/${a.length} known</span><span style="display:flex;gap:6px;flex-wrap:wrap">
+  const cap = +S.newPerDay || 0;
+  let h = `<div class="bar2"><span class="meta">${Math.max(0, ui.fcQueue.length - ui.fcIdx)} cards left · ${known}/${a.length} known${cap ? ` · New ဒီနေ့ ${newToday()}/${cap + (ui.extraNew || 0)}` : ''}</span><span style="display:flex;gap:6px;flex-wrap:wrap">
    <button class="chip" id="dir">${dir === 'de' ? 'Deutsch → မြန်မာ' : 'မြန်မာ → Deutsch'}</button><button class="chip" id="reset">Shuffle</button>${ui.undo ? '<button class="chip" id="undo">↶ Undo</button>' : ''}</span></div>`;
-  if (!w) { $('#view').innerHTML = h + '<p class="empty">ဒီအုပ်စုမှာ ကတ်တွေ အကုန်ပြီးပါပြီ 🎉 — Shuffle နှိပ်ပြီး ထပ်လေ့ကျင့်နိုင်ပါတယ်။</p>'; return }
+  if (!w) {
+    const newLeftInSet = a.filter(x => isNewCard(x.id)).length;
+    const capHit = newLeftInSet && newLeft() === 0;
+    $('#view').innerHTML = h + `<div class="empty"><p>${capHit ? `ဒီနေ့ due ကတ်တွေ ပြီးပါပြီ ✓ · New စကားလုံး ${newToday()} ခု လေ့လာပြီးပြီ (တစ်နေ့ limit ${cap + (ui.extraNew || 0)})။ မနက်ဖြန် ပြန်လာရင် due ကတ်တွေ ပေါ်လာပါမယ်။` : 'ဒီအုပ်စုမှာ ကတ်တွေ အကုန်ပြီးပါပြီ 🎉 — Shuffle နှိပ်ပြီး ထပ်လေ့ကျင့်နိုင်ပါတယ်။'}</p>
+      <p style="display:flex;gap:8px;justify-content:center;flex-wrap:wrap">${newLeftInSet ? `<button class="chip" id="morenew">+10 new words</button>` : ''}<button class="chip" id="reset">Shuffle — အကုန် ပြန်လှန်မယ်</button></p></div>`;
+    return;
+  }
   const g = gcls(w);
   const de = `<div class="big ${g ? g + '-t' : ''}">${esc(w.de)}</div>${S.ipa ? `<div class="ipa">${esc(w.ipa)}</div>` : ''}${w.pos === 'n' && w.forms ? `<div class="hint">Pl.: ${esc(plural(w))}</div>` : ''}${w.pos === 'v' ? `<div class="hint">${esc(w.forms)}</div>` : ''}`;
   const myf = `<div class="big my" style="font-size:clamp(22px,5.5vw,32px)">${esc(w.my)}</div><div class="hint">${esc(w.en)} · ${POSN[w.pos] || ''}</div>`;
@@ -157,12 +206,14 @@ function srs(id, r) { // r: 0 again, 1 good, 2 easy
 }
 function rate(r) {
   const id = ui.fcQueue[ui.fcIdx]; if (id == null) return;
-  ui.undo = { id, prev: JSON.stringify(P[id] || null), idx: ui.fcIdx, q: ui.fcQueue.slice(), d: today() };
+  const wasNew = isNewCard(id);
+  ui.undo = { id, prev: JSON.stringify(P[id] || null), idx: ui.fcIdx, q: ui.fcQueue.slice(), d: today(), wasNew };
+  if (wasNew) NEWD[ui.undo.d] = newToday() + 1;
   srs(id, r); save();
   if (r === 0) ui.fcQueue.splice(Math.min(ui.fcQueue.length, ui.fcIdx + 5), 0, id);
   ui.fcIdx++; ui.fcFlip = false; renderDue(); renderFC();
 }
-function undo() { const u = ui.undo; if (!u) return; const pv = JSON.parse(u.prev); if (pv) P[u.id] = pv; else delete P[u.id]; if (LOG[u.d]) LOG[u.d]--; ui.fcQueue = u.q; ui.fcIdx = u.idx; ui.fcFlip = false; ui.undo = null; save(); renderDue(); renderFC() }
+function undo() { const u = ui.undo; if (!u) return; const pv = JSON.parse(u.prev); if (pv) P[u.id] = pv; else delete P[u.id]; if (LOG[u.d]) LOG[u.d]--; if (u.wasNew && NEWD[u.d]) NEWD[u.d]--; ui.fcQueue = u.q; ui.fcIdx = u.idx; ui.fcFlip = false; ui.undo = null; save(); renderDue(); renderFC() }
 
 /* ---------- drills ---------- */
 // kind: 'spell' = typed, strict, own SRS track · 'rec' = recognition
@@ -286,7 +337,7 @@ function startDrill(mode, n, ids) {
   };
   if (!ids) pool.sort((a, b) => pri(a) - pri(b));
   ui.drill = { mode, items: pool.slice(0, n).map(w => w.id), i: 0, ok: 0, wrong: [], ans: null, hint: 0, failed: false, errs: {}, rq: {}, rqOk: 0, rqN: 0, all: filtered({ ignoreStatus: true }) };
-  ui.drill.n0 = ui.drill.items.length;
+  ui.drill.n0 = ui.drill.items.length; pushNav('drill');
   if (ui.drill.all.length < 4) ui.drill.all = W;
   renderDrill(); return true;
 }
@@ -430,11 +481,11 @@ function renderProg() {
   const tot = W.length, k = W.filter(w => status(w.id) === 'known').length, l = W.filter(w => status(w.id) === 'learn').length, wk = W.filter(w => isWeak(w.id)).length, st = W.filter(w => P[w.id]?.s).length;
   const ss = W.filter(w => spSure(w.id)).length, sdue = W.filter(w => spDue(w.id)).length, sw = W.filter(w => spWeak(w.id)).length, aw = W.filter(w => artWeak(w.id)).length;
   const errs = Object.entries(ERR).filter(e => e[1] > 0).sort((a, b) => b[1] - a[1]), emx = Math.max(1, ...errs.map(e => e[1]));
-  const days = [...Array(14)].map((_, i) => { const d = new Date(Date.now() - (13 - i) * DAY).toISOString().slice(0, 10); return [d, LOG[d] || 0] });
+  const days = [...Array(14)].map((_, i) => { const d = daysAgo(13 - i); return [d, LOG[d] || 0] });
   const mx = Math.max(1, ...days.map(d => d[1]));
-  let streak = 0; for (let i = 0; ; i++) { const d = new Date(Date.now() - i * DAY).toISOString().slice(0, 10); if (LOG[d]) streak++; else if (i > 0) break; if (i > 400) break }
+  let streak = 0; for (let i = 0; ; i++) { const d = daysAgo(i); if (LOG[d]) streak++; else if (i > 0) break; if (i > 400) break }
   const rows = Object.keys(CH).map(c => { const ws = W.filter(w => w.ch == c), kk = ws.filter(w => status(w.id) === 'known').length, ll = ws.filter(w => status(w.id) === 'learn').length, sk = ws.filter(w => spSure(w.id)).length; return `<div class="chrow"><button class="chip" data-gotoch="${esc(c)}" title="${esc(CH[c])}">${c == 0 ? 'Start' : 'L' + c}</button><div class="sbar" aria-label="${kk} known, ${ll} learning of ${ws.length}"><i class="k" style="width:${kk / ws.length * 100}%"></i><i class="l" style="width:${ll / ws.length * 100}%"></i></div><span class="hint">${kk}/${ws.length} · ✍${sk}</span></div>` }).join('');
-  $('#view').innerHTML = `<div class="kpis"><div class="kpi"><b>${k}</b><span class="hint">Known / ${tot}</span></div><div class="kpi"><b>${l}</b><span class="hint">Learning</span></div><div class="kpi"><b>${dueIds().length}</b><span class="hint">ဒီနေ့ due</span></div><div class="kpi"><b>${wk}</b><span class="hint">Weak</span></div><div class="kpi"><b>${streak}</b><span class="hint">ရက်ဆက် streak</span></div><div class="kpi"><b>${st}</b><span class="hint">★ Starred</span></div></div>
+  $('#view').innerHTML = `${needsBackup() ? `<div class="warnbox my">⚠ Progress backup ${S.lastBackup ? backupAge() + ' ရက် မလုပ်ရသေး' : 'တစ်ခါမှ မလုပ်ရသေး'}ပါ — ဖုန်းပျောက်/browser data ဖျက်ရင် progress အကုန် ပျောက်ပါမယ်။ <button class="chip" data-tab="set">⚙ Backup လုပ်မယ်</button></div>` : ''}<div class="kpis"><div class="kpi"><b>${k}</b><span class="hint">Known / ${tot}</span></div><div class="kpi"><b>${l}</b><span class="hint">Learning</span></div><div class="kpi"><b>${dueIds().length}</b><span class="hint">ဒီနေ့ due</span></div><div class="kpi"><b>${wk}</b><span class="hint">Weak</span></div><div class="kpi"><b>${streak}</b><span class="hint">ရက်ဆက် streak</span></div><div class="kpi"><b>${st}</b><span class="hint">★ Starred</span></div></div>
   <h3 class="sect">✍ Schreiben</h3>
   <div class="kpis"><div class="kpi"><b>${ss}</b><span class="hint">ရေးတတ်ပြီ (Box 3+) / ${tot}</span></div><div class="kpi"><b>${sdue}</b><span class="hint">ဒီနေ့ ပြန်ရေးရန်</span></div><div class="kpi"><b>${sw}</b><span class="hint">မှားဖူး · မခိုင်သေး</span></div><div class="kpi"><b>${aw}</b><span class="hint">Artikel weak</span></div></div>
   ${errs.length ? `<h3 style="margin:8px 0 6px">ကိုယ့်အမှား ပုံစံ <span class="hint">(spelling mistake types — အများဆုံးကို အရင်ပြင်)</span></h3><div class="ferr">${errs.map(([t, n]) => `<div class="frow"><span>${ERRN[t] || t}</span><div class="sbar"><i class="d" style="width:${n / emx * 100}%"></i></div><span class="hint">${n}</span></div>`).join('')}</div>` : '<p class="hint">Schreiben drills လုပ်ရင် ကိုယ့်အမှားပုံစံ (article, Groß/klein, Umlaut, ie/ei, Doppelkonsonant) ဒီမှာ ပေါ်လာပါမယ်။</p>'}
@@ -452,15 +503,28 @@ function renderSet() {
    <div class="field"><b>Speech rate · အမြန်နှုန်း: <span id="rv">${(+S.rate).toFixed(2)}</span></b><input id="sRate" type="range" min="0.5" max="1.2" step="0.05" value="${S.rate}"><button class="chip" data-say="Guten Tag! Ich lerne Deutsch." style="justify-self:start">🔊 Test</button></div>
    <div class="field"><b>Theme · အရောင်</b><span class="seg" role="group" aria-label="Theme">${[['system', 'Auto'], ['light', '☀ Light'], ['dark', '☾ Dark']].map(([v, n]) => `<button data-theme="${v}" aria-pressed="${S.theme === v}">${n}</button>`).join('')}</span></div>
    <div class="field"><b>✍ Schreiben</b>${toggles()}<span class="hint my">Goethe A1 Schreiben အတွက် strict ကို ဖွင့်ထားဖို့ အကြံပြုပါတယ် — ae/oe/ue, စာလုံးသေး Nomen တွေကို အမှားလို့ စစ်ပါတယ်။</span></div>
+   <div class="field"><b>Karten · New words / ရက်</b><select id="sNew">${[10, 15, 20, 30, 50, 0].map(n => `<option value="${n}" ${+S.newPerDay === n ? 'selected' : ''}>${n || 'Limit မထား'}</option>`).join('')}</select><span class="hint my">တစ်နေ့ စကားလုံးအသစ် ဘယ်နှလုံး ထည့်မလဲ။ များလွန်းရင် နောက်ရက်တွေမှာ due ကတ် ပုံလာပါမယ်။ A1 အတွက် ၁၅–၂၀ လောက် အကြံပြုပါတယ်။</span></div>
    <div class="field"><label><input type="checkbox" id="sAuto" ${S.auto ? 'checked' : ''}> Auto-play — ကတ်/detail ဖွင့်တာနဲ့ အသံထွက်</label><label><input type="checkbox" id="sIpa" ${S.ipa ? 'checked' : ''}> IPA ပြမယ်</label></div>
-   <div class="field"><b>Backup · Progress သိမ်းရန်</b><span class="hint my">Progress က ဒီ browser ထဲမှာပဲ ရှိပါတယ်။ ဖုန်းပြောင်းရင် (ဒါမှမဟုတ် artifact ↔ GitHub Pages) backup ကူးပါ။</span>
+   <div class="field"><b>Backup · Progress သိမ်းရန်</b><span class="hint my">Progress က ဒီ browser ထဲမှာပဲ ရှိပါတယ်။ ဖုန်းပြောင်းရင် (ဒါမှမဟုတ် artifact ↔ GitHub Pages) backup ကူးပါ။ iPhone Safari က app ကို ကြာကြာ မဖွင့်ရင် data ဖျက်တတ်လို့ Home Screen ထဲ ထည့်ပြီး သုံးပါ။</span>
+     <span class="hint">နောက်ဆုံး backup: <b>${S.lastBackup ? new Date(S.lastBackup).toLocaleDateString() : 'မလုပ်ရသေး'}</b>${storageNote ? ' · ' + storageNote : ''}</span>
      <span style="display:flex;gap:6px;flex-wrap:wrap"><button class="chip" id="bCopy">📋 Copy backup</button><button class="chip" id="bDown">⬇ Download</button><label class="chip" style="display:inline-grid;place-items:center">📂 File ဖွင့်<input type="file" id="bFile" accept=".json,application/json" hidden></label></span>
      <textarea id="bText" placeholder="Backup JSON ကို ဒီမှာ paste လုပ်ပြီး Restore နှိပ်ပါ"></textarea><button class="chip" id="bLoad" style="justify-self:start">♻ Restore</button></div>
    <div class="field"><b>Reset</b><span class="hint">Progress, stars, notes အားလုံး ဖျက်မယ်။ ပြန်ယူလို့ မရပါ။</span><button class="chip" id="bReset" style="justify-self:start;color:var(--die)">${ui.resetArm ? 'သေချာလား? ထပ်နှိပ်ပါ' : 'Reset all progress'}</button></div>
    <div class="hint">Miteinander A1.1 + A1.2 (L1–16) Lernwortschatz + Ergänzung · ${W.length} words · Data/IPA/frequency: wordfreq, espeak-ng · Source: <a href="https://github.com/robinmarks45-eng/miteinander-a1">GitHub</a></div></div>`;
 }
-const backup = () => JSON.stringify({ app: 'miteinander-a1', v: 3, date: new Date().toISOString(), P, LOG, ERR, S });
-function restore(txt) { try { const d = JSON.parse(txt); if (!d.P) throw 0; P = d.P; LOG = d.LOG || {}; ERR = d.ERR || {}; Object.assign(S, d.S || {}); save(); applyS(); toast('Restore ပြီးပါပြီ ✓'); render() } catch (e) { toast('Backup ဖိုင် မမှန်ပါ') } }
+function backedUp() { S.lastBackup = Date.now(); save(); if (U.tab === 'set') renderSet() }
+const backupAge = () => S.lastBackup ? Math.floor((Date.now() - S.lastBackup) / DAY) : Infinity;
+const needsBackup = () => Object.keys(P).length >= 30 && backupAge() >= 14;
+let storageNote = '';
+const backup = () => JSON.stringify({ app: 'miteinander-a1', v: 3, date: new Date().toISOString(), P, LOG, ERR, NEWD, S });
+const isObj = x => x && typeof x === 'object' && !Array.isArray(x);
+function restore(txt) {
+  try {
+    const d = JSON.parse(txt); if (!isObj(d) || !isObj(d.P)) throw 0;
+    P = d.P; LOG = isObj(d.LOG) ? d.LOG : {}; ERR = isObj(d.ERR) ? d.ERR : {}; NEWD = isObj(d.NEWD) ? d.NEWD : {}; if (isObj(d.S)) Object.assign(S, d.S);
+    ui.fcBuilt = false; save(); applyS(); toast('Restore ပြီးပါပြီ ✓'); render();
+  } catch (e) { toast('Backup ဖိုင် မမှန်ပါ') }
+}
 
 /* ---------- shell ---------- */
 function applyS() { const r = document.documentElement; r.style.setProperty('--fs', S.font + 'px'); if (S.theme === 'system') r.removeAttribute('data-theme'); else r.dataset.theme = S.theme; TTS.load() }
@@ -474,7 +538,7 @@ function render() {
   ({ list: renderList, fc: renderFC, drill: renderDrill, prog: renderProg, set: renderSet })[U.tab]();
   renderDue();
 }
-function reset() { ui.limit = 60; ui.fcQueue = []; ui.undo = null; render() }
+function reset() { ui.limit = 60; ui.fcQueue = []; ui.fcBuilt = false; ui.undo = null; render() }
 
 document.addEventListener('click', e => {
   const t = e.target.closest('button,[data-open],label.chip'); if (!t) { if (e.target.id === 'ov') closeDetail(); return }
@@ -496,16 +560,17 @@ document.addEventListener('click', e => {
   if (d.info) { openDetail(0, [+d.info]); return }
   if (t.id === 'undo') { undo(); return }
   if (t.id === 'dir') { U.fcDir = (U.fcDir || 'de') === 'de' ? 'my' : 'de'; ui.fcFlip = false; renderFC(); return }
+  if (t.id === 'morenew') { ui.extraNew = (ui.extraNew || 0) + 10; buildQueue(); renderFC(); return }
   if (t.id === 'reset') { const a = filtered().map(w => w.id); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]] } ui.fcQueue = a; ui.fcIdx = 0; ui.fcFlip = false; renderFC(); return }
   if (d.drill) { if (startDrill(d.drill, +d.n)) render(); return }
-  if (t.id === 'dhome') { ui.drill = null; render(); return }
+  if (t.id === 'dhome') { ui.drill = null; popNav('drill'); render(); return }
   if (t.id === 'dnext') { nextQ(); return }
   if (t.id === 'skip') { revealSpell(); return }
   if (t.id === 'hint') { const D = ui.drill; D.hint = Math.min(3, D.hint + 1); renderSpell(); if (D.hint === 3) TTS.say(spellTarget(BYID[D.items[D.i]], D.mode).say, true); return }
   if (t.id === 'override') { overrideSpell(); return }
   if (t.id === 'dskipnext') { nextQ(); return }
   if (t.id === 'dwrong') { const D = ui.drill; startDrill(D.mode, D.wrong.length, D.wrong.slice()); return }
-  if (d.spellone) { const id = +d.spellone; ui.di = -1; $('#sheet').innerHTML = ''; document.body.style.overflow = ''; U.tab = 'drill'; save(); render(); startDrill('sm', 1, [id]); render(); return }
+  if (d.spellone) { const id = +d.spellone; ui.di = -1; $('#sheet').innerHTML = ''; document.body.style.overflow = ''; try { if (history.state?.mwa === 'sheet') history.replaceState({ mwa: 'drill' }, '') } catch (er) {} U.tab = 'drill'; save(); render(); startDrill('sm', 1, [id]); render(); return }
   if (d.theme) { S.theme = d.theme; save(); applyS(); renderSet(); return }
   if (d.ch2) { const i = $('#ain'); if (i) { const s = i.selectionStart ?? i.value.length; i.value = i.value.slice(0, s) + d.ch2 + i.value.slice(i.selectionEnd ?? s); i.focus(); i.setSelectionRange(s + 1, s + 1) } return }
   if (d.opt) { const w = BYID[ui.drill.items[ui.drill.i]]; answer(+d.opt === w.id, { pick: +d.opt }); TTS.say(w.de); return }
@@ -513,10 +578,10 @@ document.addEventListener('click', e => {
   if (d.wopen !== undefined) { openDetail(+d.wopen, ui.drill.wrong.slice()); return }
   if (d.gotoch !== undefined) { U.ch = d.gotoch; U.tab = 'list'; save(); reset(); return }
   if (d.quick) { const q = d.quick; $('#st').value = q === 'due' ? '' : q; U.ch = 'all'; U.tab = q === 'due' ? 'fc' : 'drill'; save(); reset(); if (q !== 'due') { startDrill('sm', 20); render() } return }
-  if (t.id === 'bCopy') { navigator.clipboard?.writeText(backup()).then(() => toast('Backup copy ပြီးပါပြီ — Notes/Files ထဲ paste လုပ်ထားပါ'), () => { $('#bText').value = backup(); toast('Copy မရလို့ အောက်က box ထဲ ထည့်ပေးထားပါတယ်') }); return }
-  if (t.id === 'bDown') { try { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([backup()], { type: 'application/json' })); a.download = 'miteinander-a1-backup-' + today() + '.json'; a.click() } catch (er) {} $('#bText').value = backup(); return }
+  if (t.id === 'bCopy') { navigator.clipboard?.writeText(backup()).then(() => backedUp() || toast('Backup copy ပြီးပါပြီ — Notes/Files ထဲ paste လုပ်ထားပါ'), () => { $('#bText').value = backup(); toast('Copy မရလို့ အောက်က box ထဲ ထည့်ပေးထားပါတယ်') }); return }
+  if (t.id === 'bDown') { try { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([backup()], { type: 'application/json' })); a.download = 'miteinander-a1-backup-' + today() + '.json'; a.click(); backedUp() } catch (er) {} $('#bText').value = backup(); return }
   if (t.id === 'bLoad') { restore($('#bText').value); return }
-  if (t.id === 'bReset') { if (!ui.resetArm) { ui.resetArm = 1; renderSet(); setTimeout(() => { ui.resetArm = 0 }, 4000); return } P = {}; LOG = {}; ERR = {}; ui.resetArm = 0; save(); toast('Reset ပြီးပါပြီ'); render(); return }
+  if (t.id === 'bReset') { if (!ui.resetArm) { ui.resetArm = 1; renderSet(); setTimeout(() => { ui.resetArm = 0 }, 4000); return } P = {}; LOG = {}; ERR = {}; NEWD = {}; ui.fcBuilt = false; ui.resetArm = 0; save(); toast('Reset ပြီးပါပြီ'); render(); return }
 });
 document.addEventListener('click', e => { const c = e.target.closest('#card'); if (c && U.tab === 'fc' && !e.target.closest('button')) { ui.fcFlip = !ui.fcFlip; c.classList.toggle('f') } });
 document.addEventListener('submit', e => { if (e.target.id === 'aform') { e.preventDefault(); const v = $('#ain').value; if (v.trim()) checkSpell(v) } });
@@ -525,6 +590,7 @@ document.addEventListener('change', e => {
   if (['sort', 'pos', 'art', 'src', 'st'].includes(id)) { if (id === 'pos') $('#art').value = ''; ui.drill = null; reset(); return }
   if (id === 'sVoice') { S.voice = e.target.value; save(); TTS.load(); TTS.say('Hallo! Ich bin ' + S.voice.split(' ')[0]) }
   if (id === 'sAuto') { S.auto = e.target.checked; save() }
+  if (id === 'sNew') { S.newPerDay = +e.target.value; ui.fcBuilt = false; save() }
   if (id === 'sIpa') { S.ipa = e.target.checked; save() }
   if (id === 'sRate') { S.rate = +e.target.value; save() }
   const tg = { oCase: 'strictCase', oUml: 'strictUml', oArt: 'askArt', oRetry: 'retry' }[id]; if (tg) { S[tg] = e.target.checked; save(); document.querySelectorAll('#' + id).forEach(x => x.checked = S[tg]); if (U.tab === 'drill' && !ui.drill) renderDrillHome() }
@@ -555,6 +621,9 @@ fetch('words.json').then(r => r.json()).then(d => {
   const nb = W.filter(w => w.src === 'book').length;
   $('#sub').textContent = `${W.length} words · Miteinander ${nb} + Ergänzung ${W.length - nb} · 🔊 · IPA · မြန်မာ / English`;
   render();
+  if (needsBackup() && load('mwa1-bkrem', '') !== today()) { store('mwa1-bkrem', today()); setTimeout(() => toast('⚠ Progress backup မလုပ်ရသေးပါ — Settings → Backup'), 1200) }
 }).catch(() => { $('#sub').textContent = 'words.json ဖွင့်လို့ မရပါ — internet စစ်ပြီး reload လုပ်ပါ။' });
+// ask the browser not to evict localStorage (Safari/Chrome may clear data of sites not opened for a while)
+try { navigator.storage?.persisted?.().then(p => p || (Object.keys(P).length ? navigator.storage.persist() : p)).then(p => { storageNote = p ? 'storage: persistent ✓' : '' }) } catch (e) {}
 if ('serviceWorker' in navigator && location.protocol === 'https:' && /github\.io$/.test(location.hostname)) { navigator.serviceWorker.register('sw.js').catch(() => {}) }
 }
