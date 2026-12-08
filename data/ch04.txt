@@ -1,6 +1,6 @@
 # Lektion 4 · Samir – Das ist meine Familie.
 n|die Familie|Familien|family|မိသားစု|Das ist Samirs Familie.|family|der Familienname, familiär|die Eltern, die Geschwister
-n|das Picknick|Picknicks|picnic|ပျော်ပွဲစား|Brunos Familie macht ein Picknick.|English|picknicken|der Park
+n|das Picknick|Picknicke|picnic|ပျော်ပွဲစား|Brunos Familie macht ein Picknick.|English|picknicken|der Park
 v|lernen|lernt, hat gelernt|to learn|သင်ယူတယ်|Samir und Bruno lernen zusammen.|"learn" ≈ lernen|der Lerner, kennen·lernen|studieren
 n|die Mutter|Mütter|mother|အမေ|Vera ist Timos Mutter.|"mother" ≈ Mutter|die Mama, die Muttersprache, die Großmutter|der Vater
 n|der Sohn|Söhne|son|သား|Timo ist Veras Sohn.|"son" ≈ Sohn|der Enkel|die Tochter

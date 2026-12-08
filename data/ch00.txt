@@ -1,46 +1,68 @@
-# Start – Willkommen! (Ergänzung: Grundwortschatz)
+# Start – Willkommen!
 # pos|de|forms|en|my|example|mnemonic|family|assoc
-+phr|Hallo!||hello / hi|မင်္ဂလာပါ (ရင်းနှီးသူ)|Hallo, ich bin Maria.|English "hello" နဲ့ တူ — အလွယ်ဆုံး|Hallo → Hallöchen|↔ Tschüss
-+phr|Guten Morgen!||good morning|မင်္ဂလာနံနက်ခင်းပါ|Guten Morgen, Frau Gómez!|Morgen = မနက် (morning နဲ့ M တူ)|der Morgen, morgens|Guten Tag / Guten Abend
-+phr|Guten Tag!||good day / hello (formal)|မင်္ဂလာပါ (ယဉ်ကျေးပုံစံ)|Guten Tag, Herr Yavuz.|Tag = day (T ↔ D)|der Tag, täglich|Guten Morgen / Guten Abend
-+phr|Guten Abend!||good evening|မင်္ဂလာညနေခင်းပါ|Guten Abend! Wie geht's?|Abend = "a-bend" နေဝင်ပြီး ကွေ့သွား → ညနေ|der Abend, abends, das Abendessen|Gute Nacht!
-+phr|Gute Nacht!||good night|ကောင်းသောညပါ (အိပ်ခါနီး)|Gute Nacht, Alma!|Nacht ≈ night|die Nacht, nachts|Guten Abend (တွေ့ချိန်) ↔ Gute Nacht (ခွဲချိန်)
-+phr|Tschüss!||bye|တာ့တာ / သွားပြီနော် (ရင်းနှီး)|Tschüss, bis morgen!|"ချူး" ဆိုပြီး လက်ပြ|Tschau|↔ Hallo
-+phr|Auf Wiedersehen!||goodbye (formal)|နောက်မှ ပြန်တွေ့မယ် (ယဉ်ကျေး)|Auf Wiedersehen, Frau Bär!|wieder (ပြန်) + sehen (မြင်) = ပြန်မြင်မယ်|wieder, sehen, Auf Wiederhören (ဖုန်း)|↔ Guten Tag
+phr|Hallo!||hello / hi|မင်္ဂလာပါ (ရင်းနှီးသူ)|Hallo, ich bin Maria.|English "hello" နဲ့ တူ — အလွယ်ဆုံး|Hallo → Hallöchen|↔ Tschüss
+phr|Guten Morgen!||good morning|မင်္ဂလာနံနက်ခင်းပါ|Guten Morgen, Frau Gómez!|Morgen = မနက် (morning နဲ့ M တူ)|der Morgen, morgens|Guten Tag / Guten Abend
+phr|Guten Tag!||good day / hello (formal)|မင်္ဂလာပါ (ယဉ်ကျေးပုံစံ)|Guten Tag, Herr Yavuz.|Tag = day (T ↔ D)|der Tag, täglich|Guten Morgen / Guten Abend
+phr|Guten Abend!||good evening|မင်္ဂလာညနေခင်းပါ|Guten Abend! Wie geht's?|Abend = "a-bend" နေဝင်ပြီး ကွေ့သွား → ညနေ|der Abend, abends, das Abendessen|Gute Nacht!
+phr|Gute Nacht!||good night|ကောင်းသောညပါ (အိပ်ခါနီး)|Gute Nacht, Alma!|Nacht ≈ night|die Nacht, nachts|Guten Abend (တွေ့ချိန်) ↔ Gute Nacht (ခွဲချိန်)
+phr|Tschüs!||bye|တာ့တာ / သွားပြီနော် (ရင်းနှီး)|Tschüss, bis morgen!|"ချူး" ဆိုပြီး လက်ပြ (Miteinander: Tschüs · Tschüss လည်း မှန်)|Tschau|↔ Hallo
+phr|Auf Wiedersehen!||goodbye (formal)|နောက်မှ ပြန်တွေ့မယ် (ယဉ်ကျေး)|Auf Wiedersehen, Frau Bär!|wieder (ပြန်) + sehen (မြင်) = ပြန်မြင်မယ်|wieder, sehen, Auf Wiederhören (ဖုန်း)|↔ Guten Tag
 +phr|Auf Wiederhören!||goodbye (on the phone)|(ဖုန်းမှာ) နောက်မှ ပြန်ပြောမယ်|Danke, auf Wiederhören!|hören = ကြား → ဖုန်းမှာ ပြန်ကြားမယ်|hören, Auf Wiedersehen|Telefon
 +phr|Bis morgen!||see you tomorrow|မနက်ဖြန်တွေ့မယ်|Tschüss, bis morgen!|bis = until|bis bald, bis später|morgen ↔ heute
-+phr|danke||thank you|ကျေးဇူးတင်ပါတယ်|Danke, gut!|"thank" နဲ့ အသံဆင် (th→d)|der Dank, danken, Vielen Dank!|↔ bitte
+phr|danke||thank you|ကျေးဇူးတင်ပါတယ်|Danke, gut!|"thank" နဲ့ အသံဆင် (th→d)|der Dank, danken, Vielen Dank!|↔ bitte
 +phr|bitte||please / you're welcome / here you are|ကျေးဇူးပြု၍ / ရပါတယ် / ရော့ပါ|Ein Kaffee, bitte.|"bit" လေး ပေးပါ → please|die Bitte, bitten|Danke! – Bitte!
 +adv|ja||yes|ဟုတ်ကဲ့|Ja, genau!|"yah" — ခေါင်းညိတ်|jawohl|↔ nein, doch
 +adv|nein||no|မဟုတ်ဘူး / ဟင့်အင်း|Nein, ich komme aus Polen.|"nine" (9) — no!|nicht, kein|↔ ja
 +phr|Entschuldigung!|die Entschuldigung, -en|excuse me / sorry|တောင်းပန်ပါတယ် / ခဏလောက်|Entschuldigung, wo ist die Post?|Schuld = အပြစ် → ent- ဖယ် → အပြစ်ဖယ်ပေး|entschuldigen, die Schuld|Tut mir leid
-+phr|Wie bitte?||pardon? / sorry, what?|ဘာပြောလိုက်တာလဲ (ထပ်ပြောပါ)|Wie bitte? Noch einmal, bitte.|"how please?" → ထပ်ပြောပါ|wie, bitte|Noch einmal, bitte.
-+num|null||zero|သုည|Meine Nummer: null, eins, fünf …|"null" = ဘာမှမရှိ (null value)|die Null|eins
-+num|eins||one|တစ်|Eins, zwei, drei!|"ein" = a/one|ein, einmal, einzeln|zwei
-+num|zwei||two|နှစ်|Ich habe zwei Kinder.|"twy" ≈ two|zweimal, der/die zweite, zwölf|eins, drei
-+num|drei||three|သုံး|Drei Euro, bitte.|"dry" ≈ three|dreimal, dreißig, dreizehn|zwei, vier
-+num|vier||four|လေး|Wir sind vier Personen.|"fear" ≈ four|vierzehn, vierzig, das Viertel|drei, fünf
-+num|fünf||five|ငါး|Fünf Minuten, bitte.|"fünf" ≈ five (f…f)|fünfzehn, fünfzig|vier, sechs
-+num|sechs||six|ခြောက်|Es ist sechs Uhr.|"sex" ≈ six|sechzehn (s ပြုတ်), sechzig|fünf, sieben
-+num|sieben||seven|ခုနစ်|Die Woche hat sieben Tage.|"see-ben" ≈ seven|siebzehn, siebzig (en ပြုတ်)|sechs, acht
-+num|acht||eight|ရှစ်|Ich stehe um acht auf.|"acht" ≈ eight|achtzehn, achtzig, achten|sieben, neun
-+num|neun||nine|ကိုး|Neun Euro neunzig.|"noin" ≈ nine|neunzehn, neunzig|acht, zehn
-+num|zehn||ten|ဆယ်|Zehn Minuten Pause.|"tsen" ≈ ten (z=ts)|-zehn (13–19), zehnmal|neun, elf
-+num|elf||eleven|ဆယ့်တစ်|Elf Spieler im Team.|"elf" ≈ eleven|elfmal|zehn, zwölf
-+num|zwölf||twelve|ဆယ့်နှစ်|Es ist zwölf Uhr – Mittag!|"zwölf" ≈ twelve (tw→zw)|zwölfmal|elf, dreizehn
-+num|dreizehn||thirteen|ဆယ့်သုံး|Sie ist dreizehn Jahre alt.|3 + zehn: unit အရင် ပြီးမှ ဆယ်|vierzehn, fünfzehn, sechzehn, siebzehn …|zwanzig
+phr|Wie bitte?||pardon? / sorry, what?|ဘာပြောလိုက်တာလဲ (ထပ်ပြောပါ)|Wie bitte? Noch einmal, bitte.|"how please?" → ထပ်ပြောပါ|wie, bitte|Noch einmal, bitte.
+phr|Mein Name ist …||my name is …|ကျွန်တော့်နာမည်က … ပါ|Mein Name ist Hamid.|Name = နာမည် (English name)|der Name, heißen|Ich heiße … / Ich bin …
+phr|Ich bin …||I am …|ကျွန်တော် … ပါ|Ich bin Maria.|bin ≈ "been" → I am|sein (ich bin, du bist)|Ich heiße …
+n|der Name|Namen|name|နာမည်|Mein Name ist Hamid.|"name" နဲ့ တူ|der Vorname, der Familienname, nennen|n-Deklination: den Namen
+phr|Ich komme aus …||I come from …|ကျွန်တော် … က လာတာပါ|Ich komme aus Polen.|aus = out of → ဇာတိ|kommen, woher|Ich wohne in …
+phr|Und du?||and you? (informal)|မင်းကော|Ich komme aus Syrien. Und du?|du = မင်း (ရင်းနှီး)|du, dir, dich|Und Sie? (formal)
+n|Spanien|Sg.|Spain|စပိန်နိုင်ငံ|Maria kommt aus Spanien.|Spain ≈ Spanien|der Spanier, die Spanierin, Spanisch|aus Spanien
+n|Italien|Sg.|Italy|အီတလီနိုင်ငံ|Enrico kommt aus Italien.|Italy ≈ Italien|der Italiener, Italienisch|aus Italien
+n|Polen|Sg.|Poland|ပိုလန်နိုင်ငံ|Ich komme aus Polen.|Poland ≈ Polen|der Pole, die Polin, Polnisch|aus Polen
+n|Rumänien|Sg.|Romania|ရိုမေးနီးယားနိုင်ငံ|Dorina kommt aus Rumänien.|Romania ≈ Rumänien|der Rumäne, Rumänisch|aus Rumänien
+n|Bulgarien|Sg.|Bulgaria|ဘူလ်ဂေးရီးယားနိုင်ငံ|Ich komme aus Bulgarien.|Bulgaria ≈ Bulgarien|Bulgarisch|aus Bulgarien
+n|Irak|Sg.|Iraq|အီရတ်နိုင်ငံ|Er kommt aus Irak.|Iraq ≈ Irak|irakisch|aus Irak / aus dem Irak
+n|Eritrea|Sg.|Eritrea|အီရီထရီးယားနိုင်ငံ|Daniel kommt aus Eritrea.|E-R-I-T-R-E-A buchstabieren|eritreisch|aus Eritrea
+n|Syrien|Sg.|Syria|ဆီးရီးယားနိုင်ငံ|Rabia kommt aus Syrien.|Syria ≈ Syrien|syrisch, Arabisch|aus Syrien
+n|die Türkei|Sg.|Turkey|တူရကီနိုင်ငံ|Ayse kommt aus der Türkei.|die ပါတဲ့ နိုင်ငံ → aus der / in der Türkei|der Türke, die Türkin, Türkisch|aus der Türkei (article ပါ!)
+n|die Slowakei|Sg.|Slovakia|ဆလိုဗက်ကီးယားနိုင်ငံ|Dana und Libor kommen aus der Slowakei.|die ပါတဲ့ နိုင်ငံ (-ei → die)|Slowakisch|aus der Slowakei (article ပါ!)
+n|die USA|Pl.|the USA|အမေရိကန်ပြည်ထောင်စု|Tom kommt aus den USA.|Plural နိုင်ငံ → aus den / in den USA|amerikanisch, Englisch|aus den USA (Dativ Pl.)
+num|null||zero|သုည|Meine Nummer: null, eins, fünf …|"null" = ဘာမှမရှိ (null value)|die Null|eins
+num|eins||one|တစ်|Eins, zwei, drei!|"ein" = a/one|ein, einmal, einzeln|zwei
+num|zwei||two|နှစ်|Ich habe zwei Kinder.|"twy" ≈ two|zweimal, der/die zweite, zwölf|eins, drei
+num|drei||three|သုံး|Drei Euro, bitte.|"dry" ≈ three|dreimal, dreißig, dreizehn|zwei, vier
+num|vier||four|လေး|Wir sind vier Personen.|"fear" ≈ four|vierzehn, vierzig, das Viertel|drei, fünf
+num|fünf||five|ငါး|Fünf Minuten, bitte.|"fünf" ≈ five (f…f)|fünfzehn, fünfzig|vier, sechs
+num|sechs||six|ခြောက်|Es ist sechs Uhr.|"sex" ≈ six|sechzehn (s ပြုတ်), sechzig|fünf, sieben
+num|sieben||seven|ခုနစ်|Die Woche hat sieben Tage.|"see-ben" ≈ seven|siebzehn, siebzig (en ပြုတ်)|sechs, acht
+num|acht||eight|ရှစ်|Ich stehe um acht auf.|"acht" ≈ eight|achtzehn, achtzig, achten|sieben, neun
+num|neun||nine|ကိုး|Neun Euro neunzig.|"noin" ≈ nine|neunzehn, neunzig|acht, zehn
+num|zehn||ten|ဆယ်|Zehn Minuten Pause.|"tsen" ≈ ten (z=ts)|-zehn (13–19), zehnmal|neun, elf
+num|elf||eleven|ဆယ့်တစ်|Elf Spieler im Team.|"elf" ≈ eleven|elfmal|zehn, zwölf
+num|zwölf||twelve|ဆယ့်နှစ်|Es ist zwölf Uhr – Mittag!|"zwölf" ≈ twelve (tw→zw)|zwölfmal|elf, dreizehn
+num|dreizehn||thirteen|ဆယ့်သုံး|Sie ist dreizehn Jahre alt.|3 + zehn: unit အရင် ပြီးမှ ဆယ်|vierzehn, fünfzehn, sechzehn, siebzehn …|zwanzig
+num|vierzehn||fourteen|ဆယ့်လေး|Mein Sohn ist vierzehn.|4 + zehn|vier, vierzig|dreizehn, fünfzehn
+num|fünfzehn||fifteen|ဆယ့်ငါး|Seite fünfzehn, bitte.|5 + zehn|fünf, fünfzig, die Viertelstunde (15 Min.)|vierzehn, sechzehn
+num|sechzehn||sixteen|ဆယ့်ခြောက်|Sie ist sechzehn Jahre alt.|sechs + zehn, s ပြုတ် → sechzehn|sechs, sechzig|fünfzehn, siebzehn
+num|siebzehn||seventeen|ဆယ့်ခုနစ်|Bus Nummer siebzehn.|sieben + zehn, -en ပြုတ် → siebzehn|sieben, siebzig|sechzehn, achtzehn
+num|achtzehn||eighteen|ဆယ့်ရှစ်|Mit achtzehn ist man erwachsen.|8 + zehn|acht, achtzig|siebzehn, neunzehn
+num|neunzehn||nineteen|ဆယ့်ကိုး|Es ist neunzehn Uhr.|9 + zehn|neun, neunzig|achtzehn, zwanzig
 +num|hundert||hundred|ရာ|Hundert Euro – das ist teuer!|"hundred" နဲ့ တူ|zweihundert, das Hundert|tausend
 +num|tausend||thousand|ထောင်|Das kostet tausend Euro.|"thousand" ≈ tausend|zweitausend, die Million|hundert
-+adj|rot|röter, am rötesten|red|အနီရောင်|Das Auto ist rot.|"rot" ≈ red (r…t)|das Rot, rötlich|grün, blau
-+adj|blau||blue|အပြာရောင်|Der Himmel ist blau.|"blau" ≈ blue|hellblau, dunkelblau|rot, grün
-+adj|grün||green|အစိမ်းရောင်|Die Blätter sind grün.|"grün" ≈ green|hellgrün, das Grün|blau, gelb
-+adj|gelb||yellow|အဝါရောင်|Die Banane ist gelb.|"gelb" ≈ yellow (g→y)|das Gelb|grün, orange
-+adj|schwarz||black|အနက်ရောင်|Ich trinke den Kaffee schwarz.|Schwarzenegger ≈ black|das Schwarz|↔ weiß
-+adj|weiß||white|အဖြူရောင်|Der Schnee ist weiß.|"vice" အဖြူ — wheat|das Weiß, Weißwein|↔ schwarz
-+adj|grau||grey|မီးခိုးရောင်|Meine Haare sind grau.|"grau" ≈ grey|grauhaarig|schwarz, weiß
-+adj|braun||brown|အညိုရောင်|Der Tisch ist braun.|"braun" ≈ brown|bräunlich|grün, gelb
-+adj|orange||orange (colour)|လိမ္မော်ရောင်|Die Jacke ist orange.|English နဲ့ တူ|die Orange (ဖရဲ)|gelb, rot
-+adj|rosa||pink|ပန်းရောင်|Das Kleid ist rosa.|rose (နှင်းဆီ) → ပန်းရောင်|pink|rot, lila
-+adj|lila||purple|ခရမ်းရောင်|Meine Lieblingsfarbe ist Lila.|lilac ပန်း → ခရမ်း|violett|rosa, blau
+adj|rot|röter, am rötesten|red|အနီရောင်|Das Auto ist rot.|"rot" ≈ red (r…t)|das Rot, rötlich|grün, blau
+adj|blau||blue|အပြာရောင်|Der Himmel ist blau.|"blau" ≈ blue|hellblau, dunkelblau|rot, grün
+adj|grün||green|အစိမ်းရောင်|Die Blätter sind grün.|"grün" ≈ green|hellgrün, das Grün|blau, gelb
+adj|gelb||yellow|အဝါရောင်|Die Banane ist gelb.|"gelb" ≈ yellow (g→y)|das Gelb|grün, orange
+adj|schwarz||black|အနက်ရောင်|Ich trinke den Kaffee schwarz.|Schwarzenegger ≈ black|das Schwarz|↔ weiß
+adj|weiß||white|အဖြူရောင်|Der Schnee ist weiß.|"vice" အဖြူ — wheat|das Weiß, Weißwein|↔ schwarz
+adj|grau||grey|မီးခိုးရောင်|Meine Haare sind grau.|"grau" ≈ grey|grauhaarig|schwarz, weiß
+adj|braun||brown|အညိုရောင်|Der Tisch ist braun.|"braun" ≈ brown|bräunlich|grün, gelb
++adj|orange||orange (colour)|လိမ္မော်ရောင်|Die Jacke ist orange.|English နဲ့ တူ|die Orange (လိမ္မော်သီး)|gelb, rot
+adj|rosa||pink|ပန်းရောင်|Das Kleid ist rosa.|rose (နှင်းဆီ) → ပန်းရောင်|pink|rot, lila
+adj|lila||purple|ခရမ်းရောင်|Meine Lieblingsfarbe ist Lila.|lilac ပန်း → ခရမ်း|violett|rosa, blau
 +n|das Alphabet|Sg.|alphabet|အက္ခရာ|Das Alphabet hat 26 Buchstaben.|A-B (alpha-beta)|der Buchstabe, buchstabieren|ABC
 +n|der Buchstabe|Buchstaben|letter (of alphabet)|စာလုံး၊ အက္ခရာ|Wie viele Buchstaben hat Ihr Name?|Buch (စာအုပ်) + Stab (တုတ်) → စာလုံးတုတ်|buchstabieren, das Alphabet|n-Deklination: den Buchstaben

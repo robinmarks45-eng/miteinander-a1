@@ -269,6 +269,11 @@ if os.path.exists('words.json'):
     for e in json.load(open('words.json', encoding='utf-8'))['words']:
         OLD[(e['ch'], e['de'])] = e['id']
         OLD_IPA.setdefault(e['de'], e.get('ipa', ''))
+if os.path.exists('data/ipa_extra.tsv'):
+    for l in open('data/ipa_extra.tsv', encoding='utf-8'):
+        if l.strip() and not l.startswith('#'):
+            k, v = l.rstrip('\n').split('\t', 1)
+            if not OLD_IPA.get(k): OLD_IPA[k] = v
 if not HAVE_ESPEAK:
     print('espeak-ng not found: keeping IPA from the existing words.json (new words get no IPA)')
 next_id = max(OLD.values(), default=0) + 1
@@ -276,6 +281,8 @@ next_id = max(OLD.values(), default=0) + 1
 from collections import Counter as _C
 _dc = _C(d for (_, d) in OLD)
 OLD_DE = {d: i for (c, d), i in OLD.items() if _dc[d] == 1}
+# new headword -> old headword (spelling aligned with the Miteinander book)
+RENAMED = {'Tschüs!': 'Tschüss!'}
 used = set()
 final = []
 for i, r in enumerate(out):
@@ -283,6 +290,8 @@ for i, r in enumerate(out):
     oid = OLD.get((r['ch'], r['de']))
     if oid is None or oid in used:
         oid = OLD_DE.get(r['de'])
+    if oid is None or oid in used:
+        oid = OLD_DE.get(RENAMED.get(r['de'], ''))  # headword respelled to match the book: keep its id/progress
     if oid is None or oid in used:
         oid = next_id; next_id += 1
     used.add(oid)
