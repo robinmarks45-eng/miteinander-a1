@@ -7,6 +7,17 @@ Vocabulary web app built on **Miteinander! A1.1 + A1.2 (Lektion 1–16)** Lernwo
 - Each word: article (colour-coded der/die/das), plural / verb forms, full Präsens table + Perfekt, IPA (espeak-ng), 🔊 TTS, Burmese + English meaning, book example sentence, auto grammar rules, mnemonic, word family, associations
 - Modes: **Liste**, **Karteikarten** (Leitner spaced repetition, progress in localStorage), **der · die · das** article drill
 
+### v3.3 — fixes & study flow
+- **Fixed data:** `war (sein)` / `hatte (haben)` showed a broken Präsens table (*du wast, er wat*) → now a proper Präteritum table; wrong grammar notes removed (*gehen/geben* are not "untrennbar ge-"; *werden, halten, (ein)laden, möchten* don't follow the "-ten/-den → du arbeitest" rule). `build.py` fixed so a rebuild keeps them right
+- **Karten: New words / day** (Settings, default 20): due reviews first, then at most N new words per day in the list's sort order (Buch-Reihenfolge works); "+10 new words" when you want more. Stops reviews from piling up
+- **Phone Back button** closes the word sheet / leaves a drill instead of closing the app
+- **Search ignores umlauts:** `mude`, `muede` and `müde` all find *müde*
+- **Days are local days:** streak and 14-day chart used UTC, so a review at 00:30 in Germany counted for the previous day
+- **Backup safety:** last backup date in Settings, reminder (Fortschritt + one toast a day) if 30+ words have progress and no backup for 14 days; asks the browser for persistent storage; restore validates the file
+- Older phones (iOS Safari < 17.5, Chrome < 123) lost all colours because of CSS `light-dark()` → fallback added
+- Offline: service worker falls back to the cached copy after 3.5 s on a weak connection instead of hanging
+- `build.py` runs without espeak-ng (keeps existing IPA); `tools/smoke_test.js` = jsdom smoke test
+
 ### v3 — Schreiben (spelling lab)
 - **Üben → ✍ Schreiben**: Bedeutung → Schreiben, Diktat, Lückentext, Plural, Perfekt — all typed and **strict** (Groß/klein, ä/ö/ü/ß; `ae` for `ä` counts as a mistake). Toggles for strict case / umlaut / article / retry
 - **Re-test:** a missed word comes back 4 questions later with the answer hidden (retrieval, not copying); summary shows first-try score and re-test score separately

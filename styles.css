@@ -5,6 +5,14 @@
    LAYOUT: chapter rail, tabs (bottom bar on phones), filters, work area; word detail as a sheet with Back/Next. */
 :root{color-scheme:light dark;--bg:light-dark(#fbfbf9,#121416);--card:light-dark(#fff,#1b1e21);--ink:light-dark(#16181a,#eceae6);--mute:light-dark(#5d6166,#a4a8ad);--line:light-dark(#e3e2dd,#2c3034);
 --der:light-dark(#1d5fd1,#7aa7ff);--die:light-dark(#d02c3a,#ff8590);--das:light-dark(#178a4c,#5fd394);--oth:light-dark(#8a7a68,#c9b8a3);--acc:light-dark(#16181a,#eceae6);--soft:light-dark(#f1f0eb,#23272b);--star:light-dark(#c98a00,#ffc94d);--warn:light-dark(#9a5b00,#ffb347);--warnbg:light-dark(#fff3dc,#3a2a10);--okbg:light-dark(#e7f6ee,#12301f);--nobg:light-dark(#fde8ea,#3a161b);--case:light-dark(#7b3fc4,#c39bff);--fs:17px}
+
+/* Fallback for browsers without light-dark() (iOS Safari < 17.5, Chrome < 123): without it every colour variable is invalid */
+@supports not (color:light-dark(#000,#fff)){
+:root{--bg:#fbfbf9;--card:#fff;--ink:#16181a;--mute:#5d6166;--line:#e3e2dd;--der:#1d5fd1;--die:#d02c3a;--das:#178a4c;--oth:#8a7a68;--acc:#16181a;--soft:#f1f0eb;--star:#c98a00;--warn:#9a5b00;--warnbg:#fff3dc;--okbg:#e7f6ee;--nobg:#fde8ea;--case:#7b3fc4}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#121416;--card:#1b1e21;--ink:#eceae6;--mute:#a4a8ad;--line:#2c3034;--der:#7aa7ff;--die:#ff8590;--das:#5fd394;--oth:#c9b8a3;--acc:#eceae6;--soft:#23272b;--star:#ffc94d;--warn:#ffb347;--warnbg:#3a2a10;--okbg:#12301f;--nobg:#3a161b;--case:#c39bff}}
+:root[data-theme=dark]{--bg:#121416;--card:#1b1e21;--ink:#eceae6;--mute:#a4a8ad;--line:#2c3034;--der:#7aa7ff;--die:#ff8590;--das:#5fd394;--oth:#c9b8a3;--acc:#eceae6;--soft:#23272b;--star:#ffc94d;--warn:#ffb347;--warnbg:#3a2a10;--okbg:#12301f;--nobg:#3a161b;--case:#c39bff}
+}
+.warnbox{background:var(--warnbg);color:var(--ink);border:1px solid var(--warn);border-radius:12px;padding:10px 12px;margin:0 0 12px;display:flex;gap:10px;align-items:center;flex-wrap:wrap;justify-content:space-between}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{-webkit-text-size-adjust:100%}
@@ -153,3 +161,4 @@ textarea{width:100%;min-height:76px;border:1px solid var(--line);border-radius:1
  header{padding-top:12px;flex-wrap:wrap;align-items:center}header>div{flex:1 1 220px}.pill{padding:6px 11px;min-height:36px}h1{font-size:23px}.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.chtitle{font-size:17px}.face{padding:16px}
 }
 @media(prefers-reduced-motion:reduce){.inner{transition:none}}
+.sheet:focus{outline:none}
