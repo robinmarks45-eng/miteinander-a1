@@ -7,6 +7,14 @@ Vocabulary web app built on **Miteinander! A1.1 + A1.2 (Lektion 1–16)** Lernwo
 - Each word: article (colour-coded der/die/das), plural / verb forms, full Präsens table + Perfekt, IPA (espeak-ng), 🔊 TTS, Burmese + English meaning, book example sentence, auto grammar rules, mnemonic, word family, associations
 - Modes: **Liste**, **Karteikarten** (Leitner spaced repetition, progress in localStorage), **der · die · das** article drill
 
+### v3.5 — sentences, Goethe Schreiben, two-device sync
+- **Üben → 🧩 Sätze** (built from the 1,250 book/example sentences, no new data needed):
+  - **Satzbau** — tap the word tiles into the right order (Verb position 2, W-/Ja-Nein-Frage, Satzklammer); English + Burmese shown as the prompt; "my order is also right" override for valid alternatives
+  - **Artikel + Kasus** — *Das ist ___ X* / *Ich finde ___ X gut* / *Was ist mit ___ X?* → der · die · das · den · dem, with the rule in Burmese; n-Deklination nouns use the declined form (*den Kollegen*)
+  - **Satz-Diktat** — listen to the whole sentence and type it (punctuation not graded, Groß/klein + Umlaut follow the strict toggles), character diff on mistakes
+- **📝 Goethe A1 Schreiben** (`schreiben.json`): Teil 1 — 6 Formular tasks with auto-check; Teil 2 — 8 short-message tasks (Arbeit/Arzt/Wohnung/Einladung …) with a checklist (Anrede, the 3 points, Gruß, ~30 words, Sie/du) and a model answer; drafts auto-save. The checklist only looks for keywords — grammar is compared with the model by yourself
+- **Settings:** 📤 Share backup (Telegram/AirDrop/WhatsApp via the phone's share sheet), ♻ **Merge** restore (combine progress from two phones instead of overwriting), 📅 daily reminder as a calendar event (.ics, no server/push needed)
+
 ### v3.4 — checked against the book
 - Every chapter's Lernwortschatz (Start, L1–16, KB pp. 204–222 of A1.1 and A1.2) compared with the app (`tools/check_book.py`): all chapter words were already in, all 538 checkable noun genders match
 - **Start** is book vocabulary, not Ergänzung: greetings, Wie bitte?, danke, numbers 0–13, colours now count as Miteinander; added what was missing: *Mein Name ist …, Ich bin …, Ich komme aus …, Und du?, der Name*, the 11 countries (Spanien … die Slowakei, die USA) and 14–19
