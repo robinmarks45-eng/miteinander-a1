@@ -74,4 +74,3 @@ n|der Ort|Orte|place|နေရာ|Ort und Datum|"ort" — spot|der Wohnort, der 
 +n|die Bank|Banken|bank|ဘဏ်|Ich gehe zur Bank.|bank|das Konto|die Bank (Pl. Bänke) = ခုံ
 +n|das Konto|Konten|bank account|ဘဏ်စာရင်း|Ich habe ein Konto bei der Bank.|account|die Bank|
 +v|überweisen|überweist, hat überwiesen|to transfer (money)|ငွေလွှဲတယ်|Ich überweise die Miete.|über (ကျော်) + weisen|die Überweisung|
-+n|der Name|Namen|name|နာမည်|Bitte schreiben Sie Ihren Namen.|name|der Vorname|n-Deklination

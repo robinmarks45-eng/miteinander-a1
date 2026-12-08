@@ -2,10 +2,16 @@
 
 Vocabulary web app built on **Miteinander! A1.1 + A1.2 (Lektion 1–16)** Lernwortschatz, with gap-filling A1 words (Goethe A1 list / other A1 coursebooks), Burmese meanings, English translation of every example sentence.
 
-- **1,230 entries** — 994 from the Miteinander Lernwortschatz, 236 marked `Ergänzung`
+- **1,251 entries** — 1,050 from the Miteinander Lernwortschatz, 201 marked `Ergänzung`
 - Grouped by Miteinander chapter (Start, L1–L16), sorted by corpus frequency (wordfreq) by default
 - Each word: article (colour-coded der/die/das), plural / verb forms, full Präsens table + Perfekt, IPA (espeak-ng), 🔊 TTS, Burmese + English meaning, book example sentence, auto grammar rules, mnemonic, word family, associations
 - Modes: **Liste**, **Karteikarten** (Leitner spaced repetition, progress in localStorage), **der · die · das** article drill
+
+### v3.4 — checked against the book
+- Every chapter's Lernwortschatz (Start, L1–16, KB pp. 204–222 of A1.1 and A1.2) compared with the app (`tools/check_book.py`): all chapter words were already in, all 538 checkable noun genders match
+- **Start** is book vocabulary, not Ergänzung: greetings, Wie bitte?, danke, numbers 0–13, colours now count as Miteinander; added what was missing: *Mein Name ist …, Ich bin …, Ich komme aus …, Und du?, der Name*, the 11 countries (Spanien … die Slowakei, die USA) and 14–19
+- Book spelling/forms: *Tschüs* (progress kept), *das Picknick, -e* → Picknicke, *der Stock, -* → Stock; *billig* moved to L11 (book) from L6 Ergänzung
+- Burmese fix: *orange* — die Orange is လိမ္မော်သီး, not ဖရဲ
 
 ### v3.3 — fixes & study flow
 - **Fixed data:** `war (sein)` / `hatte (haben)` showed a broken Präsens table (*du wast, er wat*) → now a proper Präteritum table; wrong grammar notes removed (*gehen/geben* are not "untrennbar ge-"; *werden, halten, (ein)laden, möchten* don't follow the "-ten/-den → du arbeitest" rule). `build.py` fixed so a rebuild keeps them right

@@ -44,5 +44,4 @@ adj|richtig||correct / right|မှန်တယ်|Richtig? – Ja, richtig!|"ri
 v|denken|denkt, hat gedacht|to think|ထင်တယ်၊ စဉ်းစားတယ်|Ich denke, es geht.|"think" ↔ denken (th→d)|der Gedanke, nachdenken|Ich denke, … / Ich glaube, …
 adj|super||super / great|အရမ်းကောင်း|Wie geht's dir, Heba? – Super!|English နဲ့ တူ|toll, prima|↔ schlecht
 n|Europa|Sg. (das)|Europe|ဥရောပ|Er kommt aus Europa.|English Europe|der Europäer, europäisch, die EU|Asien, Afrika
-+n|der Name|Namen|name|နာမည်|Mein Name ist Ahmet Yavuz.|"name" နဲ့ တူ|der Vorname, der Familienname, nennen|n-Deklination: den Namen
 +n|das Land|Länder|country / land|နိုင်ငံ၊ ကျေးလက်|Aus welchem Land kommen Sie?|"land" နဲ့ တူ|Deutschland, das Herkunftsland, das Ausland|↔ die Stadt

@@ -15,7 +15,7 @@ n|das Beispiel|Beispiele|example|ဥပမာ|Hier ist ein Beispiel.|bei + Spiel
 phr|zum Beispiel||for example (z. B.)|ဥပမာ|Ich mag Obst, zum Beispiel Äpfel.|z. B. = e.g.|das Beispiel|
 n|die Heizung|Heizungen|heating|အပူပေးစနစ်|Die Heizung ist kaputt.|heizen → heat|heizen|
 n|der Strom|Sg.|electricity|လျှပ်စစ်|Strom kostet viel.|"stream" ≈ Strom|die Steckdose|
-n|der Stock|Stockwerke|floor (storey)|အထပ်|Die Wohnung ist im 3. Stock.|"stack" ≈ Stock|das Stockwerk|im ersten Stock
+n|der Stock|Stock|floor (storey)|အထပ်|Die Wohnung ist im 3. Stock.|"stack" ≈ Stock|das Stockwerk|im ersten Stock
 n|die Wohngemeinschaft (WG)|Wohngemeinschaften|shared flat|အခန်းဖော်များ အိမ်|Ein Zimmer in einer 3er-WG ist frei.|wohnen + Gemeinschaft (အသိုက်)|der Mitbewohner|WG
 n|das Zimmer|Zimmer|room|အခန်း|Das Zimmer ist möbliert.|"chamber" ≈ Zimmer|das Wohnzimmer, das Schlafzimmer|der Raum
 n|der Balkon|Balkone|balcony|ဝရန်တာ|Die Wohnung hat einen Balkon.|balcony|die Terrasse|
@@ -91,3 +91,4 @@ n|der Flohmarkt|Flohmärkte|flea market|ပစ္စည်းဟောင်း�
 +adv|oben||up / upstairs|အပေါ်မှာ|Das Bad ist oben.|"above" ≈ oben||↔ unten
 +adv|unten||down / downstairs|အောက်မှာ|Die Küche ist unten.|unter → unten||↔ oben
 +n|der Raum|Räume|room / space|အခန်း၊ နေရာ|Der Raum ist groß.|"room" ≈ Raum|auf·räumen|das Zimmer
+adj|billig||cheap|ဈေးပေါတယ်|Sind die Sachen auf dem Flohmarkt teuer oder billig?|"bill" သေးသေး → ဈေးပေါ|günstig, die Billigflüge|↔ teuer

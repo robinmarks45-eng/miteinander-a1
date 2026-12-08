@@ -74,7 +74,6 @@ prep|mit|+ Dativ|with|… နှင့်|Eis mit Sahne|"mit" ≈ with (mitt)|mi
 prep|ohne|+ Akkusativ|without|… မပါဘဲ|Eis ohne Sahne|"oh no!" — မပါဘူး||↔ mit
 adj|vegan||vegan|ဗီဂန် (တိရစ္ဆာန်ထွက်ကုန် မစား)|Alina, isst du vegan?|English|der Veganer|vegetarisch
 adj|vegetarisch||vegetarian|သက်သတ်လွတ်|Ich esse vegetarisch.|vegetable|der Vegetarier|vegan
-+adj|billig||cheap|ဈေးပေါ|Das Brot ist billig.|"bill" သေးသေး|günstig|↔ teuer
 +n|die Kasse|Kassen|checkout / till|ငွေရှင်းကောင်တာ|Bitte zahlen Sie an der Kasse.|cash ≈ Kasse|die Krankenkasse|
 +n|das Angebot|Angebote|offer|ဈေးလျှော့ပေးချက်|Heute gibt es ein Angebot.|an + bieten (ကမ်း)|an·bieten|
 +n|die Nudel|Nudeln|noodle / pasta|ခေါက်ဆွဲ|Ich esse gern Nudeln.|noodle ≈ Nudel|die Nudelsuppe|der Reis
