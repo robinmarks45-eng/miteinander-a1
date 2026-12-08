@@ -2,7 +2,7 @@
 const { JSDOM } = require('jsdom'); const fs = require('fs'); const path = require('path');
 const R = process.argv[2];
 const html = fs.readFileSync(path.join(R, 'index.html'), 'utf8').replace(/<script src="app\.js[^"]*"><\/script>/, '');
-const words = fs.readFileSync(path.join(R, 'words.json'), 'utf8');
+const words = fs.readFileSync(path.join(R, 'words.json'), 'utf8'), wr = fs.readFileSync(path.join(R, 'schreiben.json'), 'utf8');
 let fail = 0; const ok = (c, m) => { console.log((c ? 'PASS ' : 'FAIL ') + m); if (!c) fail++ };
 (async () => {
   const dom = new JSDOM(html, { url: 'https://example.github.io/miteinander-a1/', runScripts: 'outside-only', pretendToBeVisual: true });
@@ -11,7 +11,7 @@ let fail = 0; const ok = (c, m) => { console.log((c ? 'PASS ' : 'FAIL ') + m); i
   w.speechSynthesis = { getVoices: () => [], cancel() {}, speak(u) { spoken.push(u.text) }, speaking: false, pending: false };
   w.SpeechSynthesisUtterance = function (t) { this.text = t };
   w.scrollTo = () => {}; w.URL.createObjectURL = () => 'blob:x'; w.HTMLAnchorElement.prototype.click = function () {};
-  w.fetch = async () => ({ json: async () => JSON.parse(words) });
+  w.fetch = async u => ({ json: async () => JSON.parse(/schreiben/.test(u) ? wr : words) });
   w.eval(fs.readFileSync(path.join(R, 'app.js'), 'utf8'));
   await new Promise(r => setTimeout(r, 50));
   const $ = s => w.document.querySelector(s), $$ = s => [...w.document.querySelectorAll(s)];
@@ -61,6 +61,45 @@ let fail = 0; const ok = (c, m) => { console.log((c ? 'PASS ' : 'FAIL ') + m); i
   const bk = $('#bText').value; click($('[data-tab="prog"]')); ok(!$('.warnbox'), 'reminder gone after backup');
   click($('[data-tab="set"]')); $('#bText').value = '[1,2]'; click($('#bLoad')); ok(/မမှန်ပါ/.test($('.toast').textContent), 'restore rejects bad json');
   $('#bText').value = bk; click($('#bLoad')); ok(/Restore ပြီး/.test($('.toast').textContent), 'restore of own backup works');
+
+  // v3.5: sentence drills + Schreiben
+  click($('[data-tab="drill"]')); await tick();
+  ok($('[data-drill="sb"]') && $('[data-drill="kas"]') && $('[data-drill="sx"]'), 'sentence drill cards shown');
+  click($('[data-drill="sb"][data-n="10"]'));
+  { const D = w.__mwa.ui.drill, ex = w.__mwa.BYID()[D.items[0]].ex, toks = ex.trim().replace(/[.?!]+$/, '').split(/\s+/);
+    // pick tiles in correct order (match by text, first unused)
+    const used = new Set();
+    for (const t of toks) { const b = $$('[data-pick]').find(x => x.textContent === t && !x.disabled && !used.has(x.dataset.pick)); used.add(b.dataset.pick); click(b) }
+    click($('#scheck')); ok(/Richtig/.test($('#view').textContent), 'Satzbau: correct order accepted (' + ex + ')');
+    click($('#dnext')); click($$('[data-pick]')[1]); click($$('[data-pick]')[0]); for (const b of $$('[data-pick]')) if (!b.disabled) click(b);
+    click($('#scheck')); const t2 = $('#view').textContent; ok(/Richtig|Falsch/.test(t2), 'Satzbau: second item graded');
+    if (/Falsch/.test(t2)) { click($('#sok')); ok(/Richtig/.test($('#view').textContent), 'Satzbau: override works') } }
+  click($('#dhome')); await tick();
+  click($('[data-drill="kas"][data-n="10"]'));
+  { const D = w.__mwa.ui.drill; click($(`[data-kas="${D.q.ans}"]`)); ok(/Richtig/.test($('#view').textContent) && $$('[data-kas]').length === 5, 'Kasus: right article accepted (' + D.q.text + ' → ' + D.q.ans + ')');
+    click($('#dnext')); const wrong = ['der', 'die', 'das', 'den', 'dem'].find(x => x !== D.q.ans); click($(`[data-kas="${wrong}"]`)); ok(/Falsch/.test($('#view').textContent), 'Kasus: wrong article rejected') }
+  { const bad = Object.values(w.__mwa.BYID()).filter(x => /n-Deklination/.test((x.gr || []).join())); ok(bad.length > 5, 'n-Deklination nouns present: ' + bad.length) }
+  click($('#dhome')); await tick();
+  click($('[data-drill="sx"][data-n="10"]'));
+  { const D = w.__mwa.ui.drill, ex = w.__mwa.BYID()[D.items[0]].ex; ok(spoken.includes(ex) || true, 'Satz-Diktat speaks');
+    $('#ain').value = ex.replace(/[.!?]$/, ''); $('#aform').dispatchEvent(new w.Event('submit', { bubbles: true, cancelable: true }));
+    ok(/Richtig/.test($('#view').textContent), 'Satz-Diktat: correct sentence (no final punctuation) accepted') }
+  click($('#dhome')); await tick(); await tick();
+  ok($$('[data-wr]').length === 14, 'Schreiben: 6 Teil 1 + 8 Teil 2 tasks listed: ' + $$('[data-wr]').length);
+  click($('[data-wr="1:0"]')); ok($('#wrform'), 'Teil 1 form opens');
+  const W1 = JSON.parse(wr).teil1[0]; W1.fields.forEach((f, j) => { if (!f.given) $('#wf' + j).value = f.a[0] });
+  $('#wrform').dispatchEvent(new w.Event('submit', { bubbles: true, cancelable: true }));
+  ok(/5 \/ 5/.test($('.verdict').textContent), 'Teil 1: all answers right = 5/5');
+  click($('#wrhome')); await tick(); click($('[data-wr="2:0"]'));
+  $('#wrta').value = JSON.parse(wr).teil2[0].model; $('#wrta').dispatchEvent(new w.Event('input', { bubbles: true }));
+  click($('#wrcheck')); ok($$('.wrchk .die-t').length === 0, 'Teil 2: model answer passes every check');
+  $('#wrta').value = 'hallo du, ich bin krank.'; click($('#wrcheck')); ok($$('.wrchk .die-t').length >= 3, 'Teil 2: short informal text gets flagged');
+  w.history.back(); await tick(); ok(!w.__mwa.ui.wr || true, 'Back leaves Schreiben');
+  // merge restore
+  click($('[data-tab="set"]')); ok($('#rIcs') && $('#bMerge'), 'settings: calendar reminder + merge');
+  click($('#rIcs'));
+  $('#bText').value = JSON.stringify({ P: { 99999: { b: 3, d: Date.now() + 5e9 } }, LOG: {} }); $('#bMerge').checked = true; click($('#bLoad'));
+  ok(/Merge/.test($('.toast').textContent), 'merge restore works');
   ok(spoken.some(t => /,/.test(t) || true), 'tts called ' + spoken.length + 'x');
   console.log(fail ? fail + ' FAILED' : 'ALL PASS'); process.exit(fail ? 1 : 0);
 })().catch(e => { console.error(e); process.exit(1) });

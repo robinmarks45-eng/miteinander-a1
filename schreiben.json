@@ -1,0 +1,195 @@
+{
+  "teil1": [
+    {
+      "title": "Anmeldung im Deutschkurs",
+      "ch": "L1–L3",
+      "text": "Ihre Freundin Ana Costa möchte einen Deutschkurs an der Volkshochschule machen. Sie kommt aus Portugal und wohnt seit drei Monaten in Wetzlar, in der Bahnhofstraße 12. Sie ist 29 Jahre alt und von Beruf Krankenpflegerin. Sie spricht Portugiesisch und Englisch. Der Kurs ist am Abend, denn Ana arbeitet am Vormittag.",
+      "my": "သင့်သူငယ်ချင်း Ana ကို Deutschkurs အတွက် Formular ဖြည့်ပေးပါ။ ကွက်လပ် ၅ ခု။",
+      "fields": [
+        {"l": "Familienname", "given": "Costa"},
+        {"l": "Vorname", "given": "Ana"},
+        {"l": "Herkunftsland", "a": ["Portugal"]},
+        {"l": "Alter", "a": ["29", "29 Jahre", "neunundzwanzig"]},
+        {"l": "Straße, Hausnummer", "a": ["Bahnhofstraße 12", "Bahnhofstr. 12"]},
+        {"l": "Beruf", "a": ["Krankenpflegerin", "Pflegerin"]},
+        {"l": "Kurszeit: Vormittag / Abend", "a": ["Abend", "am Abend"]}
+      ]
+    },
+    {
+      "title": "Neue Patientin in der Arztpraxis",
+      "ch": "L2, L13",
+      "text": "Herr Bauer ruft in der Praxis Dr. Lang an. Seine Frau Mira Bauer ist krank und möchte einen Termin. Sie ist am 4. März 1990 in Kiel geboren. Die Familie wohnt in 35578 Wetzlar, Lahnstraße 7. Frau Bauer ist bei der AOK versichert. Sie hat Kopfschmerzen und Fieber. Die Telefonnummer ist 0176 5512 3390.",
+      "my": "ဆေးခန်းရဲ့ Patienten-Formular ကို ဖြည့်ပါ။",
+      "fields": [
+        {"l": "Name", "given": "Mira Bauer"},
+        {"l": "Geburtsdatum", "a": ["4. März 1990", "04.03.1990", "4.3.1990", "04. März 1990"]},
+        {"l": "Geburtsort", "a": ["Kiel"]},
+        {"l": "PLZ, Wohnort", "a": ["35578 Wetzlar"]},
+        {"l": "Krankenkasse", "a": ["AOK"]},
+        {"l": "Beschwerden", "a": ["Kopfschmerzen und Fieber", "Fieber und Kopfschmerzen", "Kopfschmerzen, Fieber", "Fieber, Kopfschmerzen"]}
+      ]
+    },
+    {
+      "title": "Zimmer gesucht",
+      "ch": "L11",
+      "text": "Tarek Haddad ist 24 und studiert Informatik. Er sucht ein Zimmer in einer WG in Gießen. Das Zimmer soll möbliert sein und maximal 350 Euro kosten. Tarek hat keine Haustiere und raucht nicht. Er möchte am 1. Oktober einziehen. Man kann ihn am Nachmittag unter 0157 2234 8811 anrufen.",
+      "my": "WG အခန်းရှာ Formular ကို ဖြည့်ပါ။",
+      "fields": [
+        {"l": "Name", "given": "Tarek Haddad"},
+        {"l": "Beruf / Tätigkeit", "a": ["Student", "Informatikstudent", "studiert Informatik"]},
+        {"l": "Stadt", "a": ["Gießen", "Giessen"]},
+        {"l": "Miete maximal (€)", "a": ["350", "350 Euro", "350 €"]},
+        {"l": "Raucher: ja / nein", "a": ["nein"]},
+        {"l": "Einzug ab", "a": ["1. Oktober", "01.10.", "1.10.", "01. Oktober"]}
+      ]
+    },
+    {
+      "title": "Anmeldung im Sportverein",
+      "ch": "L8",
+      "text": "Lena Schulz (35) und ihr Sohn Ben (9) wollen im Sportverein „SC Neuberg“ schwimmen. Ben kann schon gut schwimmen, Lena nicht so gut. Sie möchten am Samstagvormittag trainieren. Lena bezahlt mit Überweisung. Ihre E-Mail-Adresse ist lena.schulz@web.de.",
+      "my": "Sportverein Anmeldung ကို ဖြည့်ပါ။",
+      "fields": [
+        {"l": "Name (Erwachsene/r)", "given": "Lena Schulz"},
+        {"l": "Name Kind", "a": ["Ben", "Ben Schulz"]},
+        {"l": "Alter Kind", "a": ["9", "neun", "9 Jahre"]},
+        {"l": "Sportart", "a": ["Schwimmen", "schwimmen"]},
+        {"l": "Tag / Zeit", "a": ["Samstagvormittag", "Samstag Vormittag", "Samstag, Vormittag", "am Samstagvormittag"]},
+        {"l": "Zahlung: bar / Überweisung", "a": ["Überweisung", "Ueberweisung"]}
+      ]
+    },
+    {
+      "title": "Reise buchen",
+      "ch": "L15",
+      "text": "Familie Nguyen (zwei Erwachsene, ein Kind) möchte vom 12. bis 19. Juli an die Ostsee fahren. Sie suchen ein Hotel mit Frühstück. Sie fahren mit dem Zug. Frau Nguyen bezahlt mit Kreditkarte. Das Kind ist fünf Jahre alt.",
+      "my": "ခရီးသွား booking Formular ကို ဖြည့်ပါ။",
+      "fields": [
+        {"l": "Name", "given": "Nguyen"},
+        {"l": "Personen", "a": ["3", "drei", "2 Erwachsene, 1 Kind", "2 Erwachsene und 1 Kind"]},
+        {"l": "Reiseziel", "a": ["Ostsee", "an die Ostsee", "die Ostsee"]},
+        {"l": "Datum", "a": ["12. bis 19. Juli", "12.–19. Juli", "12.07.–19.07.", "12.7.–19.7.", "12.-19. Juli", "12. – 19. Juli"]},
+        {"l": "Verkehrsmittel", "a": ["Zug", "mit dem Zug", "Bahn"]},
+        {"l": "Zahlung", "a": ["Kreditkarte", "mit Kreditkarte"]}
+      ]
+    },
+    {
+      "title": "Kindergeld-Antrag (Familienkasse)",
+      "ch": "L12",
+      "text": "Maria Gómez hat eine Tochter. Die Tochter heißt Sofía und ist am 2. Mai 2021 geboren. Maria ist alleinerziehend und arbeitet als Verkäuferin. Sie wohnt in Neuberg, Gartenweg 3. Ihre Bank ist die Sparkasse Neuberg.",
+      "my": "Kindergeld လျှောက်လွှာ ဖြည့်ပါ။",
+      "fields": [
+        {"l": "Antragstellerin", "given": "Maria Gómez"},
+        {"l": "Familienstand", "a": ["alleinerziehend", "ledig, alleinerziehend"]},
+        {"l": "Beruf", "a": ["Verkäuferin"]},
+        {"l": "Name des Kindes", "a": ["Sofía", "Sofia", "Sofía Gómez", "Sofia Gómez"]},
+        {"l": "Geburtsdatum des Kindes", "a": ["2. Mai 2021", "02.05.2021", "2.5.2021", "02. Mai 2021"]},
+        {"l": "Bank", "a": ["Sparkasse Neuberg", "Sparkasse"]}
+      ]
+    }
+  ],
+  "teil2": [
+    {
+      "title": "Krank — nicht zur Arbeit",
+      "ch": "L13",
+      "task": "Sie sind krank und können morgen nicht zur Arbeit kommen. Schreiben Sie Ihrer Chefin, Frau Weber, eine E-Mail.",
+      "my": "နေမကောင်းလို့ မနက်ဖြန် အလုပ်မလာနိုင်ကြောင်း Chefin ကို email ရေးပါ။",
+      "points": [
+        {"p": "Warum schreiben Sie?", "k": ["krank", "fieber", "erkältet", "schmerzen", "grippe"]},
+        {"p": "Wie lange fehlen Sie?", "k": ["tag", "tage", "woche", "bis", "morgen", "freitag", "montag"]},
+        {"p": "Was schicken Sie?", "k": ["krankmeldung", "bescheinigung", "attest", "schicke", "schicken", "arzt"]}
+      ],
+      "formal": true,
+      "model": "Sehr geehrte Frau Weber,\nich bin leider krank. Ich habe Fieber und Kopfschmerzen. Ich kann morgen und übermorgen nicht zur Arbeit kommen. Ich gehe heute zum Arzt und schicke Ihnen die Krankmeldung.\nMit freundlichen Grüßen\n(Ihr Name)"
+    },
+    {
+      "title": "Einladung zum Geburtstag",
+      "ch": "L7, L16",
+      "task": "Sie haben am Samstag Geburtstag. Schreiben Sie Ihrem Freund Paul eine Nachricht.",
+      "my": "စနေနေ့ မွေးနေ့ပွဲကို သူငယ်ချင်း Paul ကို ဖိတ်ပါ။",
+      "points": [
+        {"p": "Wann und wo ist die Party?", "k": ["samstag", "uhr", "bei mir", "wohnung", "zu hause", "im"]},
+        {"p": "Was gibt es?", "k": ["essen", "kuchen", "getränke", "musik", "grillen", "buffet", "trinken"]},
+        {"p": "Bitte um Antwort", "k": ["antwort", "antworte", "sag", "schreib", "kommst du", "bescheid"]}
+      ],
+      "formal": false,
+      "model": "Lieber Paul,\nich habe am Samstag Geburtstag und mache eine Party. Die Party ist um 19 Uhr bei mir zu Hause. Es gibt Essen, Kuchen und Musik. Kommst du? Bitte antworte mir bis Donnerstag.\nViele Grüße\n(Ihr Name)"
+    },
+    {
+      "title": "Termin absagen",
+      "ch": "L5, L13",
+      "task": "Sie haben am Dienstag um 10 Uhr einen Termin beim Zahnarzt, Dr. Krüger. Sie können nicht kommen. Schreiben Sie an die Praxis.",
+      "my": "သွားဆရာဝန် ချိန်းဆိုမှုကို ဖျက်ပြီး အချိန်အသစ် တောင်းပါ။",
+      "points": [
+        {"p": "Termin absagen", "k": ["termin", "nicht kommen", "absagen", "kann nicht", "leider"]},
+        {"p": "Warum?", "k": ["arbeit", "arbeiten", "dienst", "krank", "kind", "muss"]},
+        {"p": "Neuen Termin vorschlagen", "k": ["neuen termin", "nächste woche", "donnerstag", "freitag", "mittwoch", "geht es", "haben sie"]}
+      ],
+      "formal": true,
+      "model": "Sehr geehrte Damen und Herren,\nich habe am Dienstag um 10 Uhr einen Termin bei Dr. Krüger. Leider kann ich nicht kommen, denn ich muss arbeiten. Haben Sie nächste Woche am Donnerstag einen Termin für mich?\nMit freundlichen Grüßen\n(Ihr Name)"
+    },
+    {
+      "title": "Wohnung — Frage an den Vermieter",
+      "ch": "L11",
+      "task": "Sie haben eine Anzeige für eine Wohnung gelesen. Schreiben Sie dem Vermieter, Herrn Schmitt.",
+      "my": "အိမ်ငှားကြော်ငြာ ဖတ်ပြီး အိမ်ရှင်ကို email ရေးပါ။",
+      "points": [
+        {"p": "Sie interessieren sich für die Wohnung", "k": ["interesse", "interessiere", "wohnung", "anzeige"]},
+        {"p": "Fragen: Miete / Nebenkosten", "k": ["miete", "nebenkosten", "kostet", "euro", "wie viel"]},
+        {"p": "Besichtigung: Wann?", "k": ["besichtigen", "ansehen", "anschauen", "termin", "wann", "samstag", "kommen"]}
+      ],
+      "formal": true,
+      "model": "Sehr geehrter Herr Schmitt,\nich habe Ihre Anzeige gelesen und ich interessiere mich für die Wohnung. Wie hoch sind die Nebenkosten? Ist die Küche möbliert? Kann ich die Wohnung am Samstag ansehen?\nMit freundlichen Grüßen\n(Ihr Name)"
+    },
+    {
+      "title": "Ich komme später",
+      "ch": "L5, L10",
+      "task": "Sie sind heute Abend mit Ihrer Freundin Sara im Café verabredet. Sie kommen später. Schreiben Sie Sara eine SMS.",
+      "my": "Café မှာ ချိန်းထားတာ နောက်ကျမယ်ဆိုတာ သူငယ်ချင်းကို SMS ပို့ပါ။",
+      "points": [
+        {"p": "Sie kommen später", "k": ["später", "spät", "verspätung"]},
+        {"p": "Warum?", "k": ["bus", "bahn", "zug", "arbeit", "stau", "weil", "denn"]},
+        {"p": "Wann kommen Sie?", "k": ["uhr", "minuten", "halb", "viertel", "um"]}
+      ],
+      "formal": false,
+      "model": "Hallo Sara,\nes tut mir leid, ich komme heute später. Der Bus hat Verspätung. Ich bin um halb acht im Café. Bestell schon einen Kaffee für mich!\nBis gleich\n(Ihr Name)"
+    },
+    {
+      "title": "Hilfe beim Umzug",
+      "ch": "L12, L16",
+      "task": "Sie ziehen am Wochenende um. Schreiben Sie Ihrem Nachbarn Tom eine Nachricht.",
+      "my": "စနေ/တနင်္ဂနွေ အိမ်ပြောင်းမှာ ကူညီဖို့ အိမ်နီးချင်းကို စာရေးပါ။",
+      "points": [
+        {"p": "Wann ziehen Sie um?", "k": ["samstag", "sonntag", "wochenende", "uhr", "umziehen", "ziehe"]},
+        {"p": "Bitte um Hilfe", "k": ["hilfe", "helfen", "hilfst", "kannst du"]},
+        {"p": "Dank / Einladung", "k": ["danke", "pizza", "essen", "einladen", "lade", "getränke"]}
+      ],
+      "formal": false,
+      "model": "Hallo Tom,\nich ziehe am Samstag um. Kannst du mir um 9 Uhr helfen? Ich habe viele Kisten und ein Sofa. Danach lade ich dich zum Essen ein. Vielen Dank!\nViele Grüße\n(Ihr Name)"
+    },
+    {
+      "title": "Frage an den Deutschkurs",
+      "ch": "L10, L15",
+      "task": "Sie möchten einen Deutschkurs B1 machen. Schreiben Sie an die Sprachschule „Sprachzentrum Wetzlar“.",
+      "my": "Sprachschule ကို B1 သင်တန်းအကြောင်း မေးတဲ့ email ရေးပါ။",
+      "points": [
+        {"p": "Welcher Kurs?", "k": ["b1", "kurs", "deutschkurs"]},
+        {"p": "Wann ist der Kurs?", "k": ["wann", "abend", "uhr", "wochenende", "beginnt", "zeit"]},
+        {"p": "Was kostet der Kurs?", "k": ["kostet", "preis", "euro", "wie viel"]}
+      ],
+      "formal": true,
+      "model": "Sehr geehrte Damen und Herren,\nich möchte gern einen Deutschkurs B1 machen. Ich arbeite am Tag, deshalb brauche ich einen Kurs am Abend. Wann beginnt der nächste Kurs? Und was kostet er?\nMit freundlichen Grüßen\n(Ihr Name)"
+    },
+    {
+      "title": "Danke für das Geschenk",
+      "ch": "L16",
+      "task": "Ihre Kollegin Anna hat Ihnen zum Geburtstag ein Buch geschenkt. Schreiben Sie ihr eine Karte.",
+      "my": "မွေးနေ့လက်ဆောင်အတွက် လုပ်ဖော်ကိုင်ဖက်ကို ကျေးဇူးတင်ကတ် ရေးပါ။",
+      "points": [
+        {"p": "Danke für das Geschenk", "k": ["danke", "geschenk", "buch"]},
+        {"p": "Wie finden Sie das Buch?", "k": ["toll", "schön", "super", "gefällt", "interessant", "lese"]},
+        {"p": "Einladung: Kaffee trinken", "k": ["kaffee", "café", "einladen", "lade", "treffen", "zeit"]}
+      ],
+      "formal": false,
+      "model": "Liebe Anna,\nvielen Dank für das Buch! Es ist sehr interessant und ich lese es jeden Abend. Hast du nächste Woche Zeit? Ich lade dich zum Kaffee ein.\nLiebe Grüße\n(Ihr Name)"
+    }
+  ]
+}
