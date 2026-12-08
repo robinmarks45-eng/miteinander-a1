@@ -1,4 +1,4 @@
-/* Miteinander A1 Wortschatz — v3.7 (book texts & per-lesson review) */
+/* Miteinander A1 Wortschatz — v3.8 (book texts & per-lesson review) */
 {
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -14,7 +14,7 @@ const store = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)) } cat
 let P = load('mwa1-progress', {});            // id -> {b, d, s(star), w(weak), n(note), st(studied)}
 let LOG = load('mwa1-log', {});               // yyyy-mm-dd -> reviews
 let ERR = load('mwa1-errs', {});              // spelling mistake type -> count
-let S = Object.assign({ voice: '', rate: 0.9, auto: false, font: 17, ipa: true, view: 'compact', theme: 'system', strictCase: true, strictUml: true, askArt: true, retry: true, newPerDay: 20, lastBackup: 0 }, load('mwa1-settings', {}));
+let S = Object.assign({ voice: '', rate: 0.9, auto: false, font: 17, ipa: true, view: 'compact', theme: 'system', strictCase: true, strictUml: true, askArt: true, retry: true, newPerDay: 20, lastBackup: 0, exLang: 'both' }, load('mwa1-settings', {}));
 let NEWD = load('mwa1-new', {});              // yyyy-mm-dd -> new cards introduced in Karten
 const U = Object.assign({ ch: 'all', tab: 'list' }, load('mwa1-ui', {}));
 if (!['list', 'fc', 'drill', 'prog', 'set'].includes(U.tab)) U.tab = 'list';
@@ -77,6 +77,8 @@ const gcls = w => w.g.includes('/') ? '' : w.g;
 const chName = c => c == 0 ? 'Start' : 'L' + c;
 const srcTag = w => w.src === 'supp' ? '<span class="tag s" title="Ergänzung — Miteinander စာအုပ်ထဲ မပါ">+</span>' : w.src === 'text' ? '<span class="tag t" title="Lektion ရဲ့ text / exercise ထဲက — Lernwortschatz မှာ မပါ">📖</span>' : '';
 const revTag = w => U.ch !== 'all' && U.rev && w.ch != U.ch ? `<span class="tag r" title="${esc(chName(w.ch))} မှာ စသင်ခဲ့တဲ့ စကားလုံး">↩ ${chName(w.ch)}</span>` : '';
+// translation of the example sentence: Burmese, English or both (Settings)
+const exTr = (w, sep = ' · ') => { const m = S.exLang || 'both', a = []; if (m !== 'en' && w.exmy) a.push(`<span class="my">${esc(w.exmy)}</span>`); if (m !== 'my' && w.exen) a.push(esc(w.exen)); return a.join(sep) };
 const SRCN = { book: 'Miteinander Lernwortschatz', supp: 'Ergänzung', text: 'Lektion text / Übung ထဲက (Lernwortschatz မှာ မပါ)' };
 const head = w => { const m = w.de.match(/^(der\/die|der|die|das)\s+(.*)$/); return m ? `<span class="art">${esc(m[1])}</span> ${esc(m[2])}` : esc(w.de) };
 const plural = w => w.pos === 'n' ? (w.forms === 'Sg.' ? 'nur Sg.' : w.forms === 'Pl.' ? 'nur Pl.' : w.forms ? 'die ' + w.forms : '') : w.forms;
@@ -95,7 +97,7 @@ function renderList() {
     <button class="rmain" data-open="${i}" aria-label="${esc(w.de)} — details">
       <div class="w">${head(w)}${w.pos === 'n' && w.forms ? ` <span class="pl">· ${esc(plural(w))}</span>` : ''}${srcTag(w)}${revTag(w)}${stTag(w.id)}</div>
       <div class="mm my">${esc(w.my)} <span class="pl">· ${esc(w.en)}</span></div>
-      ${S.view === 'full' ? `<div class="exl">${w.pos === 'v' ? esc(w.forms) + ' · ' : ''}${esc(w.ex)}${w.exen ? ' — ' + esc(w.exen) : ''}</div>` : ''}
+      ${S.view === 'full' ? `<div class="exl">${w.pos === 'v' ? esc(w.forms) + ' · ' : ''}${esc(w.ex)}${exTr(w) ? ' — ' + exTr(w) : ''}</div>` : ''}
     </button>
     <div class="ract"><button class="ib" data-say="${esc(w.de)}" aria-label="${esc(w.de)} အသံထွက်">🔊</button><button class="ib ${P[w.id]?.s ? 'on' : ''}" data-star="${w.id}" aria-label="Star">${P[w.id]?.s ? '★' : '☆'}</button></div>
   </div>`).join('');
@@ -140,7 +142,7 @@ function renderDetail() {
     <div><div class="my" style="font-size:20px">${esc(w.my)}</div><div>${esc(w.en)}</div></div>
     ${w.forms ? `<div class="sec"><h4>${w.pos === 'n' ? 'PLURAL' : w.pos === 'v' ? 'FORMEN (er/sie/es · Perfekt)' : 'FORMEN'}</h4>${esc(plural(w))}</div>` : ''}
     ${c ? `<div class="sec"><h4>${c.tense ? esc(c.tense.toUpperCase()) + ' (' + esc(c.inf) + ')' : 'PRÄSENS'}${c.pret ? ' · Präteritum: ' + esc(c.pret) : ''}</h4><table class="cj">${c.table.map(r => `<tr><td>${esc(r[0])}</td><td>${esc(r[1])}</td></tr>`).join('')}${c.perf ? `<tr><td>Perfekt</td><td>${esc(c.perf)}</td></tr>` : ''}</table></div>` : ''}
-    ${w.ex ? `<div class="sec"><h4>BEISPIEL</h4><div class="ex"><span>${esc(w.ex)}${w.exen ? `<br><span class="pl">${esc(w.exen)}</span>` : ''}</span><button class="ib" data-say="${esc(w.ex)}" aria-label="Beispiel vorlesen">🔊</button></div></div>` : ''}
+    ${w.ex ? `<div class="sec"><h4>BEISPIEL</h4><div class="ex"><span>${esc(w.ex)}${exTr(w) ? `<br><span class="pl">${exTr(w, '<br>')}</span>` : ''}</span><button class="ib" data-say="${esc(w.ex)}" aria-label="Beispiel vorlesen">🔊</button></div></div>` : ''}
     ${w.gr?.length ? `<div class="sec"><h4>GRAMMATIK</h4><ul class="gr my">${w.gr.map(g => `<li>${esc(g)}</li>`).join('')}</ul></div>` : ''}
     ${w.mn ? `<div class="sec"><h4>MNEMONIC · မှတ်ဉာဏ်ချိတ်</h4><div class="my">${esc(w.mn)}</div></div>` : ''}
     ${w.fam ? `<div class="sec"><h4>WORTFAMILIE · ဆက်စပ်စကားလုံး</h4>${esc(w.fam)}</div>` : ''}
@@ -197,7 +199,7 @@ function renderFC() {
   const de = `<div class="big ${g ? g + '-t' : ''}">${esc(w.de)}</div>${S.ipa ? `<div class="ipa">${esc(w.ipa)}</div>` : ''}${w.pos === 'n' && w.forms ? `<div class="hint">Pl.: ${esc(plural(w))}</div>` : ''}${w.pos === 'v' ? `<div class="hint">${esc(w.forms)}</div>` : ''}`;
   const myf = `<div class="big my" style="font-size:clamp(22px,5.5vw,32px)">${esc(w.my)}</div><div class="hint">${esc(w.en)} · ${POSN[w.pos] || ''}</div>`;
   const back = `<div style="text-align:center">${dir === 'de' ? myf : de}</div>
-   ${w.ex ? `<div class="ex"><span>${esc(w.ex)}${w.exen ? `<br><span class="pl">${esc(w.exen)}</span>` : ''}</span><button class="ib" data-say="${esc(w.ex)}" aria-label="Beispiel">🔊</button></div>` : ''}
+   ${w.ex ? `<div class="ex"><span>${esc(w.ex)}${exTr(w) ? `<br><span class="pl">${exTr(w, '<br>')}</span>` : ''}</span><button class="ib" data-say="${esc(w.ex)}" aria-label="Beispiel">🔊</button></div>` : ''}
    ${w.mn ? `<div class="my">💡 ${esc(w.mn)}</div>` : ''}${w.gr?.[0] ? `<div class="my hint">${esc(w.gr[0])}</div>` : ''}${w.fam ? `<div class="hint">↳ ${esc(w.fam)}</div>` : ''}`;
   h += `<div class="fc"><div class="prog"><i style="width:${a.length ? known / a.length * 100 : 0}%"></i></div>
    <div class="card ${g} ${ui.fcFlip ? 'f' : ''}" id="card" role="button" tabindex="0" aria-label="Karte umdrehen">
@@ -421,7 +423,7 @@ function renderSpell() {
   let q = '';
   if (D.mode === 'sm') q = `<div class="my" style="font-size:24px">${esc(w.my)}</div><div class="hint">${esc(w.en)} · ${POSN[w.pos] || ''}${T.art && S.askArt ? ' · <b>der/die/das</b> + Nomen' : ''}</div>`;
   else if (D.mode === 'sd') q = `<div style="display:flex;gap:8px;justify-content:center"><button class="btn pri" data-say="${esc(T.say)}" style="font-size:20px">🔊 နားထောင်</button><button class="btn" data-slow="${esc(T.say)}">🐢</button></div>${D.hint || D.ans ? `<div class="my">${esc(w.my)} <span class="pl">· ${esc(w.en)}</span></div>` : '<div class="hint">Ctrl+Space = ထပ်နားထောင် · Hint = အဓိပ္ပာယ်</div>'}`;
-  else if (D.mode === 'sc') q = `<div style="font-size:21px;line-height:1.5">${esc(T.cz.text)}</div><div class="hint">${esc(w.exen || '')}</div><div class="my hint">${esc(w.my)} · ${esc(w.en)}</div>`;
+  else if (D.mode === 'sc') q = `<div style="font-size:21px;line-height:1.5">${esc(T.cz.text)}</div><div class="hint">${exTr(w)}</div><div class="my hint">${esc(w.my)} · ${esc(w.en)}</div>`;
   else if (D.mode === 'spl') q = `<div class="big ${g ? g + '-t' : ''}" style="font-size:30px">${esc(cleanDe(w.de))}</div><div class="big" style="font-size:24px"><span class="die-t">die</span> _____ ?</div><div class="my hint">${esc(w.my)} · ${esc(w.en)}</div>`;
   else q = `<div class="big" style="font-size:30px">${esc(cleanDe(w.de))} → <span class="pl">ich habe / bin …</span></div><div class="my hint">${esc(w.my)} · ${esc(w.en)}</div><div class="hint">hat / ist + Partizip II</div>`;
   const hint = D.hint && !D.ans?.ok ? `<div class="prompt-hint">${esc(maskHint(T.main, D.hint))}</div>` : '';
@@ -442,7 +444,7 @@ function renderSpell() {
         ? `${D.ans.v ? '<button class="g" id="override">ကျွန်တော့်အဖြေ မှန်တယ်</button>' : ''}<button class="e" id="dskipnext">ကျော်မယ် →</button>`
         : `<button class="g" id="hint">💡 Hint${D.hint ? ' ' + D.hint + '/3' : ''}</button><button class="a" id="skip">မသိဘူး — အဖြေပြ</button>`}</div>`
     : `<div class="rate">${D.ans && !D.ans.ok && D.ans.v ? '<button class="g" id="override">ကျွန်တော့်အဖြေ မှန်တယ်</button>' : ''}<button class="e" id="dnext">Weiter → (Enter)</button></div>`}
-    ${D.ans && w.ex && D.mode !== 'sc' ? `<div class="ex"><span>${esc(w.ex)}${w.exen ? `<br><span class="pl">${esc(w.exen)}</span>` : ''}</span><button class="ib" data-say="${esc(w.ex)}" aria-label="Beispiel">🔊</button></div>` : ''}</div>`;
+    ${D.ans && w.ex && D.mode !== 'sc' ? `<div class="ex"><span>${esc(w.ex)}${exTr(w) ? `<br><span class="pl">${exTr(w, '<br>')}</span>` : ''}</span><button class="ib" data-say="${esc(w.ex)}" aria-label="Beispiel">🔊</button></div>` : ''}</div>`;
   const inp = $('#ain'); if (inp) inp.focus({ preventScroll: true });
   if (D.mode === 'sd' && !D.ans && !D.spoken) { D.spoken = 1; setTimeout(() => TTS.say(T.say), 250) }
 }
@@ -527,7 +529,7 @@ function renderSent() {
     const S0 = sbParts(w.ex);
     if (!D.perm) { D.perm = S0.toks.map((_, i) => i); do { D.perm.sort(() => Math.random() - .5) } while (S0.toks.length > 2 && D.perm.every((v, i) => v === i)); D.sel = [] }
     const built = D.sel.map(i => S0.toks[i]).join(' ');
-    body = `<div class="qbox"><div class="hint">${esc(w.exen || '')}</div><div class="my hint">${esc(w.my)} · <b>${esc(w.de)}</b></div>
+    body = `<div class="qbox"><div class="hint">${exTr(w)}</div><div class="my hint">${esc(w.my)} · <b>${esc(w.de)}</b></div>
       <div class="sbline" aria-live="polite">${D.sel.length ? D.sel.map((i, k) => `<button class="tile on" data-unpick="${k}" ${D.ans ? 'disabled' : ''}>${esc(S0.toks[i])}</button>`).join('') : '<span class="hint">↓ စကားလုံးကို နှိပ်ပြီး ဝါကျ စီပါ</span>'}<span class="sbend">${esc(S0.end)}</span></div>
       ${D.ans ? `<div class="verdict ${D.ans.ok ? 'ok' : 'no'}">${D.ans.ok ? 'Richtig! ✓' : 'Falsch ✗'}</div>${D.ans.ok ? '' : `<div class="diff">${charDiff(built, S0.toks.join(' '))}</div>`}<div class="dword" style="font-size:21px">${esc(w.ex)} <button class="ib" data-say="${esc(w.ex)}" aria-label="Vorlesen">🔊</button></div>
         <div class="hint my">Verb က position 2 · W-Frage: W-word + Verb · Ja/Nein-Frage: Verb အရင် · trennbar prefix / Infinitiv / Partizip → အဆုံး</div>` : ''}</div>
@@ -544,8 +546,8 @@ function renderSent() {
       ${D.ans ? '<div class="rate"><button class="e" id="dnext">Weiter → (Enter)</button></div>' : ''}`;
   } else {
     body = `<div class="qbox"><div style="display:flex;gap:8px;justify-content:center"><button class="btn pri" data-say="${esc(w.ex)}" style="font-size:20px">🔊 နားထောင်</button><button class="btn" data-slow="${esc(w.ex)}">🐢</button></div>
-      ${D.ans ? `<div class="verdict ${D.ans.ok ? 'ok' : 'no'}">${D.ans.ok ? 'Richtig! ✓' : D.ans.v ? 'Falsch ✗' : 'အဖြေ'}</div>${!D.ans.ok && D.ans.v ? `<div class="diff">${charDiff(sp(D.ans.v), sp(w.ex))}</div>` : ''}<div class="dword" style="font-size:21px">${esc(w.ex)}</div><div class="hint">${esc(w.exen || '')}</div>`
-        : `<div class="hint">ကြားတဲ့ ဝါကျ တစ်ကြောင်းလုံး ရေးပါ · Ctrl+Space = ထပ်နားထောင် · Punctuation မစစ်ပါ</div>${D.hint ? `<div class="hint">${esc(w.exen || '')}</div>` : ''}`}</div>
+      ${D.ans ? `<div class="verdict ${D.ans.ok ? 'ok' : 'no'}">${D.ans.ok ? 'Richtig! ✓' : D.ans.v ? 'Falsch ✗' : 'အဖြေ'}</div>${!D.ans.ok && D.ans.v ? `<div class="diff">${charDiff(sp(D.ans.v), sp(w.ex))}</div>` : ''}<div class="dword" style="font-size:21px">${esc(w.ex)}</div><div class="hint">${exTr(w)}</div>`
+        : `<div class="hint">ကြားတဲ့ ဝါကျ တစ်ကြောင်းလုံး ရေးပါ · Ctrl+Space = ထပ်နားထောင် · Punctuation မစစ်ပါ</div>${D.hint ? `<div class="hint">${exTr(w)}</div>` : ''}`}</div>
       ${D.ans ? `<div class="rate">${!D.ans.ok && D.ans.v ? '<button class="g" id="sok">ကျွန်တော့်အဖြေ မှန်တယ်</button>' : ''}<button class="e" id="dnext">Weiter → (Enter)</button></div>`
         : `<form class="ans" id="aform"><input id="ain" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="Deutsch…" aria-label="Antwort"><button class="btn pri">Check</button></form>
       <div class="uml">${['ä', 'ö', 'ü', 'ß', 'Ä', 'Ö', 'Ü'].map(c => `<button data-ch2="${c}" type="button">${c}</button>`).join('')}</div>
@@ -646,6 +648,7 @@ function renderSet() {
      <span class="hint my">German voice မရှိရင် — iPhone: Settings → Accessibility → Spoken Content → Voices → German (Anna)။ Android: Google TTS → German ထည့်ပါ။</span></div>
    <div class="field"><b>Speech rate · အမြန်နှုန်း: <span id="rv">${(+S.rate).toFixed(2)}</span></b><input id="sRate" type="range" min="0.5" max="1.2" step="0.05" value="${S.rate}"><button class="chip" data-say="Guten Tag! Ich lerne Deutsch." style="justify-self:start">🔊 Test</button></div>
    <div class="field"><b>Theme · အရောင်</b><span class="seg" role="group" aria-label="Theme">${[['system', 'Auto'], ['light', '☀ Light'], ['dark', '☾ Dark']].map(([v, n]) => `<button data-theme="${v}" aria-pressed="${S.theme === v}">${n}</button>`).join('')}</span></div>
+   <div class="field"><b>Beispiel ဘာသာပြန်</b><span class="seg" role="group" aria-label="Example translation">${[['both', 'မြန်မာ + English'], ['my', 'မြန်မာ'], ['en', 'English']].map(([v, n]) => `<button data-exl="${v}" aria-pressed="${(S.exLang || 'both') === v}">${n}</button>`).join('')}</span></div>
    <div class="field"><b>✍ Schreiben</b>${toggles()}<span class="hint my">Goethe A1 Schreiben အတွက် strict ကို ဖွင့်ထားဖို့ အကြံပြုပါတယ် — ae/oe/ue, စာလုံးသေး Nomen တွေကို အမှားလို့ စစ်ပါတယ်။</span></div>
    <div class="field"><b>Karten · New words / ရက်</b><select id="sNew">${[10, 15, 20, 30, 50, 0].map(n => `<option value="${n}" ${+S.newPerDay === n ? 'selected' : ''}>${n || 'Limit မထား'}</option>`).join('')}</select><span class="hint my">တစ်နေ့ စကားလုံးအသစ် ဘယ်နှလုံး ထည့်မလဲ။ များလွန်းရင် နောက်ရက်တွေမှာ due ကတ် ပုံလာပါမယ်။ A1 အတွက် ၁၅–၂၀ လောက် အကြံပြုပါတယ်။</span></div>
    <div class="field"><label><input type="checkbox" id="sAuto" ${S.auto ? 'checked' : ''}> Auto-play — ကတ်/detail ဖွင့်တာနဲ့ အသံထွက်</label><label><input type="checkbox" id="sIpa" ${S.ipa ? 'checked' : ''}> IPA ပြမယ်</label></div>
@@ -756,6 +759,7 @@ document.addEventListener('click', e => {
   if (t.id === 'dwrong') { const D = ui.drill; startDrill(D.mode, D.wrong.length, D.wrong.slice()); return }
   if (d.spellone) { const id = +d.spellone; ui.di = -1; $('#sheet').innerHTML = ''; document.body.style.overflow = ''; try { if (history.state?.mwa === 'sheet') history.replaceState({ mwa: 'drill' }, '') } catch (er) {} U.tab = 'drill'; save(); render(); startDrill('sm', 1, [id]); render(); return }
   if (d.theme) { S.theme = d.theme; save(); applyS(); renderSet(); return }
+  if (d.exl) { S.exLang = d.exl; save(); renderSet(); return }
   if (d.ch2) { const i = $('#ain') || (ui.lastInp && document.contains(ui.lastInp) ? ui.lastInp : null) || $('#wrta'); if (i) { const s = i.selectionStart ?? i.value.length; i.value = i.value.slice(0, s) + d.ch2 + i.value.slice(i.selectionEnd ?? s); i.focus(); i.setSelectionRange(s + 1, s + 1) } return }
   if (d.opt) { const w = BYID[ui.drill.items[ui.drill.i]]; answer(+d.opt === w.id, { pick: +d.opt }); TTS.say(w.de); return }
   if (d.art) { const w = BYID[ui.drill.items[ui.drill.i]]; answer(d.art === w.g, { pick: d.art }); return }

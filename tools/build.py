@@ -248,7 +248,7 @@ for i in (range(0, len(words), B) if HAVE_ESPEAK else []):
 
 def fix_ipa(s):
     s = re.sub(r'\((en|de|fr)\)', '', s).replace('_', ' ').replace('??', 'ʊɐ')
-    s = s.replace('ɾ', 'ʁ').replace('ɜ', 'ɐ').replace('r', 'ʁ')
+    s = s.replace('ɾ', 'ʁ').replace('ɜ', 'ɐ').replace('r', 'ʁ').replace('ɑ', 'a')  # newer espeak writes ɑ for German a
     s = re.sub(r'ʁ(?=\s|$)', 'ɐ', s)
     return '/' + s.strip() + '/'
 
@@ -262,6 +262,7 @@ def freq(r):
     return round(max(zf(t, 'de') for t in toks) - 0.3 * (len(toks) - 1), 2)
 
 EXEN = dict(l.rstrip('\n').split('\t', 1) for l in open('data/examples_en.tsv', encoding='utf-8'))
+EXMY = dict(l.rstrip('\n').split('\t', 1) for l in open('data/examples_my.tsv', encoding='utf-8') if '\t' in l and not l.startswith('#'))
 # stable ids: keep the id an entry had in the previous words.json (progress in localStorage is keyed by id)
 import os
 OLD = {}
@@ -297,8 +298,8 @@ for i, r in enumerate(out):
         oid = next_id; next_id += 1
     used.add(oid)
     e = dict(id=oid, o=i + 1, ch=r['ch'], pos=r['pos'], de=r['de'], g=gender(r['de']), lemma=lemma(r['de']), forms=r['forms'],
-             en=r['en'], my=r['my'], ex=r['ex'], exen=EXEN.get(r['ex'], ''), mn=r['mn'], fam=r['fam'], assoc=r['assoc'], src=r['src'],
-             ipa=fix_ipa(ipa_lines[i]) if i < len(ipa_lines) else OLD_IPA.get(r['de'], ''), z=freq(r), gr=grammar(r, c))
+             en=r['en'], my=r['my'], ex=r['ex'], exen=EXEN.get(r['ex'], ''), exmy=EXMY.get(r['ex'], ''), mn=r['mn'], fam=r['fam'], assoc=r['assoc'], src=r['src'],
+             ipa=OLD_IPA.get(r['de']) or (fix_ipa(ipa_lines[i]) if i < len(ipa_lines) else ''), z=freq(r), gr=grammar(r, c))
     if c: e['conj'] = c
     final.append(e)
 

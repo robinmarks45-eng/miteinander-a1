@@ -105,6 +105,11 @@ let fail = 0; const ok = (c, m) => { console.log((c ? 'PASS ' : 'FAIL ') + m); i
     search(ew.lemma); ok($$('.tag.r').length > 0 && /↩ L3/.test($('.tag.r').textContent), 'L9 + review: earlier word ' + ew.de + ' shown with ↩ L3'); search('') }
   click($('[data-open="0"]')); ok(/စာအုပ်ထဲ တွေ့ရတဲ့ Lektion/.test($('.sheet').textContent), 'sheet lists lessons where the word occurs'); click($('[data-close]')); await tick();
   click($('[data-rev]')); click($('#rail [data-ch="all"]')); await tick();
+  // example translation language
+  click($('[data-tab="set"]')); ok($$('[data-exl]').length === 3, 'settings: example translation switch');
+  click($('[data-exl="my"]')); click($('[data-tab="list"]')); await tick(); click($('[data-open="0"]'));
+  { const t = $('.sheet .ex .pl')?.innerHTML || ''; ok(/class="my"/.test(t) && !/[a-z]{4}/.test(t.replace(/<[^>]+>/g, '')), 'example shows Burmese only: ' + t.replace(/<[^>]+>/g, '').slice(0, 40)) }
+  click($('[data-close]')); await tick(); click($('[data-tab="set"]')); click($('[data-exl="both"]'));
   // merge restore
   click($('[data-tab="set"]')); ok($('#rIcs') && $('#bMerge'), 'settings: calendar reminder + merge');
   click($('#rIcs'));
