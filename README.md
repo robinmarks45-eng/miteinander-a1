@@ -7,6 +7,13 @@ Vocabulary web app built on **Miteinander! A1.1 + A1.2 (Lektion 1–16)** Lernwo
 - Each word: article (colour-coded der/die/das), plural / verb forms, full Präsens table + Perfekt, IPA (espeak-ng), 🔊 TTS, Burmese + English meaning, book example sentence, auto grammar rules, mnemonic, word family, associations
 - Modes: **Liste**, **Karteikarten** (Leitner spaced repetition, progress in localStorage), **der · die · das** article drill
 
+### v3.9 — search finds the word
+- Typing in the search box now looks in **every lesson**, even when a lesson is open (before, it searched only the open lesson, so *Haus* was not found from L3). Hits from other lessons carry their lesson tag (L11 …).
+- Results are **ranked**: the German word itself → word starting with the query → part of a compound → exact English / Burmese meaning → word in a meaning → forms, word family, own note. Before, every word whose meaning or *word family* contained the query matched and the list stayed in frequency order, so *Haus* put *zu Hause, die Frau, hoch …* first.
+- Example sentences (DE / EN / မြန်မာ) are searched only when nothing else matches; the count line says so.
+- `ß` is kept: *essen* no longer finds *schließen* / *Schlüssel*, while *strasse* and *gross* still find *Straße* and *groß*. Leading *to / a / the* is ignored (*to eat*); Burmese *-တယ်/-သည်* endings are ignored when comparing meanings (*စား* → essen first).
+- Smoke test: 13 new search checks (`tools/smoke_test.js`, 70 checks).
+
 ### v3.8 — Burmese example translations, IPA for all words
 - Every one of the 1,713 example sentences now has a Burmese translation (`data/examples_my.tsv`, written for this app, not machine translation). Settings → *Beispiel ဘာသာပြန်*: မြန်မာ + English (default), မြန်မာ only, or English only. Shown in the list (Full view), word sheet, flashcards and the cloze / Satz drills.
 - IPA for the 540 📖 words (espeak-ng). `build.py` now keeps every IPA already in `words.json` and writes German *a* (espeak's newer ɑ → a).

@@ -24,6 +24,21 @@ let fail = 0; const ok = (c, m) => { console.log((c ? 'PASS ' : 'FAIL ') + m); i
   search('müde'); const n1 = $$('.row').length; search('mude'); const n2 = $$('.row').length; search('muede'); const n3 = $$('.row').length;
   ok(n1 > 0 && n1 === n2 && n2 === n3, `umlaut search müde/mude/muede = ${n1}/${n2}/${n3}`);
   search('Schlüssel'); ok($$('.row').length > 0, 'search Schlüssel'); search('');
+  // search ranking (v3.9 regression): German word first, all lessons, examples only as fallback
+  const top = () => $$('.rmain')[0]?.getAttribute('aria-label').replace(/ — details$/, '');
+  const firstIs = (v, want) => { search(v); ok(top() === want, `search "${v}" → ${top()} (want ${want})`) };
+  click($('#rail [data-ch="3"]')); await tick();
+  firstIs('Haus', 'das Haus');            // L11 word found while L3 is open
+  ok(/L11/.test($$('.row')[0].textContent), 'hit outside open lesson shows its lesson tag');
+  firstIs('essen', 'essen'); search('essen'); ok(!$$('.rmain').some(b => /schließen|Schlüssel/.test(b.getAttribute('aria-label'))), 'essen does not match schließen/Schlüssel');
+  firstIs('arm', 'der Arm'); firstIs('anfangen', 'an·fangen'); firstIs('Strasse', 'die Straße'); firstIs('muede', 'müde');
+  firstIs('doctor', 'der Arzt'); firstIs('to eat', 'essen'); firstIs('စား', 'essen'); firstIs('ဆရာဝန်', 'der Arzt');
+  { const ex = JSON.parse(words).words.find(x => x.id === 1).ex.split(/\W+/).find(t => t.length > 3 && !JSON.parse(words).words.some(y => (y.de + ' ' + y.en + ' ' + y.my + ' ' + y.forms + ' ' + y.fam).toLowerCase().includes(t.toLowerCase())));
+    if (ex) { search(ex); ok($$('.row').length > 0 && /example/.test($('.bar2 .meta').textContent), 'example-only word "' + ex + '" still found as fallback') } }
+  { search('Fahrkarte'); const n = $$('.row').length, W2 = JSON.parse(words).words;
+    const exHits = W2.filter(x => /fahrkarte/i.test(x.ex) && !/fahrkarte/i.test(x.de + x.fam + x.forms)).length;
+    ok(exHits > 0 && n <= W2.filter(x => /fahrkarte/i.test(x.de + x.fam + x.forms)).length, `Fahrkarte: ${n} hits, ${exHits} example-only words left out`) }
+  search(''); click($('#rail [data-ch="all"]')); await tick();
   // detail + back button
   click($('[data-open="0"]')); ok($('.sheet') && w.history.state?.mwa === 'sheet', 'detail opens + history state');
   w.history.back(); await tick(); ok(!$('.sheet'), 'Back button closes sheet');
