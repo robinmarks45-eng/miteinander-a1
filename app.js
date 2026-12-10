@@ -1,4 +1,4 @@
-/* Miteinander A1 Wortschatz — v3.8 (book texts & per-lesson review) */
+/* Miteinander A1 Wortschatz — v3.9 (ranked search across all lessons) */
 {
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -56,27 +56,69 @@ function toast(m) { let t = $('.toast'); if (!t) { t = document.createElement('d
 /* ---------- filtering ---------- */
 // search ignores umlauts: "mude", "muede" and "müde" all find müde
 const base = s => s.replace(/[äàâ]/g, 'a').replace(/ö/g, 'o').replace(/ü/g, 'u').replace(/ß/g, 'ss').replace(/·/g, '');
-const HAY = new Map();
-const hay = w => { let h = HAY.get(w.id); if (!h) { h = (w.de + ' ' + w.lemma + ' ' + w.en + ' ' + w.my + ' ' + w.fam).toLowerCase(); h += ' ' + base(h); HAY.set(w.id, h) } const n = P[w.id]?.n; return n ? h + ' ' + n.toLowerCase() + ' ' + base(n.toLowerCase()) : h };
+/* Search (v3.9): typing searches every lesson and ranks the German word first.
+   Score (lower = better): 0 exact word · 0.5 word without article · 1 word starts with · 2 word inside a
+   multi-word entry · 3 compound ending (Hausaufgabe ⊃ Aufgabe) · 4 exact English/Myanmar meaning ·
+   4.5 meaning starts with · 5 word in meaning · 6 forms, word family, own note · 7 mid-word (vergessen ⊃ essen) ·
+   9 example sentence — shown only when nothing else matches. ß stays ß, so "essen" ≠ "schließen";
+   "strasse" still finds Straße (ss→ß tried at word start). */
+const sNorm = v => String(v ?? '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').normalize('NFC').replace(/[·„“”’‘​-‍﻿]/g, '').replace(/\s+/g, ' ').trim();
+const SX = 9, ARTS = /^(der\/die|der|die|das|\(sich\)|sich|zu) /;
+const sVariants = raw => { const q = sNorm(raw); if (!q) return []; const v = [q];
+  if (/ae|oe|ue/.test(q)) v.push(q.replace(/ae/g, 'a').replace(/oe/g, 'o').replace(/ue/g, 'u'));
+  const t = q.replace(/^(to|a|an|the) /, ''); if (t !== q) v.push(t);
+  if (q.includes('ss')) v.push({ ss: q.replace(/ss/g, 'ß') });
+  if (q.includes('ß')) v.push(q.replace(/ß/g, 'ss')); return [...new Set(v)] };
+const WRE = new Map();
+const wordIn = (h, q) => { let re = WRE.get(q); if (!re) { if (WRE.size > 200) WRE.clear(); re = new RegExp('(^|[^a-z0-9ß])' + q.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')); WRE.set(q, re) } return re.test(h) };
+const SK = new Map();
+const sKeys = w => { let k = SK.get(w.id); if (!k) { const de = sNorm(w.de), en = sNorm(w.en), my = sNorm(w.my);
+  k = { de, bare: de.replace(ARTS, '').replace(ARTS, '').replace(/ \(.*\)$/, ''), lemma: sNorm(w.lemma), en, my,
+    senses: (en + ';' + my).split(/[;,/()၊]+/).map(x => x.replace(/^(to|a|an|the) /, '').replace(/ ?(ပါတယ်|တယ်|သည်)$/, '').trim()).filter(Boolean),
+    other: sNorm([w.forms, w.fam].join(' ')), ex: sNorm([w.ex, w.exen, w.exmy].join(' ')) }; SK.set(w.id, k) } return k };
+function sScore(w, qs) {
+  const k = sKeys(w), note = sNorm(P[w.id]?.n); let best = -1; const take = n => { if (best < 0 || n < best) best = n };
+  for (const v of qs) {
+    if (typeof v === 'object') { const q = v.ss; if (k.bare === q || k.lemma === q) take(0.5); else if (k.bare.startsWith(q)) take(1); else if (wordIn(k.de, q)) take(2); continue }
+    const q = v;
+    if (k.de === q) return 0;
+    if (k.bare === q || k.lemma === q) { take(0.5); continue }
+    if (k.bare.startsWith(q) || k.lemma.startsWith(q)) take(1);
+    else if (wordIn(k.de, q)) take(2);
+    else if (k.bare.endsWith(q) && q.length > 2) take(3);
+    else if (k.de.includes(q)) take(7);
+    if (best >= 0 && best < 4) continue;
+    if (k.senses.includes(q)) { take(4); continue }
+    if (k.senses.some(x => x.startsWith(q))) { take(4.5); continue }
+    if (wordIn(k.en, q) || k.my.includes(q)) { take(5); continue }
+    if (wordIn(k.other, q) || (note && note.includes(q))) { take(6); continue }
+    if (k.ex.includes(q)) take(SX);
+  }
+  return best;
+}
 function filtered(opts = {}) {
-  const q = $('#q').value.trim().toLowerCase(), qs = q ? [...new Set([q, base(q), base(q.replace(/ae/g, 'a').replace(/oe/g, 'o').replace(/ue/g, 'u'))])] : [], pos = $('#pos').value, art = $('#art').value, src = $('#src').value, st = opts.ignoreStatus ? '' : $('#st').value;
+  const q = $('#q').value.trim(), qs = sVariants(q), pos = $('#pos').value, art = $('#art').value, src = $('#src').value, st = opts.ignoreStatus ? '' : $('#st').value;
   const rev = U.ch !== 'all' && U.rev, cn = +U.ch;
+  const sc = new Map();
   // rev: also show words from earlier lessons that this lesson's texts/exercises use again
-  let a = W.filter(w => (U.ch === 'all' || w.ch == U.ch || (rev && w.ch < cn && w.seen && w.seen.includes(cn))) && (!src || w.src === src) &&
+  // a search looks in every lesson (the lesson filter would hide most words)
+  let a = W.filter(w => (qs.length || U.ch === 'all' || w.ch == U.ch || (rev && w.ch < cn && w.seen && w.seen.includes(cn))) && (!src || w.src === src) &&
     (!pos || (pos === 'other' ? !['n','v','adj','adv','prep','phr'].includes(w.pos) : w.pos === pos)) &&
     (!art || w.g === art) &&
     (!st || (st === 'star' ? P[w.id]?.s : st === 'weak' ? isWeak(w.id) : st === 'spdue' ? spDue(w.id) : st === 'spweak' ? spWeak(w.id) : st === 'artweak' ? artWeak(w.id) : status(w.id) === st)) &&
-    (!q || qs.some(x => hay(w).includes(x))));
+    (!qs.length || (() => { const n = sScore(w, qs); if (n < 0) return false; sc.set(w.id, n); return true })()));
+  if (qs.length) { const main = a.filter(w => sc.get(w.id) < SX); ui.exOnly = !main.length && a.length > 0; if (main.length) a = main } else ui.exOnly = false;
   const s = $('#sort').value;
   if (s === 'freq') a.sort((x, y) => y.z - x.z); else if (s === 'az') a.sort((x, y) => x.lemma.localeCompare(y.lemma, 'de')); else a.sort((x, y) => x.ch - y.ch || (x.o ?? x.id) - (y.o ?? y.id));
   // lesson's own words first, then the earlier ones it uses again
-  if (rev) a = a.filter(w => w.ch === cn).concat(a.filter(w => w.ch !== cn));
+  if (qs.length) { const here = w => U.ch === 'all' || w.ch == U.ch ? 0 : 1; a.sort((x, y) => sc.get(x.id) - sc.get(y.id) || here(x) - here(y)) }  // stable: keeps the chosen sort inside a rank
+  else if (rev) a = a.filter(w => w.ch === cn).concat(a.filter(w => w.ch !== cn));
   return a;
 }
 const gcls = w => w.g.includes('/') ? '' : w.g;
 const chName = c => c == 0 ? 'Start' : 'L' + c;
 const srcTag = w => w.src === 'supp' ? '<span class="tag s" title="Ergänzung — Miteinander စာအုပ်ထဲ မပါ">+</span>' : w.src === 'text' ? '<span class="tag t" title="Lektion ရဲ့ text / exercise ထဲက — Lernwortschatz မှာ မပါ">📖</span>' : '';
-const revTag = w => U.ch !== 'all' && U.rev && w.ch != U.ch ? `<span class="tag r" title="${esc(chName(w.ch))} မှာ စသင်ခဲ့တဲ့ စကားလုံး">↩ ${chName(w.ch)}</span>` : '';
+const revTag = w => U.ch === 'all' || w.ch == U.ch ? '' : U.rev && w.seen && w.seen.includes(+U.ch) && w.ch < +U.ch ? `<span class="tag r" title="${esc(chName(w.ch))} မှာ စသင်ခဲ့တဲ့ စကားလုံး">↩ ${chName(w.ch)}</span>` : $('#q').value.trim() ? `<span class="tag" title="ရှာတာ — Lektion အားလုံးထဲက">${chName(w.ch)}</span>` : '';
 // translation of the example sentence: Burmese, English or both (Settings)
 const exTr = (w, sep = ' · ') => { const m = S.exLang || 'both', a = []; if (m !== 'en' && w.exmy) a.push(`<span class="my">${esc(w.exmy)}</span>`); if (m !== 'my' && w.exen) a.push(esc(w.exen)); return a.join(sep) };
 const SRCN = { book: 'Miteinander Lernwortschatz', supp: 'Ergänzung', text: 'Lektion text / Übung ထဲက (Lernwortschatz မှာ မပါ)' };
@@ -89,7 +131,7 @@ const dueIds = () => { const n = Date.now(); return W.filter(w => P[w.id] && (P[
 function renderList() {
   const a = filtered(); ui.ctx = a.map(w => w.id);
   const known = a.filter(w => status(w.id) === 'known').length;
-  let h = `<div class="bar2"><span class="meta">${a.length} words · ${known} known</span>
+  let h = `<div class="bar2"><span class="meta">${a.length} words · ${known} known${$('#q').value.trim() ? ' · Lektion အားလုံးထဲ ရှာထား' + (ui.exOnly ? ' · example ထဲမှာပဲ တွေ့' : '') : ''}</span>
    <span style="display:flex;gap:8px;flex-wrap:wrap"><span class="seg" role="group" aria-label="View">${[['compact','Compact'],['full','Full']].map(([v,n]) => `<button data-view="${v}" aria-pressed="${S.view===v}">${n}</button>`).join('')}</span>
    <span class="seg" role="group" aria-label="Text size"><button data-font="-1" aria-label="စာလုံး သေး">A−</button><button data-font="1" aria-label="စာလုံး ကြီး">A+</button></span></span></div>`;
   if (!a.length) { $('#view').innerHTML = h + '<p class="empty">ဒီ filter နဲ့ စကားလုံး မတွေ့ပါ။</p>'; return }
